@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Debt Collection CMS Rules for Medicare Patients</title>
+    <meta
+      name="description"
+      content="CMS does not police debt collectors, but its Medicare rules decide whether you can be billed at all and how a hospital must pursue a Medicare balance before writing it off. What the QMB billing ban, the bad debt rule and Medicare recovery mean for you."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/medical-debt-collection-cms/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Medical Debt Collection CMS Rules for Medicare Patients"
+    />
+    <meta
+      property="og:description"
+      content="CMS does not police debt collectors, but its Medicare rules decide whether you can be billed at all and how a hospital must pursue a Medicare balance before writing it off. What the QMB billing ban, the bad debt rule and Medicare recovery mean for you."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/medical-debt-collection-cms/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Medical Debt Collection CMS Rules for Medicare Patients"
+    />
+    <meta
+      name="twitter:description"
+      content="CMS does not police debt collectors, but its Medicare rules decide whether you can be billed at all and how a hospital must pursue a Medicare balance before writing it off. What the QMB billing ban, the bad debt rule and Medicare recovery mean for you."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Medical Debt Collection CMS Rules for Medicare Patients</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">CMS, the Centers for Medicare and Medicaid Services, does not regulate medical debt collectors. The federal collection law is enforced by the Consumer Financial Protection Bureau, and a Medicare patient in collections has every right that any other patient has. What CMS does control is two things that come before the collector: whether you could be billed in the first place, and how hard a hospital must try to collect a Medicare balance before it asks Medicare to cover the loss. If you are one of the <a href="https://www.cms.gov/medicare/medicaid-coordination/qualified-medicare-beneficiary-program" target="_blank" rel="noopener">more than 8 million people in the Qualified Medicare Beneficiary group</a>, a provider may not bill you for Medicare deductibles, coinsurance or copayments at all, and a bill that reached a collector must be recalled and refunded. For everyone else on Medicare, the <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">Medicare bad debt rule</a> requires the hospital to bill you and keep trying for at least 120 days before it writes the balance off, which is why the statements keep coming. This guide explains both rules, Medicare's own recovery letters, and exactly who to call.</p>
+
+        <h2 id="what-cms-controls">What CMS controls in medical debt collection, and what it does not</h2>
+        <p>
+          The letters CMS turn up in a medical debt search for three different reasons, and the first step is knowing
+          which one you are looking at. The Centers for Medicare and Medicaid Services runs Medicare and oversees the state
+          Medicaid programs. It writes the rules that providers agree to when they enroll in Medicare, and it pays
+          hospitals part of what Medicare patients never paid. It does not license or supervise collection agencies.
+          The Fair Debt Collection Practices Act, the law that gives you a validation notice and a window to dispute, is
+          enforced by the Consumer Financial Protection Bureau, and the <a href="https://www.cms.gov/newsroom/press-releases/cfpb-cms-take-action-stop-illegal-billing-lowest-income-medicare-recipients" target="_blank" rel="noopener">two agencies issued a joint statement in October 2024</a>
+          precisely because improper bills to Medicare patients were turning into collection actions and credit damage.
+        </p>
+        <ul>
+          <li>
+            <strong>The QMB billing prohibition.</strong> <a href="https://www.cms.gov/medicare/medicaid-coordination/qualified-medicare-beneficiary-program" target="_blank" rel="noopener">Federal law bars Medicare providers and suppliers</a>
+            from billing anyone in the Qualified Medicare Beneficiary group for Medicare cost sharing. For this group
+            the question is not how to negotiate the balance but whether it was ever owed.
+          </li>
+          <li>
+            <strong>The Medicare bad debt rule.</strong> A hospital that wants Medicare to reimburse a deductible or
+            coinsurance a patient never paid has to show, under <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">42 CFR 413.89</a>, that it made a
+            reasonable collection effort first. The rule sets a floor on how long and how uniformly the hospital must
+            pursue you.
+          </li>
+          <li>
+            <strong>Medicare's own recovery.</strong> When Medicare paid for care that an insurer, a liability
+            settlement or workers' compensation should have covered, <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">Medicare itself sends the demand letter</a>,
+            and its timeline is nothing like a hospital's.
+          </li>
+        </ul>
+        <p>
+          None of these rules replaces the ordinary protections. A collector pursuing a Medicare balance still has to
+          send a validation notice, still has to stop and verify when you dispute in writing, and is still bound by the
+          credit reporting rules, a point <a href="https://www.cms.gov/newsroom/press-releases/cfpb-cms-take-action-stop-illegal-billing-lowest-income-medicare-recipients" target="_blank" rel="noopener">CMS and the CFPB made jointly</a>, and all of which are set out in
+          <a class="inline" href="/guides/medical-collection-laws/">the guide to medical collection laws</a>.
+          What the CMS rules add is a second set of questions to ask: was this bill legal under Medicare, and did the
+          hospital follow Medicare's own collection standard before handing it off. The sections below take each rule
+          in turn, and the <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">medical bill dispute guide</a> covers the letter you
+          write once you know which rule applies.
+        </p>
+
+        <h2 id="qmb-billing-ban">The QMB rule: when a Medicare patient cannot be billed at all</h2>
+        <p>
+          The Qualified Medicare Beneficiary program is one of the Medicare Savings Programs, run by the states, that
+          pays Medicare premiums and cost sharing for people with limited income. In 2023 <a href="https://www.cms.gov/medicare/medicaid-coordination/qualified-medicare-beneficiary-program" target="_blank" rel="noopener">more than 8 million people, more than one in eight Medicare beneficiaries, were in the QMB group</a>.
+          Enrollees have no legal obligation to pay Part A or Part B deductibles, coinsurance or copayments for any
+          Medicare covered item or service, and federal law prohibits Medicare providers and suppliers, including
+          pharmacies, from billing them for those amounts.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Monthly income and resource limits for the Qualified Medicare Beneficiary program in 2026. Limits are
+              slightly higher in Alaska and Hawaii, some states use higher limits than the federal figures, and the
+              limits go up each year. Your state Medicaid office decides eligibility.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Household</th>
+                <th scope="col">Monthly income limit</th>
+                <th scope="col">Resource limit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Individual</td>
+                <td class="num">$1,350</td>
+                <td class="num">$9,950</td>
+              </tr>
+              <tr>
+                <td>Married couple</td>
+                <td class="num">$1,824</td>
+                <td class="num">$14,910</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: <a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs" target="_blank" rel="noopener">Medicare Savings Programs, Medicare.gov</a>.
+        </p>
+        <p>
+          The prohibition is broader than most billing offices realize, and the CMS instruction to providers spells it
+          out. It applies to every Original Medicare and Medicare Advantage provider and supplier, not only those that
+          accept Medicaid. It applies even when the state Medicaid program pays the provider nothing toward the cost
+          sharing, and even when the patient's QMB benefit comes from a different state. A provider may bill the state
+          Medicaid program for the cost sharing instead, and certain provider types may claim the unpaid amount as a
+          Medicare bad debt, but it may not bill the patient. The same <a href="https://www.cms.gov/files/document/mln7936176-prohibition-billing-qualified-medicare-beneficiaries.pdf" target="_blank" rel="noopener">CMS instruction</a> tells
+          providers to recall any QMB cost sharing bills, including bills already turned over to collections, and to
+          refund any QMB cost sharing money they collected. A provider that keeps billing is violating its Medicare
+          provider agreement and may face sanctions. Enrollees also cannot choose to pay: a QMB may not elect to pay
+          Medicare deductibles, coinsurance and copayments, so a balance you agreed to on the phone is still not owed.
+        </p>
+        <p>
+          Wrong bills still go out. CMS reported in its October 2024 statement that <a href="https://www.cms.gov/newsroom/press-releases/cfpb-cms-take-action-stop-illegal-billing-lowest-income-medicare-recipients" target="_blank" rel="noopener">about 17 percent of the Medicare related complaints the CFPB had received referenced QMB status</a>,
+          and that the risk of improper billing is particularly high for the about 1.5 million QMBs in Medicare
+          Advantage plans that are not designed for low income members. If a QMB bill has already reached a collector, the
+          validation notice and the dispute window described in
+          <a class="inline" href="/guides/how-long-before-medical-bills-go-to-collections/">the guide to how long before medical bills go to collections</a>
+          still apply, and the dispute letter should say in its first sentence that the patient is a Qualified
+          Medicare Beneficiary.
+        </p>
+
+        <h2 id="stop-qmb-collection">How to stop collection on a QMB bill step by step</h2>
+        <p>
+          Medicare's own instructions for QMB enrollees who get a bill come down to three steps, and the order matters
+          because each step gives the next one its evidence. The steps below follow the
+          <a href="https://www.medicare.gov/publications/12039-qualified-medicare-beneficiary-program.pdf" target="_blank" rel="noopener">Medicare fact sheet for people in the QMB program</a>.
+        </p>
+        <ol>
+          <li>
+            <strong>Tell the provider, and the collector, that you are in the QMB program.</strong> Show both your
+            Medicare card and your Medicaid or QMB card at every visit. For a bill that already arrived, send a copy of
+            a Medicare Summary Notice: if you have Original Medicare, the notice says you are in the QMB program and
+            should not be billed. You can sign up for electronic notices at Medicare.gov so you get one any month a
+            claim is processed instead of waiting for the paper copy. If you already paid anything toward Medicare
+            covered services, <a href="https://www.medicare.gov/publications/12039-qualified-medicare-beneficiary-program.pdf" target="_blank" rel="noopener">you have the right to a refund</a>.
+          </li>
+          <li>
+            <strong>If the provider will not stop, call Medicare at 1-800-633-4227.</strong> That is the 1 800 MEDICARE
+            line, with TTY users calling 1-877-486-2048. Medicare can confirm that you are in the QMB program, and it
+            can ask the provider to stop billing you and to refund payments you already made. In its joint statement,
+            CMS put it more firmly: it <a href="https://www.cms.gov/newsroom/press-releases/cfpb-cms-take-action-stop-illegal-billing-lowest-income-medicare-recipients" target="_blank" rel="noopener">can advise the provider to stop billing and to refund any payments</a>.
+          </li>
+          <li>
+            <strong>If a debt collector keeps calling, file a complaint with the CFPB.</strong> Use the complaint form
+            at consumerfinance.gov or call 1-855-411-2372. The CFPB forwards the complaint to the collection company.
+            <a href="https://www.cms.gov/newsroom/press-releases/cfpb-cms-take-action-stop-illegal-billing-lowest-income-medicare-recipients" target="_blank" rel="noopener">CMS and the CFPB stated together</a> that debt collectors may not collect on improper and
+            inaccurate bills to Medicare beneficiaries under the Fair Debt Collection Practices Act, and may not put
+            those bills on a credit report under the Fair Credit Reporting Act.
+          </li>
+        </ol>
+        <p class="callout">
+          "I am writing about account [number]. I am enrolled in the Qualified Medicare Beneficiary program, and
+          federal law prohibits billing me for Medicare deductibles, coinsurance or copayments. A copy of my Medicare
+          Summary Notice showing my QMB status is enclosed. Please recall this account from collections, correct your
+          records, and refund [amount] that I paid on [date]. Please confirm in writing within 30 days."
+        </p>
+        <p>
+          Keep the letter and the notice together with the collector's validation notice, because if the account
+          later shows up on a credit report the same packet is the dispute. The
+          <a class="inline" href="/guides/do-medical-bills-affect-your-credit/">guide to whether medical bills affect your credit</a> explains
+          what the bureaus must do with a disputed medical collection.
+        </p>
+
+        <h2 id="bad-debt-rule">The Medicare bad debt rule: what a hospital must do before it writes off your balance</h2>
+        <p>
+          Most Medicare patients are not in the QMB group, and for them the deductible and coinsurance are real debts.
+          What CMS controls here is the other side of the ledger. Medicare reimburses hospitals and certain other
+          providers for part of the cost sharing their Medicare patients never paid, but only when the provider can
+          show, under <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">42 CFR 413.89</a>, that reasonable collection efforts were made, that the debt was
+          actually uncollectible when claimed as worthless, and that sound business judgment established there was no
+          likelihood of recovery at any time in the future. The regulation then defines a reasonable collection effort
+          in detail, and because the hospital's reimbursement depends on following it, it describes what you can expect
+          to happen on a Medicare balance.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              What the Medicare bad debt regulation requires of a provider before an unpaid Medicare deductible or
+              coinsurance can be claimed as a bad debt, for cost reporting periods beginning on or after October 1,
+              2020. The provider must be able to document every row.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Requirement</th>
+                <th scope="col">What the regulation says</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>The first bill</td>
+                <td>The provider must issue a bill to the patient, or the party responsible for the patient's bills, on or before 120 days after the Medicare remittance advice for the claim, or after any secondary payer's remittance or notice of noncoverage, whichever is latest.</td>
+              </tr>
+              <tr>
+                <td>Same effort as other patients</td>
+                <td>The collection effort must be similar to the effort the provider makes to collect comparable amounts from patients who are not on Medicare.</td>
+              </tr>
+              <tr>
+                <td>Follow up</td>
+                <td>The effort must include other actions such as subsequent billings, collection letters and telephone calls, emails, text messages or personal contacts.</td>
+              </tr>
+              <tr>
+                <td>Minimum length</td>
+                <td>The effort must last at least 120 days from the first bill before the debt is written off, and a payment received during a 120 day period starts a new 120 day period.</td>
+              </tr>
+              <tr>
+                <td>Records</td>
+                <td>The provider must keep, and produce on request, its bad debt collection policy for Medicare and other patients, the account history showing the dates of bills, letters and calls, and the patient file with copies of the bills and notices.</td>
+              </tr>
+              <tr>
+                <td>Collection agencies</td>
+                <td>If an agency is used, the provider must credit the patient's account with the gross amount collected, treat the agency fee as its own administrative cost, and, before claiming the unpaid amount, stop all collection efforts and get the account back from the agency.</td>
+              </tr>
+              <tr>
+                <td>Patients found indigent</td>
+                <td>A patient the provider determines is indigent or medically indigent may have the debt deemed uncollectible with no collection effort at all, but the provider may not rely on the patient's say so alone and must weigh income, convertible assets and whether anyone else, such as a state Medicaid program, is responsible.</td>
+              </tr>
+              <tr>
+                <td>Patients with Medicaid</td>
+                <td>A patient who is also eligible for Medicaid may be treated as indigent. The provider must bill the state Medicaid program for the cost sharing where the state processes those claims, and must reduce the bad debt by whatever the state is obligated to pay.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">42 CFR 413.89, Bad debts, charity, and courtesy allowances, eCFR</a>.
+        </p>
+        <p>
+          Medicare does not cover the whole loss. Under the same <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">regulation</a>, a hospital's allowable
+          bad debt is reduced by 35 percent for cost reporting periods beginning in fiscal years after 2012, so the hospital
+          absorbs roughly a third of every Medicare balance it writes off. That shortfall is why a billing office will
+          keep working a Medicare coinsurance balance for the full period and often beyond it, and it is also why a
+          hospital has a real incentive to screen you for indigence or Medicaid rather than chase a balance it would
+          only partly recover.
+        </p>
+        <p>
+          Three things follow for a patient under <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">the regulation</a>. First, the stream of statements over the months after discharge is the
+          rule working as written; the <a class="inline" href="/guides/how-long-before-medical-bills-go-to-collections/">timeline guide</a>
+          shows how that period lines up with the point where accounts go to an agency. Second, if your income is low,
+          ask the hospital in writing to make an indigence determination or to screen you for its financial assistance
+          program, because the regulation lets a documented indigence finding end the collection effort, and the
+          <a class="inline" href="/guides/medical-bill-forgiveness/">medical bill forgiveness guide</a> explains what the hospital's own policy
+          must offer. Third, if a collector is still pursuing a Medicare coinsurance balance long after discharge, ask
+          the hospital in writing whether that amount has already been claimed as a Medicare bad debt, since the
+          regulation requires the account to be back from the agency before the claim is made.
+        </p>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            The bad debt rule is a condition of the hospital's reimbursement, not a right you can sue over. A hospital
+            that skips the steps risks its Medicare bad debt claim, not a penalty payable to you. Its value to a patient
+            is as leverage and as a map of what should have happened. This page is general information and is not
+            legal advice.
+          </p>
+        </div>
+
+        <h2 id="medicare-recovery">When Medicare itself is the collector: conditional payments and demand letters</h2>
+        <p>
+          The third CMS process is the one that surprises people most, because the letter comes from Medicare rather
+          than from a hospital. When Medicare pays for treatment after an accident, injury or illness that a liability
+          insurer, no fault policy or workers' compensation carrier should cover, the payment is conditional, and
+          Medicare expects to be repaid from any settlement, judgment or award. The Benefits Coordination and Recovery
+          Center handles the process, and <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">Medicare’s recovery process page</a> lays out the
+          sequence and the clocks.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              The Medicare conditional payment recovery sequence for a beneficiary with a liability, no fault or
+              workers' compensation case, with the deadlines the process sets.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Stage</th>
+                <th scope="col">What happens</th>
+                <th scope="col">Clock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Rights and Responsibilities letter</td>
+                <td>Sent once the case is reported and posted; explains what Medicare needs from you.</td>
+                <td class="num">Start</td>
+              </tr>
+              <tr>
+                <td>Conditional Payment Letter</td>
+                <td>Medicare's estimate of what it should be repaid, with a payment summary.</td>
+                <td class="num">Within 65 days of the first letter</td>
+              </tr>
+              <tr>
+                <td>Conditional Payment Notification</td>
+                <td>Issued instead when a settlement already exists; no response means a demand with no reduction for fees or costs.</td>
+                <td class="num">30 calendar days to respond</td>
+              </tr>
+              <tr>
+                <td>Disputes</td>
+                <td>Medicare reviews the claims you dispute and makes a determination.</td>
+                <td class="num">45 calendar days for review</td>
+              </tr>
+              <tr>
+                <td>Demand letter</td>
+                <td>The final amount, with waiver and appeal rights. Interest accrues from the letter's date and is assessed for each 30 day period the debt stays unresolved.</td>
+                <td class="num">Pay by the date in the letter</td>
+              </tr>
+              <tr>
+                <td>Intent to Refer letter</td>
+                <td>Sent if full payment or a valid documented defense has not arrived.</td>
+                <td class="num">Day 90 after the demand</td>
+              </tr>
+              <tr>
+                <td>Referral to the Treasury Department</td>
+                <td>The debt is referred for federal collection if still unresolved.</td>
+                <td class="num">150 days after the demand</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">Medicare’s Recovery Process, CMS</a>.
+        </p>
+        <p>
+          Two features set this apart from any hospital bill. Interest keeps running while a waiver or appeal is
+          pending, and a granted waiver or appeal produces a refund rather than stopping the clock, as the
+          <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">CMS page</a> spells out. And the endpoint is not a private agency but the Treasury, with
+          the Department of Justice available for legal action.
+          Conditional payment questions go to the Benefits Coordination and Recovery Center at 1-855-798-2627. Before
+          paying, compare the payment summary against your own records line by line, since the summary lists the
+          claims Medicare believes belong to the case, and
+          <a class="inline" href="/guides/how-to-read-a-hospital-bill/">the guide to reading a hospital bill</a> shows how to match dates of
+          service and codes.
+        </p>
+
+        <h2 id="medicare-denied-claim">When the balance exists because Medicare denied the claim</h2>
+        <p>
+          A large share of Medicare collection problems start with a claim Medicare refused to pay, which leaves the
+          provider billing you for the full charge. That is a coverage dispute, and the collector has no say in it.
+          Your Medicare Summary Notice lists every claim, what Medicare paid and what you may be billed, and it carries
+          the appeal deadline. Under <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare" target="_blank" rel="noopener">the Original Medicare appeals process</a>, you must file your
+          level 1 appeal, a redetermination, by the date printed on the notice, and you generally get a decision from
+          the Medicare Administrative Contractor within 60 days after it receives the appeal. A late appeal can still
+          be accepted for good cause, such as an illness or accident that delayed you.
+        </p>
+        <p>
+          While the appeal is pending, tell the provider and any collector in writing that the claim is under appeal
+          with Medicare and ask them to hold the account. Request an itemized statement at the same time, because an
+          appeal often turns on whether the service was coded correctly, and the
+          <a class="inline" href="/guides/itemized-hospital-bill/">itemized hospital bill guide</a> explains how to get one. If you have a
+          Medicare Advantage plan, the plan sends its own explanation of benefits in place of the notice, and
+          <a class="inline" href="/guides/what-is-an-eob/">the guide to reading an EOB</a> covers what each column means.
+        </p>
+
+        <h2 id="who-to-call">Who to call about a medical debt collection problem on Medicare</h2>
+        <p>
+          Because three agencies and one federal help desk each own a piece of the problem, the fastest route is to
+          match your situation to the right line before you dial. The table lists the CMS and federal contacts for
+          each situation, all taken from the agencies' own pages.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Where to take each kind of Medicare collection problem. The No Surprises Help Desk reviews surprise
+              billing complaints, investigates compliance with the federal rules under its jurisdiction, and refers
+              complaints to other federal or state enforcement authorities when needed. State Health Insurance
+              Assistance Programs help people with Medicare file a complaint or an appeal at no charge.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Situation</th>
+                <th scope="col">Who handles it</th>
+                <th scope="col">Contact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>A provider keeps billing a QMB enrollee for cost sharing</td>
+                <td>Medicare</td>
+                <td class="num">1-800-633-4227</td>
+              </tr>
+              <tr>
+                <td>A debt collector is pursuing a bill you do not owe, or reporting it</td>
+                <td>Consumer Financial Protection Bureau</td>
+                <td class="num">1-855-411-2372</td>
+              </tr>
+              <tr>
+                <td>A surprise bill from an out of network provider or facility</td>
+                <td>No Surprises Help Desk, run by CMS</td>
+                <td class="num">1-800-985-3059</td>
+              </tr>
+              <tr>
+                <td>A conditional payment or demand letter from Medicare</td>
+                <td>Benefits Coordination and Recovery Center</td>
+                <td class="num">1-855-798-2627</td>
+              </tr>
+              <tr>
+                <td>Help filing a Medicare appeal or complaint</td>
+                <td>Your State Health Insurance Assistance Program</td>
+                <td class="num">Listed at Medicare.gov</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: <a href="https://www.medicare.gov/publications/12039-qualified-medicare-beneficiary-program.pdf" target="_blank" rel="noopener">Medicare QMB fact sheet</a>,
+          <a href="https://www.cms.gov/medical-bill-rights/help/submit-a-complaint" target="_blank" rel="noopener">CMS No Surprises Help Desk</a>,
+          <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">Medicare’s Recovery Process</a> and
+          <a href="https://www.medicare.gov/talk-to-someone" target="_blank" rel="noopener">Contact Medicare, Medicare.gov</a>.
+        </p>
+        <p>
+          The help desk takes questions as well as complaints, <a href="https://www.cms.gov/medical-bill-rights/help/submit-a-complaint" target="_blank" rel="noopener">says it will get in touch within 60 days</a>
+          if it needs more from you, and works in English, Spanish and more than 350 other languages. If the bill came
+          from an out of network provider, the <a class="inline" href="/guides/out-of-network-balance-billing/">out of network balance billing guide</a>
+          explains which protections apply to which kind of coverage. The 1 800 MEDICARE line lets you
+          <a href="https://www.medicare.gov/talk-to-someone" target="_blank" rel="noopener">talk or chat with a real person 24 hours a day, 7 days a week</a> except on some federal
+          holidays, and the same Contact Medicare page links to the State Health Insurance Assistance Programs, which
+          help people with Medicare file a complaint or an appeal.
+        </p>
+
+        <h2 id="put-rules-to-work">How to put the CMS rules to work on a collection letter</h2>
+        <p>
+          A collection letter on a Medicare balance deserves the same first move as any other: get the collector's
+          validation notice, dispute in writing within the window, and make the collector verify the debt. The
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">medical bill dispute guide</a> walks through that letter. What changes on
+          Medicare is the second move, which is to sort the balance into one of four boxes and answer each with the
+          rule that governs it.
+        </p>
+        <ol>
+          <li>
+            <strong>Pull the Medicare Summary Notice for the date of service.</strong> It tells you whether the claim
+            was paid, what Medicare said you may be billed, and whether you are in the QMB group. A balance higher than
+            the figure on the notice deserves a question before it is treated as a debt.
+          </li>
+          <li>
+            <strong>If you are a QMB, the balance is prohibited.</strong> Send the provider and the collector the
+            letter above with the notice attached, and ask for a refund of anything paid, which
+            <a href="https://www.cms.gov/files/document/mln7936176-prohibition-billing-qualified-medicare-beneficiaries.pdf" target="_blank" rel="noopener">CMS requires the provider to give</a>. If billing continues, call
+            Medicare; if collection continues, complain to the CFPB.
+          </li>
+          <li>
+            <strong>If Medicare denied the claim, appeal.</strong> File <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare" target="_blank" rel="noopener">by the date on the notice</a> and tell the collector
+            the claim is under appeal. A denial reversed on appeal usually leaves a cost sharing balance far below the
+            full charge.
+          </li>
+          <li>
+            <strong>If the balance is real cost sharing, use the bad debt rule.</strong> Ask the hospital in writing for
+            its financial assistance screening and an indigence determination if your income is low, ask whether the
+            account has been claimed as a Medicare bad debt, and ask for a payment plan. A hospital that documents
+            indigence can end the collection effort under <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89" target="_blank" rel="noopener">the regulation</a>, and a hospital that has
+            already claimed the bad debt should not have an agency still working it.
+          </li>
+          <li>
+            <strong>If the letter is a Medicare demand, work the clock.</strong> Dispute claims that do not belong to
+            the case, request a waiver or appeal if the facts support one, and remember that
+            <a href="https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process" target="_blank" rel="noopener">interest runs from the demand date</a> regardless.
+          </li>
+        </ol>
+        <p>
+          Every one of these steps is stronger with an itemized bill in hand, because the QMB rule, the appeal and the
+          bad debt rule all turn on specific claims and dates rather than on a lump sum. Request it from the provider
+          first, then compare it to the notice, and only then decide what, if anything, is actually owed.
+        </p>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>Does CMS regulate medical debt collectors?</summary>
+          <p>
+            No. CMS runs Medicare and oversees state Medicaid programs, and it writes the rules providers agree to when
+            they enroll in Medicare. Debt collectors are governed by the Fair Debt Collection Practices Act, which the
+            Consumer Financial Protection Bureau enforces. CMS matters to a collection problem because its rules decide
+            whether a Medicare patient could be billed at all, and how a hospital must pursue a Medicare balance before
+            writing it off.
+          </p>
+        </details>
+        <details>
+          <summary>Can a hospital send a Medicare patient to collections?</summary>
+          <p>
+            Yes, for a deductible, coinsurance or copayment the patient actually owes. The Medicare bad debt rule does
+            not forbid collection agencies; it requires the hospital to bill the patient, keep up a collection effort
+            for at least 120 days that matches what it does for other patients, and, if it used an agency, get the
+            account back before it claims the unpaid amount from Medicare. The exception is a patient in the Qualified
+            Medicare Beneficiary group, who cannot be billed for Medicare cost sharing at all.
+          </p>
+        </details>
+        <details>
+          <summary>Can a provider bill me for a copay if I am in the QMB program?</summary>
+          <p>
+            No. Federal law prohibits Medicare providers and suppliers, including pharmacies, from billing anyone in the
+            Qualified Medicare Beneficiary group for Medicare Part A or Part B deductibles, coinsurance or copayments.
+            The rule applies to Original Medicare and Medicare Advantage providers, whether or not they accept Medicaid,
+            and even when the state Medicaid program pays nothing toward the cost sharing.
+          </p>
+        </details>
+        <details>
+          <summary>What if the provider says Medicaid did not pay, so I owe the balance?</summary>
+          <p>
+            The provider is still not allowed to bill you. CMS instructs providers that they must not bill a QMB even if
+            they do not receive full payment from Medicaid, and that they may face sanctions for doing so. The provider
+            may bill the state Medicaid program for the cost sharing, and some provider types can claim the unpaid
+            amount as a Medicare bad debt, but the patient is not the one who pays.
+          </p>
+        </details>
+        <details>
+          <summary>How do I prove I am in the QMB program?</summary>
+          <p>
+            Show your Medicare card together with your Medicaid card or QMB card at each visit. For a bill that already
+            arrived, send a copy of your Medicare Summary Notice, which states that you are in the QMB program and
+            should not be billed if you have Original Medicare. If the provider still will not stop, call Medicare at
+            1-800-633-4227 and it can confirm your enrollment and ask the provider to stop billing and refund what you
+            paid.
+          </p>
+        </details>
+        <details>
+          <summary>Can I get a refund of QMB cost sharing I already paid?</summary>
+          <p>
+            Yes. Medicare tells QMB enrollees that if they have already paid on a bill for services and items Medicare
+            covers, they have the right to a refund, and CMS instructs providers to refund any QMB cost sharing money
+            they collected and to recall bills already sent to collections. Ask the provider in writing, and if it
+            refuses, call Medicare, which can ask the provider to refund the payments.
+          </p>
+        </details>
+        <details>
+          <summary>What is the 120 day collection period in the Medicare bad debt rule?</summary>
+          <p>
+            It is the minimum length of the collection effort a provider must make before it can write off an unpaid
+            Medicare deductible or coinsurance and claim it from Medicare. The effort must last at least 120 days from
+            the first bill, and any payment received during a 120 day period starts a new 120 day period. The provider
+            also has to send that first bill within 120 days of the Medicare remittance advice for the claim.
+          </p>
+        </details>
+        <details>
+          <summary>What happens if I ignore a Medicare demand letter?</summary>
+          <p>
+            Interest accrues from the date of the demand letter and is assessed for each 30 day period the debt remains
+            unresolved. If Medicare has not received full payment or a valid documented defense, it sends an Intent to
+            Refer letter at day 90 and refers the debt to the Treasury Department at 150 days after the demand.
+            Requesting a waiver or an appeal does not stop interest, but a granted waiver or appeal results in a refund.
+          </p>
+        </details>
+        <details>
+          <summary>Who do I call about a medical debt collection problem on Medicare?</summary>
+          <p>
+            For a provider billing a QMB enrollee, call Medicare at 1-800-633-4227. For a debt collector pursuing or
+            reporting a bill you do not owe, call the Consumer Financial Protection Bureau at 1-855-411-2372 or use its
+            online complaint form. For a conditional payment or demand letter from Medicare, call the Benefits
+            Coordination and Recovery Center at 1-855-798-2627. For a surprise bill, the No Surprises Help Desk is
+            1-800-985-3059, and your State Health Insurance Assistance Program can help with an appeal or complaint.
+          </p>
+        </details>
+        <details>
+          <summary>What are the income limits for the QMB program in 2026?</summary>
+          <p>
+            The federal monthly income limit for 2026 is $1,350 for an individual and $1,824 for a married couple, with
+            resource limits of $9,950 and $14,910. The limits are slightly higher in Alaska and Hawaii, some states set
+            higher limits of their own, and the figures go up each year. Your state Medicaid office handles
+            applications.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Check the Medicare balance before you pay the collector</h2>
+            <p>A collection letter on a Medicare account often traces back to a claim that was denied, coded wrong or billed to the wrong person. Snap a photo of the itemized bill and MedAdvocate reviews each charge, flags what is worth questioning, and helps you write the dispute letter, all for a flat 29 dollars.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=medical-debt-collection-cms"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=medical-debt-collection-cms"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">See what the hospital should have billed</h2>
+          <p>Medicare sets what a provider may charge you for each service, and the bill does not always match. Upload the itemized statement and MedAdvocate compares the charges line by line, points out the ones to question, and drafts your letter to the billing office for a flat 29 dollars.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=medical-debt-collection-cms"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=medical-debt-collection-cms"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Medical Debt Collection CMS Rules for Medicare Patients",
+        "description": "CMS does not police debt collectors, but its Medicare rules decide whether you can be billed at all and how a hospital must pursue a Medicare balance before writing it off.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-05",
+        "dateModified": "2026-12-05",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/medical-debt-collection-cms/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does CMS regulate medical debt collectors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. CMS runs Medicare and oversees state Medicaid programs, and it writes the rules providers agree to when they enroll in Medicare. Debt collectors are governed by the Fair Debt Collection Practices Act, which the Consumer Financial Protection Bureau enforces. CMS matters to a collection problem because its rules decide whether a Medicare patient could be billed at all, and how a hospital must pursue a Medicare balance before writing it off."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a hospital send a Medicare patient to collections?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, for a deductible, coinsurance or copayment the patient actually owes. The Medicare bad debt rule does not forbid collection agencies; it requires the hospital to bill the patient, keep up a collection effort for at least 120 days that matches what it does for other patients, and, if it used an agency, get the account back before it claims the unpaid amount from Medicare. The exception is a patient in the Qualified Medicare Beneficiary group, who cannot be billed for Medicare cost sharing at all."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a provider bill me for a copay if I am in the QMB program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Federal law prohibits Medicare providers and suppliers, including pharmacies, from billing anyone in the Qualified Medicare Beneficiary group for Medicare Part A or Part B deductibles, coinsurance or copayments. The rule applies to Original Medicare and Medicare Advantage providers, whether or not they accept Medicaid, and even when the state Medicaid program pays nothing toward the cost sharing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the provider says Medicaid did not pay, so I owe the balance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The provider is still not allowed to bill you. CMS instructs providers that they must not bill a QMB even if they do not receive full payment from Medicaid, and that they may face sanctions for doing so. The provider may bill the state Medicaid program for the cost sharing, and some provider types can claim the unpaid amount as a Medicare bad debt, but the patient is not the one who pays."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I prove I am in the QMB program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Show your Medicare card together with your Medicaid card or QMB card at each visit. For a bill that already arrived, send a copy of your Medicare Summary Notice, which states that you are in the QMB program and should not be billed if you have Original Medicare. If the provider still will not stop, call Medicare at 1-800-633-4227 and it can confirm your enrollment and ask the provider to stop billing and refund what you paid."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund of QMB cost sharing I already paid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Medicare tells QMB enrollees that if they have already paid on a bill for services and items Medicare covers, they have the right to a refund, and CMS instructs providers to refund any QMB cost sharing money they collected and to recall bills already sent to collections. Ask the provider in writing, and if it refuses, call Medicare, which can ask the provider to refund the payments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the 120 day collection period in the Medicare bad debt rule?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the minimum length of the collection effort a provider must make before it can write off an unpaid Medicare deductible or coinsurance and claim it from Medicare. The effort must last at least 120 days from the first bill, and any payment received during a 120 day period starts a new 120 day period. The provider also has to send that first bill within 120 days of the Medicare remittance advice for the claim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I ignore a Medicare demand letter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Interest accrues from the date of the demand letter and is assessed for each 30 day period the debt remains unresolved. If Medicare has not received full payment or a valid documented defense, it sends an Intent to Refer letter at day 90 and refers the debt to the Treasury Department at 150 days after the demand. Requesting a waiver or an appeal does not stop interest, but a granted waiver or appeal results in a refund."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who do I call about a medical debt collection problem on Medicare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a provider billing a QMB enrollee, call Medicare at 1-800-633-4227. For a debt collector pursuing or reporting a bill you do not owe, call the Consumer Financial Protection Bureau at 1-855-411-2372 or use its online complaint form. For a conditional payment or demand letter from Medicare, call the Benefits Coordination and Recovery Center at 1-855-798-2627. For a surprise bill, the No Surprises Help Desk is 1-800-985-3059, and your State Health Insurance Assistance Program can help with an appeal or complaint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the income limits for the QMB program in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The federal monthly income limit for 2026 is $1,350 for an individual and $1,824 for a married couple, with resource limits of $9,950 and $14,910. The limits are slightly higher in Alaska and Hawaii, some states set higher limits of their own, and the figures go up each year. Your state Medicaid office handles applications."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
