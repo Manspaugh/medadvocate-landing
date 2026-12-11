@@ -203,7 +203,7 @@
 
         <h2 id="what-is-a-ub-04-form">What is a UB-04 form and who uses it</h2>
         <p>
-          The UB-04 is a uniform institutional bill. CMS describes it as a form "suitable for use in billing multiple third
+          The UB-04 is a uniform institutional bill. CMS describes it in <a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c25.pdf" target="_blank" rel="noopener">chapter 25 of the Medicare Claims Processing Manual</a> as a form "suitable for use in billing multiple third
           party payers," which is why a Medicare claim, a Medicaid claim and a Blue Cross claim from the same hospital all
           look alike. The National Uniform Billing Committee, known as the NUBC, designs the form and maintains the lists of
           approved codes that go in its boxes, and CMS keeps the older CMS-1450 designation on it, according to the
@@ -221,7 +221,7 @@
         <p>
           That electronic twin is the 837I, the HIPAA standard transaction for institutional claims. The same booklet explains
           that Medicare requires initial claims to be submitted electronically unless the provider meets an exception under the
-          Administrative Simplification Compliance Act, and the main exception is an institution with fewer than 25 full time
+          Administrative Simplification Compliance Act, and the exceptions include an institution with fewer than 25 full time
           equivalent employees. CMS makes the data elements on the paper form match the electronic specification so that one
           processing system can handle both. In practice this means your hospital probably never printed a UB-04 for your visit,
           but every box on it still exists as a field in the claim file, and a billing office can print it in UB-04 layout on
@@ -246,8 +246,8 @@
             <span class="note-title">Good to know</span>
           </div>
           <p class="note-body">
-            The red ink on a printed UB-04 is not decoration. CMS says the colors are needed so the form can be read by
-            machine, which is why it tells providers not to submit photocopies or downloaded versions and why a copy you
+            The colored ink on an official printed UB-04 is not decoration. CMS says the colors are needed so the form can be read by
+            machine, which is why it tells providers not to submit downloaded copies and why a copy you
             receive may be a plain black and white printout instead, per the
             <a href="https://www.cms.gov/medicare/coding-billing/electronic-billing/institutional-paper-claim-form" target="_blank" rel="noopener">CMS institutional paper claim form page</a>. The information is the same either way.
           </p>
@@ -255,7 +255,7 @@
 
         <h2 id="ub-04-vs-cms-1500">UB-04 vs CMS-1500: the two claim forms behind your care</h2>
         <p>
-          Most hospital visits generate two different claim forms, and knowing which is which explains why you can get two
+          A hospital visit where a doctor treats you inside a facility generates two different claim forms, and knowing which is which explains why you can get two
           bills for one visit. The facility files a UB-04. The physician, surgeon, anesthesiologist, radiologist or pathologist
           who treated you files a CMS-1500, the professional claim form, either on paper or as its electronic version, the
           837P. CMS describes the CMS-1500 as the standard paper claim form that non institutional providers and suppliers use,
@@ -279,7 +279,7 @@
               <tr>
                 <td>Who files it</td>
                 <td>Institutional providers: hospitals, skilled nursing facilities, home health agencies, hospices, clinics such as FQHCs and RHCs, dialysis facilities</td>
-                <td>Non institutional providers and suppliers: physicians, other practitioners, ambulance services, labs, medical equipment suppliers</td>
+                <td>Non institutional providers and suppliers: physicians, nurse practitioners and other practitioners, ambulance services, medical equipment suppliers</td>
               </tr>
               <tr>
                 <td>Who designs and maintains it</td>
@@ -368,7 +368,7 @@
               <tr>
                 <td class="num">FL 8 to 11</td>
                 <td>Patient name, address, birth date, sex</td>
-                <td>Your identifying details. A wrong birth date or misspelled name is a common reason a claim is denied.</td>
+                <td>Your identifying details. A wrong birth date or misspelled name can cause a claim to be denied.</td>
               </tr>
               <tr>
                 <td class="num">FL 12 to 15</td>
@@ -443,7 +443,7 @@
               <tr>
                 <td class="num">FL 58 to 62</td>
                 <td>Insured's name, relationship, member ID, group name and number</td>
-                <td>The coverage the claim was sent under. Wrong member or group numbers are a frequent cause of denials.</td>
+                <td>The coverage the claim was sent under. Wrong member or group numbers can cause a denial.</td>
               </tr>
               <tr>
                 <td class="num">FL 63</td>
@@ -488,7 +488,7 @@
           <a href="https://health.maryland.gov/mmcp/provider/Documents/ffs-billing/UB04-Hospital-Billing-Instructions%20(1).pdf" target="_blank" rel="noopener">Maryland Medicaid UB-04 hospital billing instructions, revised May 2025</a>.
         </p>
         <p>
-          A few boxes are empty by design. Medicare does not use FL 7, FL 29, FL 30 or FL 37, and it ignores FL 2, FL 13, FL 16
+          A few boxes are empty by design. Medicare does not use FL 7, FL 29, FL 30 or FL 37, does not require FL 16, and ignores FL 2, FL 13
           and FL 53 if a facility fills them in, according to <a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c25.pdf" target="_blank" rel="noopener">chapter 25</a>. An empty box is not a sign that
           something was left out.
         </p>
@@ -498,8 +498,8 @@
           The type of bill is the first code worth decoding, because it tells you how the hospital classified your visit.
           <a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c25.pdf" target="_blank" rel="noopener">Chapter 25</a> explains the structure: a four digit code with a leading zero, where the second digit
           identifies the type of facility, the third classifies the type of care, and the fourth is a frequency code showing
-          where this bill falls in the sequence for one episode. CMS ignores the leading zero, so many payers and state Medicaid
-          programs, Maryland among them, write the same code with three digits.
+          where this bill falls in the sequence for one episode. CMS ignores the leading zero, so some payers, Maryland Medicaid
+          among them, write the same code with three digits.
         </p>
         <div class="data-table-wrap">
           <table class="data-table">
@@ -537,7 +537,7 @@
         </p>
         <p>
           The practical use is spotting status. A night in the hospital can be billed as inpatient under 011X or as outpatient
-          observation under 013X, and the two are paid very differently by Medicare and by most plans. If you believed you were
+          observation under 013X, and the two can be paid differently. If you believed you were
           admitted and the type of bill says outpatient, that is the first question to ask, and our guide to reading a hospital
           bill walks through <a class="inline" href="/guides/how-to-read-a-hospital-bill/">observation versus inpatient status</a>. Look at the same time
           for condition code 44 in FL 18 to 28, which the <a href="https://health.maryland.gov/mmcp/provider/Documents/ffs-billing/UB04-Hospital-Billing-Instructions%20(1).pdf" target="_blank" rel="noopener">Maryland instructions</a> define as an inpatient admission
@@ -611,8 +611,7 @@
         <h2 id="status-and-diagnosis-codes">Discharge status, diagnosis and procedure codes</h2>
         <p>
           Several smaller boxes change how a claim is paid even though they carry no dollar amounts. FL 17, the patient
-          discharge status, records where you went at the end of the billing period, and Medicare pays some inpatient stays
-          differently when the patient transfers rather than goes home. The <a href="https://health.maryland.gov/mmcp/provider/Documents/ffs-billing/UB04-Hospital-Billing-Instructions%20(1).pdf" target="_blank" rel="noopener">Maryland instructions</a> list the
+          discharge status, records where you went at the end of the billing period. The <a href="https://health.maryland.gov/mmcp/provider/Documents/ffs-billing/UB04-Hospital-Billing-Instructions%20(1).pdf" target="_blank" rel="noopener">Maryland instructions</a> list the
           codes: 01 is discharged home or to self care, 02 is transferred to another short term hospital, 03 is a Medicare
           certified skilled nursing facility, 06 is home under the care of a home health agency, 07 is left against medical
           advice, 20 is expired, and 30 is still a patient, used on interim bills.
@@ -679,9 +678,9 @@
           </li>
           <li>
             <span class="flag-name">Emergency level in FL 44</span>
-            An emergency room line under revenue code 045X carries a HCPCS code from 99281 to 99285 that sets the level of
-            the facility fee. A higher level than the visit warranted is one of the most common disputes, covered in our
-            guide to the <a class="inline" href="/guides/er-bill/">ER bill</a>.
+            An emergency room line under revenue code 045X carries a HCPCS code that sets the level of the visit. A
+            higher level than the visit warranted is worth questioning, and our
+            guide to the <a class="inline" href="/guides/er-bill/">ER bill</a> explains the levels.
           </li>
           <li>
             <span class="flag-name">Professional fees under 096X to 098X</span>
@@ -700,7 +699,7 @@
           </li>
           <li>
             <span class="flag-name">Noncovered charges in FL 48</span>
-            Anything the facility itself flagged as noncovered is a line you should expect to be billed for in full, so
+            Anything the facility itself flagged as noncovered is a line it expects the payer to refuse, so
             check whether it was a service you asked for or agreed to.
           </li>
         </ul>
@@ -767,7 +766,7 @@
         <details>
           <summary>What is the difference between a UB-04 and a CMS-1500?</summary>
           <p>
-            The UB-04 is the institutional claim form, used by facilities, and its electronic version is the 837I. The CMS-1500 is the professional claim form, used by physicians, other practitioners and suppliers, and its electronic version is the 837P. A hospital visit usually produces both: the facility charge on a UB-04 and the doctor's charge on a CMS-1500, which is why you can receive two bills for one visit.
+            The UB-04 is the institutional claim form, used by facilities, and its electronic version is the 837I. The CMS-1500 is the professional claim form, used by physicians, other practitioners and suppliers, and its electronic version is the 837P. A hospital visit where a doctor treats you in a facility produces both: the facility charge on a UB-04 and the doctor's charge on a CMS-1500, which is why you can receive two bills for one visit.
           </p>
         </details>
         <details>
@@ -813,7 +812,7 @@
         <section class="cta cta-feature" aria-labelledby="cta1-title">
           <div class="cta-content">
             <h2 id="cta1-title">Let MedAdvocate read the claim with you</h2>
-            <p>A UB-04 is written for payers, not patients. Snap a photo of your hospital statement and MedAdvocate explains each revenue code and charge in plain language, flags lines worth questioning and helps you write the request for the claim form or the dispute letter, all for a flat 29 dollars.</p>
+            <p>A UB-04 is written for payers, not patients. Snap a photo of your hospital bill and MedAdvocate explains each charge in plain language, flags lines worth questioning and helps you write the dispute letter, all for a flat 29 dollars.</p>
             <div class="store-row">
               <a
                 class="store-badge"
@@ -1072,7 +1071,7 @@
             "name": "What is the difference between a UB-04 and a CMS-1500?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The UB-04 is the institutional claim form, used by facilities, and its electronic version is the 837I. The CMS-1500 is the professional claim form, used by physicians, other practitioners and suppliers, and its electronic version is the 837P. A hospital visit usually produces both: the facility charge on a UB-04 and the doctor's charge on a CMS-1500, which is why you can receive two bills for one visit."
+              "text": "The UB-04 is the institutional claim form, used by facilities, and its electronic version is the 837I. The CMS-1500 is the professional claim form, used by physicians, other practitioners and suppliers, and its electronic version is the 837P. A hospital visit where a doctor treats you in a facility produces both: the facility charge on a UB-04 and the doctor's charge on a CMS-1500, which is why you can receive two bills for one visit."
           }
           },
           {
