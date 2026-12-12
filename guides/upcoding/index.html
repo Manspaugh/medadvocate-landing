@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What Is Upcoding in Medical Billing and How to Spot It</title>
+    <meta
+      name="description"
+      content="Upcoding is billing a service at a higher, more expensive level than the care delivered or documented. See the common examples, how visit levels work, whether it is illegal, how to check your own bill and where to dispute or report it."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/upcoding/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="What Is Upcoding in Medical Billing and How to Spot It"
+    />
+    <meta
+      property="og:description"
+      content="Upcoding is billing a service at a higher, more expensive level than the care delivered or documented. See the common examples, how visit levels work, whether it is illegal, how to check your own bill and where to dispute or report it."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/upcoding/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="What Is Upcoding in Medical Billing and How to Spot It"
+    />
+    <meta
+      name="twitter:description"
+      content="Upcoding is billing a service at a higher, more expensive level than the care delivered or documented. See the common examples, how visit levels work, whether it is illegal, how to check your own bill and where to dispute or report it."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>What Is Upcoding in Medical Billing</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">Upcoding is when a provider bills for a more expensive service than the one actually delivered or documented, for example billing a short, simple visit at the highest complexity level. The Centers for Medicare and Medicaid Services defines it as <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">knowingly billing for services at a higher complexity level than the services provided or documented in medical records</a>, and lists it as both a form of Medicare fraud and a form of abuse. It shows up on patient bills most often as an inflated emergency room or office visit level, a return visit billed as a new patient, or a hospital stay coded at a higher severity than the chart supports, and you can catch it by comparing the billed code with what happened and asking for a coding review.</p>
+
+        <h2 id="what-upcoding-means">What upcoding means on a medical bill</h2>
+        <p>
+          Every charge on a medical bill is built from codes. A CPT or HCPCS code
+          names the service, an ICD-10 code names the diagnosis, and for a hospital
+          stay a diagnosis related group, known as a DRG, sets the payment for the
+          whole admission. Upcoding is when one of those codes is chosen because it
+          pays more, not because it describes what happened. The Centers for
+          Medicare and Medicaid Services puts it plainly in its
+          <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">Medicare Fraud and Abuse booklet</a>:
+          upcoding is "knowingly billing for services at a higher complexity level
+          than the services provided or documented in medical records," and it
+          appears on both the fraud list and the abuse list, with the difference
+          coming down to intent and knowledge.
+        </p>
+        <p>
+          The word "documented" matters. A provider is paid based on what the
+          medical record supports, so a code can be an upcode even when the
+          clinician believes the visit was complicated, if the chart does not show
+          it. That is also why upcoding is checkable. The bill makes a claim about
+          what happened, and the record either backs it up or it does not. Our
+          guide to <a class="inline" href="/guides/how-to-read-a-hospital-bill/">how to read a hospital bill</a>
+          walks through where each code sits on the statement.
+        </p>
+        <p>
+          Upcoding is not the same as a high bill. A long, complicated emergency
+          visit should be billed at a high level, and a hospital stay with several
+          serious complications should fall into a high severity DRG. The problem is
+          the mismatch: a brief visit for a minor problem billed as if it were
+          complex, a routine follow up billed as a new patient visit, or a
+          diagnosis added to the chart that no treatment ever followed.
+        </p>
+
+        <h2 id="upcoding-examples">Examples of upcoding patients actually see</h2>
+        <p>
+          Most upcoding happens in a handful of predictable places, because those
+          are the codes where a small change in the number produces a large change
+          in the price. These are the patterns worth knowing before you open an
+          itemized bill.
+        </p>
+        <ul class="flags">
+          <li>
+            <span class="flag-name">Emergency visit level</span>
+            An emergency department visit is billed at one of five levels. A short
+            visit for a sprain or a prescription refill billed at the top level is
+            the classic example, and it affects both the hospital's facility charge
+            and the physician's charge.
+          </li>
+          <li>
+            <span class="flag-name">Office visit level</span>
+            Office visits also run from level one to level five. A ten minute check
+            in billed as a high complexity visit is upcoding, even though the code
+            looks ordinary on the statement.
+          </li>
+          <li>
+            <span class="flag-name">New patient instead of established</span>
+            New patient visits pay more than return visits. Billing a patient the
+            practice has seen recently as a new patient raises the charge without
+            changing the care.
+          </li>
+          <li>
+            <span class="flag-name">Inpatient severity</span>
+            Hospital stays are grouped by severity, and the highest severity group
+            pays the most. Coding a stay as having a major complication when the
+            record shows only a minor one moves the whole admission into a more
+            expensive group.
+          </li>
+          <li>
+            <span class="flag-name">A separate visit added to a procedure</span>
+            Modifier 25 lets a provider bill an office visit on the same day as a
+            procedure, but only when the visit was significant and separate from
+            the procedure. Attaching it to every procedure is upcoding.
+          </li>
+          <li>
+            <span class="flag-name">Diagnoses that pay the plan</span>
+            In Medicare Advantage, the plan is paid more for sicker members, so a
+            diagnosis recorded during a home visit or chart review that never leads
+            to any care is a form of upcoding aimed at the insurer's payment, not
+            your bill.
+          </li>
+        </ul>
+        <p>
+          CMS gives the modifier 25 example itself. Its
+          <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">fraud and abuse booklet</a>
+          says upcoding occurs when a provider uses the modifier to claim payment
+          for an evaluation and management service that was medically unnecessary,
+          not distinctly separate from the procedure, or not above and beyond the
+          care usually associated with it. The same booklet notes that new patient
+          visits are paid at higher rates than established patient follow ups, which
+          is why the new versus established distinction is a target.
+        </p>
+
+        <h2 id="visit-levels">How visit levels work and why they drive upcoding</h2>
+        <p>
+          The visit level is the single most common place for a bill to drift
+          upward, so it helps to know what the levels mean. Since 2023, emergency
+          department codes 99281 through 99285 are chosen by the level of medical
+          decision making alone. The American Medical Association's
+          <a href="https://www.ama-assn.org/system/files/2023-e-m-descriptors-guidelines.pdf" target="_blank" rel="noopener">2023 CPT evaluation and management descriptors</a>
+          state that time is not a factor for emergency department levels, because
+          emergency care is delivered at variable intensity across several patients
+          at once, and that no distinction is made between new and established
+          patients in the emergency department.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Emergency department visit levels. Each level is defined by the
+              medical decision making the visit required, as written in the CPT
+              code descriptors. The charge rises with the level, and both the
+              hospital and the treating physician bill a level for the same visit.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Level</th>
+                <th scope="col">What the descriptor requires</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">99281</td>
+                <td>Level 1</td>
+                <td>A visit that may not require the presence of a physician or other qualified health care professional</td>
+              </tr>
+              <tr>
+                <td class="num">99282</td>
+                <td>Level 2</td>
+                <td>Medically appropriate history or examination and straightforward medical decision making</td>
+              </tr>
+              <tr>
+                <td class="num">99283</td>
+                <td>Level 3</td>
+                <td>Medically appropriate history or examination and a low level of medical decision making</td>
+              </tr>
+              <tr>
+                <td class="num">99284</td>
+                <td>Level 4</td>
+                <td>Medically appropriate history or examination and a moderate level of medical decision making</td>
+              </tr>
+              <tr>
+                <td class="num">99285</td>
+                <td>Level 5</td>
+                <td>Medically appropriate history or examination and a high level of medical decision making</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: <a href="https://www.ama-assn.org/system/files/2023-e-m-descriptors-guidelines.pdf" target="_blank" rel="noopener">2023 CPT E/M descriptors and guidelines</a>, American Medical Association, emergency department services codes 99281 through 99285.
+        </p>
+        <p>
+          Office visits work the same way with two code families: 99202 through
+          99205 for new patients and 99212 through 99215 for established patients.
+          The CMS
+          <a href="https://www.cms.gov/files/document/mln006764-evaluation-management-services.pdf" target="_blank" rel="noopener">Evaluation and Management Services guide</a>
+          defines a new patient as someone who has not received professional
+          services from the physician, or another physician of the same specialty in
+          the same group practice, within the previous 3 years. If you saw the same
+          practice last year and the bill shows a new patient code, that is a
+          question to ask. The same guide says only one initial hospital or
+          observation visit code may be billed per calendar date, which is why a
+          second admission charge on the same day is another line to check.
+        </p>
+        <p>
+          For an emergency visit, the hospital bills a facility level and the
+          treating physician bills a professional level, on separate claims, so the
+          two levels for one visit do not always match. Our guide to the
+          <a class="inline" href="/guides/facility-fee/">facility fee</a> explains how
+          that charge is built, and our <a class="inline" href="/guides/er-bill/">ER bill guide</a>
+          covers how to read the level on an emergency statement.
+        </p>
+
+        <h2 id="how-common-is-upcoding">How common upcoding is</h2>
+        <p>
+          No one can say exactly how much billing is upcoded, because the same shift
+          toward higher codes can come from sicker patients, more services per
+          visit, or coding that outruns the care. What the data does show is that
+          the share of visits billed at high levels has climbed steadily for two
+          decades, in every outpatient setting, and that federal auditors have found
+          patterns in hospital and insurer billing that they say are vulnerable to
+          upcoding.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              How visit coding shifted toward higher levels in large employer plans,
+              2004 to 2021. Levels run from 1, the simplest, to 5, the most
+              complex. The analysis is of private insurance claims for people under
+              65, and its authors note the trend may reflect factors beyond upcoding.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Setting</th>
+                <th scope="col">Measure</th>
+                <th scope="col">2004</th>
+                <th scope="col">2021</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Emergency department</td>
+                <td>Share of claims at level 5</td>
+                <td class="num">8%</td>
+                <td class="num">25%</td>
+              </tr>
+              <tr>
+                <td>Emergency department</td>
+                <td>Share of claims at level 4</td>
+                <td class="num">Level 3 most common</td>
+                <td class="num">35%, now the most common</td>
+              </tr>
+              <tr>
+                <td>Physician office</td>
+                <td>Share of claims at level 4</td>
+                <td class="num">About 1 in 5</td>
+                <td class="num">38%</td>
+              </tr>
+              <tr>
+                <td>Physician office</td>
+                <td>Share of claims at level 3</td>
+                <td class="num">61%</td>
+                <td class="num">48%</td>
+              </tr>
+              <tr>
+                <td>All three settings</td>
+                <td>Share of claims at level 3</td>
+                <td class="num">60%</td>
+                <td class="num">45%</td>
+              </tr>
+              <tr>
+                <td>All three settings</td>
+                <td>Share of claims at level 4</td>
+                <td class="num">19%</td>
+                <td class="num">37%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: <a href="https://www.healthsystemtracker.org/access-affordability/outpatient-visits-are-increasingly-billed-at-higher-levels-implications-for-health-costs/" target="_blank" rel="noopener">Outpatient visits are increasingly billed at higher levels</a>, Peterson KFF Health System Tracker, analysis of Merative MarketScan claims.
+        </p>
+        <p>
+          The same
+          <a href="https://www.healthsystemtracker.org/access-affordability/outpatient-visits-are-increasingly-billed-at-higher-levels-implications-for-health-costs/" target="_blank" rel="noopener">Health System Tracker analysis</a>
+          estimates that in 2021, evaluation and management spending in both
+          physician offices and emergency departments was 4 percent higher than it
+          would have been if visits had been coded at the same levels as in 2011.
+          The authors are careful to say the causes are likely multifactorial, and
+          that rising acuity and the spread of urgent care centers, which pull less
+          sick patients away from emergency rooms, could explain part of the shift.
+        </p>
+        <p>
+          On the hospital side, the HHS Office of Inspector General looked at
+          Medicare inpatient billing from fiscal year 2014 through 2019 and found
+          that the number of stays billed at the highest severity level increased
+          almost 20 percent, while stays at every other severity level decreased.
+          According to the
+          <a href="https://oig.hhs.gov/reports/all/2021/trend-toward-more-expensive-inpatient-hospital-stays-in-medicare-emerged-before-covid-19-and-warrants-further-scrutiny/" target="_blank" rel="noopener">OIG data brief</a>,
+          those highest severity stays made up about 40 percent of the 8.7 million
+          inpatient stays in fiscal year 2019 and nearly half of the $109.8 billion
+          Medicare spent on them, or $54.6 billion. The brief says nearly a third of
+          these stays lasted a particularly short time and over half had only one
+          diagnosis qualifying them for the top level, which OIG called indications
+          that the stays are vulnerable to upcoding. It recommended that CMS conduct
+          targeted reviews of the DRGs, stays and hospitals most prone to it.
+        </p>
+        <p>
+          Diagnosis upcoding in Medicare Advantage is a separate problem that does
+          not show up on your bill at all. OIG's
+          <a href="https://oig.hhs.gov/reports/all/2024/medicare-advantage-questionable-use-of-health-risk-assessments-continues-to-drive-up-payments-to-plans-by-billions/" target="_blank" rel="noopener">October 2024 report</a>
+          estimated that diagnoses reported only on health risk assessments and
+          linked chart reviews, with no other visit, test or treatment for the
+          condition anywhere in the record, generated $7.5 billion in risk adjusted
+          payments to plans for 2023, covering 1.7 million enrollees, and that just
+          20 companies drove 80 percent of that amount. OIG said the pattern raises
+          the concern that the diagnoses are inaccurate or that enrollees are not
+          getting care for serious conditions.
+        </p>
+
+        <h2 id="upcoding-vs-unbundling">Upcoding vs unbundling vs downcoding</h2>
+        <p>
+          Three coding terms get mixed up, and each one shows up differently on a
+          statement.
+        </p>
+        <ul>
+          <li>
+            <strong>Upcoding</strong> uses a single code that pays more than the
+            service justifies. The line count on your bill stays the same; the
+            price of one line goes up.
+          </li>
+          <li>
+            <strong>Unbundling</strong> splits a service that has one package price
+            into several separately billed pieces. The line count goes up. CMS's
+            example is billing an evaluation and management visit the day after
+            surgery when that visit is already included in the surgical global fee.
+          </li>
+          <li>
+            <strong>Downcoding</strong> is the reverse of upcoding, billing or
+            paying at a lower level than the record supports. Providers sometimes
+            do it to avoid audits, and insurers sometimes do it when they reduce a
+            claim's level before paying. Either way the code no longer matches the
+            documentation.
+          </li>
+        </ul>
+        <p>
+          The CMS
+          <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">fraud and abuse booklet</a>
+          lists upcoding and unbundling side by side as improper claims, together
+          with billing for services not provided, billing for medically unnecessary
+          services, and billing for work done by unqualified or excluded staff. On
+          an itemized bill, unbundling tends to look like several small charges
+          clustered around one procedure, while upcoding looks like a single
+          ordinary line with a level that feels too high. Our guide to the
+          <a class="inline" href="/guides/itemized-hospital-bill/">itemized hospital bill</a>
+          shows how to get the line level detail you need to tell them apart.
+        </p>
+
+        <h2 id="is-upcoding-illegal">Is upcoding illegal</h2>
+        <p>
+          Yes, when it is done knowingly. The federal False Claims Act makes it
+          illegal to submit, or cause someone else to submit, a false claim for
+          payment to a federal program such as Medicare or Medicaid. The CMS
+          <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">fraud and abuse booklet</a>
+          uses a physician billing "a higher level of medical services than they
+          provided" as its example of a civil False Claims Act violation, and
+          explains that "knowing" includes acting in deliberate ignorance or
+          reckless disregard of whether the claim is true. No specific intent to
+          defraud is required. Civil penalties can reach 3 times the damages the
+          government sustained, plus a separate financial penalty for each false
+          claim filed, and the criminal version of the law adds fines and
+          imprisonment.
+        </p>
+        <p>
+          The per claim penalty is what makes upcoding cases expensive, because
+          every visit billed is its own claim. The Office of Inspector General's
+          <a href="https://oig.hhs.gov/compliance/physician-education/fraud-abuse-laws/" target="_blank" rel="noopener">guide to the fraud and abuse laws</a>
+          points out that each item or service billed counts as a claim, so fines
+          add up quickly, and that the law's whistleblower provision lets a private
+          person, including a patient or an employee, file suit on the government's
+          behalf and share in the recovery. Providers found liable can also be
+          excluded from all federal health programs and lose their licenses.
+        </p>
+        <p>
+          Enforcement is active. The Department of Justice reported that False
+          Claims Act settlements and judgments exceeded $6.8 billion in the fiscal
+          year ending September 30, 2025, the highest single year total in the law's
+          history, with over $5.7 billion of it involving the health care industry
+          and 1,297 whistleblower suits filed, according to its
+          <a href="https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025" target="_blank" rel="noopener">fiscal year 2025 announcement</a>.
+        </p>
+        <p>
+          Two things follow for a patient. First, you do not have to prove fraud to
+          get a code corrected. A billing office can fix an unsupported level
+          because it is wrong, without anyone admitting intent. Second, if the
+          pattern looks deliberate or repeated, there is a place to report it, and
+          that path is covered below.
+        </p>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            The False Claims Act covers claims to federal programs. If your
+            insurance is private, an upcoded claim is still a billing error you can
+            dispute with the provider and appeal with your plan, and most insurers
+            and state insurance departments take fraud reports, but the federal
+            penalties described here apply to Medicare, Medicaid and other
+            government payers. This page is general information and is not legal
+            advice.
+          </p>
+        </div>
+
+        <h2 id="spot-upcoding">How to spot upcoding on your own bill</h2>
+        <p>
+          You do not need to know coding rules to notice a mismatch. You need the
+          itemized bill, the insurer's explanation of benefits, and your own memory
+          of the visit. Then you work line by line.
+        </p>
+        <ol>
+          <li>
+            <strong>Get the itemized statement.</strong> The summary bill most
+            hospitals mail shows totals by department, not codes. Ask for the fully
+            itemized version with a CPT or HCPCS code and charge on every line.
+          </li>
+          <li>
+            <strong>Match it to the EOB.</strong> Your insurer's explanation of
+            benefits lists the codes the provider actually submitted. If the EOB
+            shows a code the itemized bill does not, or a higher level than you
+            expected, that is your first lead. Our guide to
+            <a class="inline" href="/guides/what-is-an-eob/">what an EOB is</a>
+            shows where the codes appear.
+          </li>
+          <li>
+            <strong>Check the visit level against what happened.</strong> Compare
+            the level billed with the table above. A brief visit, one problem, no
+            tests or imaging and a quick discharge does not usually describe high
+            level medical decision making.
+          </li>
+          <li>
+            <strong>Check new versus established.</strong> If you have seen the
+            same practice or specialty group within the last few years and the bill
+            shows a code from 99202 through 99205, ask why.
+          </li>
+          <li>
+            <strong>Look for a visit stacked on a procedure.</strong> A procedure
+            code plus an office visit code on the same day, often with modifier 25,
+            is only correct if you had a separate, significant problem addressed
+            beyond the procedure itself.
+          </li>
+          <li>
+            <strong>Look for repeated admission or critical care lines.</strong>
+            Two initial hospital visit codes on one date, or critical care time
+            billed for a visit that was not critical, are both worth a question.
+          </li>
+          <li>
+            <strong>Count the diagnoses.</strong> If the record lists a serious
+            condition you were never told about or treated for, ask where it came
+            from. This matters most for Medicare Advantage members.
+          </li>
+        </ol>
+        <p>
+          When the bill and your memory disagree, the medical record settles it. The
+          HIPAA right of access, at
+          <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-524.pdf" target="_blank" rel="noopener">45 CFR 164.524</a>,
+          requires a provider to act on your request for a copy of your records no
+          later than 30 days after receiving it, with one extension of no more
+          than 30 days allowed if they tell you in writing why. Ask for the
+          physician's note for the date of service and, for a hospital visit, the
+          discharge summary. The note is what the level was supposed to be built
+          from.
+        </p>
+        <p>
+          If you are on Medicare, your Medicare Summary Notice is the equivalent of
+          an EOB.
+          <a href="https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice" target="_blank" rel="noopener">Medicare.gov</a>
+          tells you to keep your receipts and bills and compare them to the notice
+          to be sure you got all the services listed, and to call the provider's
+          office first if something is wrong, since the office may need to
+          resubmit the claim. You can also compare an itemized charge against the
+          pricing information every hospital has been required to post online
+          since January 1, 2021 under the federal
+          <a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">hospital price transparency rule</a>,
+          which includes a file covering all of the hospital's items and services.
+        </p>
+
+        <h2 id="dispute-upcoding">How to dispute an upcoded charge</h2>
+        <p>
+          Start with the billing office, in writing if you can, and ask for a
+          coding review rather than a discount. The distinction matters. A discount
+          leaves the wrong code in place and may still be reported to your insurer
+          at the higher level. A coding review asks a certified coder to compare the
+          claim with the documentation and correct the code if it is not supported,
+          which fixes the charge for you and for your plan. Our pillar guide on
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a>
+          covers the full written dispute, including what to keep and how to
+          escalate.
+        </p>
+        <p class="callout">
+          "Hello, my name is [your name] and I am calling about account number
+          [account number], date of service [date]. The visit was billed at level
+          [level], code [code]. Based on what happened during the visit, I do not
+          believe the documentation supports that level. I am requesting a coding
+          review against the medical record, a corrected claim if the level is not
+          supported, and a written response. Please also send me the itemized
+          statement for this date if you have not already."
+        </p>
+        <p>
+          If the provider corrects the code, ask for a corrected claim to be sent to
+          your insurer and a revised statement to you. If the provider refuses, you
+          have three routes. You can appeal through your health plan, you can
+          complain to the state agency that regulates the provider or the insurer,
+          and for Medicare or Medicaid you can report the pattern to the program.
+          For a large bill, our guides to
+          <a class="inline" href="/guides/negotiate-hospital-bill/">negotiating a hospital bill</a>
+          and to hiring a <a class="inline" href="/guides/medical-bill-advocate/">medical bill advocate</a>
+          cover what to do once the code itself is settled.
+        </p>
+        <p>
+          For a private plan, including a marketplace or employer plan, the appeal
+          clock is set by federal rules.
+          <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">HealthCare.gov</a>
+          says you must file an internal appeal within 180 days of receiving the
+          denial notice, and that your state's Consumer Assistance Program can file
+          it for you. If the plan upholds its decision, you can request an
+          independent external review within 4 months of the final denial, and
+          <a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">the insurer is required by law to accept the external reviewer's decision</a>.
+          An appeal is the right tool when the plan paid the upcoded claim and
+          passed the inflated cost sharing to you.
+        </p>
+        <p>
+          For Original Medicare, the first level of appeal is called a
+          redetermination.
+          <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare" target="_blank" rel="noopener">Medicare.gov</a>
+          says to start with your Medicare Summary Notice, file by the date printed
+          on it, and ask your provider for any information that would strengthen
+          the appeal. If you miss the deadline, you can still file and get a
+          decision if you show good cause.
+        </p>
+
+        <h2 id="report-upcoding">Where to report upcoding</h2>
+        <p>
+          A one time coding error is a dispute. A pattern, such as every visit at the
+          same practice billed at the top level, or a diagnosis you have never heard
+          of appearing on your record, is worth reporting, because the agencies that
+          audit billing rely on patient tips.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Where to report suspected upcoding, by who paid the claim. Have the
+              provider's name, the date of service, the code or level billed and a
+              short description of what actually happened ready before you call.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Who paid</th>
+                <th scope="col">Report to</th>
+                <th scope="col">How</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Original Medicare</td>
+                <td>Medicare</td>
+                <td>Call 1-800-633-4227, TTY 1-877-486-2048, or report online at Medicare.gov</td>
+              </tr>
+              <tr>
+                <td>Medicare, Medicaid or any federal program</td>
+                <td>HHS Office of Inspector General hotline</td>
+                <td>Call 1-800-447-8477, TTY 1-800-377-4950, or file online at oig.hhs.gov</td>
+              </tr>
+              <tr>
+                <td>Medicare Advantage or a Part D drug plan</td>
+                <td>Your plan, or the Investigations Medicare Drug Integrity Contractor</td>
+                <td>Use the plan's fraud contact, or call 1-877-772-3379</td>
+              </tr>
+              <tr>
+                <td>Medicaid</td>
+                <td>Your state Medicaid agency or Medicaid Fraud Control Unit</td>
+                <td>Contact the state agency, or use the OIG hotline above</td>
+              </tr>
+              <tr>
+                <td>Private insurance</td>
+                <td>Your insurer's fraud unit and your state insurance department</td>
+                <td>The fraud number is usually on the back of your card or on the EOB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf" target="_blank" rel="noopener">Medicare Fraud and Abuse: Prevent, Detect, Report, MLN4649244</a>, reporting table, and
+          <a href="https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse" target="_blank" rel="noopener">Reporting Medicare fraud and abuse</a>, Medicare.gov.
+        </p>
+        <p>
+          The OIG's
+          <a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">online hotline form</a>
+          accepts tips and complaints from all sources, though OIG notes that not
+          every submission results in an investigation and that it cannot contact
+          every complainant. A report does not fix your own bill. Keep the dispute with the
+          provider and the appeal with your plan running in parallel, since those
+          are the processes that change what you owe.
+        </p>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>What is an example of upcoding?</summary>
+          <p>
+            The most common example is an emergency room visit for a minor
+            problem, such as a sprain or a prescription refill, billed at
+            level 5, the code reserved for high complexity medical decision
+            making. Other examples are a return visit billed as a new patient
+            visit, a hospital stay coded with a major complication the record
+            does not support, and an office visit added to a routine procedure
+            with modifier 25 when there was no separate problem addressed.
+          </p>
+        </details>
+        <details>
+          <summary>Is upcoding illegal?</summary>
+          <p>
+            Knowingly upcoding a claim to Medicare, Medicaid or another
+            federal program violates the <a
+            href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf"
+            target="_blank" rel="noopener">civil False Claims Act</a>, which
+            allows penalties of up to three times the government's damages
+            plus a separate penalty for each false claim. Knowing includes
+            reckless disregard for whether the code is accurate, so no proof
+            of intent to defraud is needed. The criminal version of the law
+            adds fines and prison time. For private insurance the federal law
+            does not apply, but an upcoded claim is still a billing error you
+            can dispute and appeal.
+          </p>
+        </details>
+        <details>
+          <summary>What is the difference between upcoding and unbundling?</summary>
+          <p>
+            Upcoding uses one code that pays more than the service justifies,
+            so the price of a single line goes up. Unbundling splits a service
+            that has one package price into several separately billed pieces,
+            so the number of lines goes up. CMS's example of unbundling is
+            billing an office visit the day after surgery when that visit is
+            already included in the surgical fee. Both are listed by CMS as
+            improper claims.
+          </p>
+        </details>
+        <details>
+          <summary>What is downcoding?</summary>
+          <p>
+            Downcoding is the reverse of upcoding: a service billed or paid at
+            a lower level than the medical record supports. Providers
+            sometimes downcode to avoid audits, and insurers sometimes
+            downcode a claim before paying it. In both directions the problem
+            is the same, the code no longer matches the documentation.
+          </p>
+        </details>
+        <details>
+          <summary>How common is upcoding?</summary>
+          <p>
+            There is no exact count, because higher coding can also reflect
+            sicker patients. The <a
+            href="https://www.healthsystemtracker.org/access-affordability/outpatient-visits-are-increasingly-billed-at-higher-levels-implications-for-health-costs/"
+            target="_blank" rel="noopener">Peterson KFF Health System
+            Tracker</a> found that the share of emergency department claims
+            billed at level 5 in large employer plans rose from 8 percent in
+            2004 to 25 percent in 2021, and the <a
+            href="https://oig.hhs.gov/reports/all/2021/trend-toward-more-expensive-inpatient-hospital-stays-in-medicare-emerged-before-covid-19-and-warrants-further-scrutiny/"
+            target="_blank" rel="noopener">HHS Office of Inspector General</a>
+            found that Medicare inpatient stays billed at the highest severity
+            level rose almost 20 percent from fiscal year 2014 to 2019 while
+            stays at every other level fell, a pattern it said is vulnerable
+            to upcoding.
+          </p>
+        </details>
+        <details>
+          <summary>Who is responsible for upcoding, the doctor or the hospital?</summary>
+          <p>
+            Either one, because they bill separately. For an emergency visit
+            the hospital bills a facility level and the physician bills a
+            professional level, and each is chosen from the same five code
+            descriptors. A coding error can sit on one claim and not the
+            other, which is why you should check both the hospital statement
+            and any separate physician bill for the same date.
+          </p>
+        </details>
+        <details>
+          <summary>How do I know if my ER visit was upcoded?</summary>
+          <p>
+            Compare the level on your itemized bill and your EOB with what
+            happened. Level 5, code 99285, <a
+            href="https://www.ama-assn.org/system/files/2023-e-m-descriptors-guidelines.pdf"
+            target="_blank" rel="noopener">requires</a> a high level of
+            medical decision making. A short visit for one minor problem with a quick
+            discharge rarely fits that description. If the gap seems large,
+            request the physician's note for that date and ask the billing
+            office for a coding review.
+          </p>
+        </details>
+        <details>
+          <summary>Can I get a refund if my bill was upcoded?</summary>
+          <p>
+            If a coding review finds the level was not supported, the provider
+            should send a corrected claim to your insurer and issue a revised
+            statement, and any amount you overpaid should be refunded or
+            credited. Ask for the corrected claim specifically, since a
+            discount alone leaves the wrong code in place. If the provider
+            refuses, you can appeal through your health plan within <a
+            href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/"
+            target="_blank" rel="noopener">180 days of the denial notice</a>
+            for a private plan, or by the date on your Medicare Summary Notice
+            for Original Medicare.
+          </p>
+        </details>
+        <details>
+          <summary>How do I report upcoding?</summary>
+          <p>
+            For Original Medicare, call <a
+            href="https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse"
+            target="_blank" rel="noopener">1-800-633-4227</a> or report online
+            at Medicare.gov. For any federal program, call the HHS Office of
+            Inspector General hotline at <a
+            href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf"
+            target="_blank" rel="noopener">1-800-447-8477</a> or use its
+            online form. Medicare Advantage and Part D members can also use
+            the plan's fraud contact or call 1-877-772-3379. For private
+            insurance, report to the insurer's fraud unit and your state
+            insurance department. Reporting does not fix your own bill, so
+            keep your dispute and appeal going at the same time.
+          </p>
+        </details>
+        <details>
+          <summary>Does upcoding happen in Medicare Advantage?</summary>
+          <p>
+            Yes, but in a different form. Medicare Advantage plans are paid
+            more for members with more serious diagnoses, so the risk is
+            diagnoses added through home health risk assessments or chart
+            reviews that never lead to any care. The <a
+            href="https://oig.hhs.gov/reports/all/2024/medicare-advantage-questionable-use-of-health-risk-assessments-continues-to-drive-up-payments-to-plans-by-billions/"
+            target="_blank" rel="noopener">HHS Office of Inspector General</a>
+            estimated that such diagnoses generated 7.5 billion dollars in
+            payments to plans for 2023. These codes do not appear on a bill
+            you owe, but you can see them in your plan records and ask your
+            doctor about any condition you were never told you had.
+          </p>
+        </details>
+        <details>
+          <summary>What is the penalty for upcoding?</summary>
+          <p>
+            Under the <a
+            href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/fraud-abuse-mln4649244.pdf"
+            target="_blank" rel="noopener">civil False Claims Act</a>, a
+            provider can be liable for up to three times the damages the
+            government sustained plus a financial penalty for every false
+            claim filed, and because each visit billed counts as a separate
+            claim the totals grow quickly. Providers can also be excluded from
+            all federal health programs and lose their licenses, and the
+            criminal statute allows fines and imprisonment. The <a
+            href="https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025"
+            target="_blank" rel="noopener">Department of Justice</a> reported
+            False Claims Act settlements and judgments above 6.8 billion
+            dollars in fiscal year 2025, over 5.7 billion of it from health
+            care.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Check the level before you pay it</h2>
+            <p>The visit level is one number on your bill, and it decides hundreds of dollars. Snap a photo of your bill and MedAdvocate explains each charge in plain language, points out codes that look out of step with the visit you describe and helps you write the request for a coding review, all for a flat 29 dollars.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=upcoding"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=upcoding"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">A second look at every code</h2>
+          <p>Visit levels, modifiers, new patient codes and diagnoses are easy to miss when the statement is just a list of numbers. Snap a photo of any medical bill and MedAdvocate reviews each charge, explains what it is for, and helps you send a dispute letter about anything that does not hold up, all for a flat 29 dollars.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=upcoding"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=upcoding"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "What Is Upcoding in Medical Billing and How to Spot It",
+        "description": "Upcoding is billing a service at a higher, more expensive level than the care delivered or documented. See the common examples, how visit levels work, whether it is illegal, how to check your own bill and where to dispute or report it.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/upcoding/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an example of upcoding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The most common example is an emergency room visit for a minor problem, such as a sprain or a prescription refill, billed at level 5, the code reserved for high complexity medical decision making. Other examples are a return visit billed as a new patient visit, a hospital stay coded with a major complication the record does not support, and an office visit added to a routine procedure with modifier 25 when there was no separate problem addressed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is upcoding illegal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Knowingly upcoding a claim to Medicare, Medicaid or another federal program violates the civil False Claims Act, which allows penalties of up to three times the government's damages plus a separate penalty for each false claim. Knowing includes reckless disregard for whether the code is accurate, so no proof of intent to defraud is needed. The criminal version of the law adds fines and prison time. For private insurance the federal law does not apply, but an upcoded claim is still a billing error you can dispute and appeal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between upcoding and unbundling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Upcoding uses one code that pays more than the service justifies, so the price of a single line goes up. Unbundling splits a service that has one package price into several separately billed pieces, so the number of lines goes up. CMS's example of unbundling is billing an office visit the day after surgery when that visit is already included in the surgical fee. Both are listed by CMS as improper claims."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is downcoding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Downcoding is the reverse of upcoding: a service billed or paid at a lower level than the medical record supports. Providers sometimes downcode to avoid audits, and insurers sometimes downcode a claim before paying it. In both directions the problem is the same, the code no longer matches the documentation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How common is upcoding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no exact count, because higher coding can also reflect sicker patients. The Peterson KFF Health System Tracker found that the share of emergency department claims billed at level 5 in large employer plans rose from 8 percent in 2004 to 25 percent in 2021, and the HHS Office of Inspector General found that Medicare inpatient stays billed at the highest severity level rose almost 20 percent from fiscal year 2014 to 2019 while stays at every other level fell, a pattern it said is vulnerable to upcoding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is responsible for upcoding, the doctor or the hospital?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Either one, because they bill separately. For an emergency visit the hospital bills a facility level and the physician bills a professional level, and each is chosen from the same five code descriptors. A coding error can sit on one claim and not the other, which is why you should check both the hospital statement and any separate physician bill for the same date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if my ER visit was upcoded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compare the level on your itemized bill and your EOB with what happened. Level 5, code 99285, requires a high level of medical decision making. A short visit for one minor problem with a quick discharge rarely fits that description. If the gap seems large, request the physician's note for that date and ask the billing office for a coding review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund if my bill was upcoded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If a coding review finds the level was not supported, the provider should send a corrected claim to your insurer and issue a revised statement, and any amount you overpaid should be refunded or credited. Ask for the corrected claim specifically, since a discount alone leaves the wrong code in place. If the provider refuses, you can appeal through your health plan within 180 days of the denial notice for a private plan, or by the date on your Medicare Summary Notice for Original Medicare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I report upcoding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For Original Medicare, call 1-800-633-4227 or report online at Medicare.gov. For any federal program, call the HHS Office of Inspector General hotline at 1-800-447-8477 or use its online form. Medicare Advantage and Part D members can also use the plan's fraud contact or call 1-877-772-3379. For private insurance, report to the insurer's fraud unit and your state insurance department. Reporting does not fix your own bill, so keep your dispute and appeal going at the same time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does upcoding happen in Medicare Advantage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, but in a different form. Medicare Advantage plans are paid more for members with more serious diagnoses, so the risk is diagnoses added through home health risk assessments or chart reviews that never lead to any care. The HHS Office of Inspector General estimated that such diagnoses generated 7.5 billion dollars in payments to plans for 2023. These codes do not appear on a bill you owe, but you can see them in your plan records and ask your doctor about any condition you were never told you had."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the penalty for upcoding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the civil False Claims Act, a provider can be liable for up to three times the damages the government sustained plus a financial penalty for every false claim filed, and because each visit billed counts as a separate claim the totals grow quickly. Providers can also be excluded from all federal health programs and lose their licenses, and the criminal statute allows fines and imprisonment. The Department of Justice reported False Claims Act settlements and judgments above 6.8 billion dollars in fiscal year 2025, over 5.7 billion of it from health care."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
