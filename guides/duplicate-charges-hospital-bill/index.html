@@ -211,12 +211,12 @@
           calls a hospital claim line an exact duplicate when it matches another line on the patient identifier, the type of bill, the provider number, the from and through dates of service, the total charges and the procedure code and modifiers. Lines that match on all of those are rejected by the claims system before anyone reviews them. Lines that match on most of them, such as the same patient, the same hospital and the same date, are called suspect duplicates and are held for a person to examine. That two tier approach is exactly how you should read your own bill: an exact match is almost certainly an error, and a near match deserves a question.
         </p>
         <p>
-          The patterns below are the ones that come up most often. Each is a separate thing to check, because a bill can carry more than one of them.
+          The patterns below are the ones the consumer guides linked under this list warn about. Each is a separate thing to check, because a bill can carry more than one of them.
         </p>
         <ul class="flags">
           <li>
             <span class="flag-name">The same line twice</span>
-            Identical code, description, date and price on two lines. The most obvious form, and the one billing offices reverse fastest once you point to both lines.
+            Identical code, description, date and price on two lines. The most obvious form, and the easiest to show a billing office, since you can point to both lines.
           </li>
           <li>
             <span class="flag-name">A quantity that is too high</span>
@@ -259,7 +259,7 @@
           acknowledges this directly when it says some claims that appear to be duplicates are really multiple instances of a service that Medicare can pay for, which is why it encourages billers to use condition codes or modifiers that mark a repeated line as a genuine repeat rather than a copy. When no modifier is used and the line is a copy, the payer's edits are supposed to catch it.
         </p>
         <p>
-          How much slips through is hard to say for private bills, because no one audits them the way Medicare is audited. The Medicare record shows that duplicate billing is common enough to need standing programs. CMS lists
+          How much slips through is hard to say for private bills, because there is no public audit of them like the ones Medicare publishes. The Medicare record shows that duplicate billing is common enough to need standing programs. CMS lists
           <a href="https://www.cms.gov/research-statistics-data-and-systems/monitoring-programs/medicare-ffs-compliance-programs/recovery-audit-program/approved-rac-topics-items/0064-facility-duplicate-claims" target="_blank" rel="noopener">facility duplicate claims</a>
           as an approved Recovery Audit review topic for inpatient and outpatient hospitals, under which duplicate claims or duplicate line items for a date of service are denied, and a matching topic for
           <a href="https://www.cms.gov/research-statistics-data-and-systems/monitoring-programs/medicare-ffs-compliance-programs/recovery-audit-program/approved-rac-topics-items/0091-exact-duplicate-claims" target="_blank" rel="noopener">duplicate professional claims</a>, defined as payments made across more than one claim number for the same patient, code, date and provider beyond the code's allowed units. In a 2023 audit, the HHS Office of Inspector General found that Medicare paid providers for services the Veterans Health Administration had already authorized and paid for, producing
@@ -285,7 +285,7 @@
             <span class="note-title">Good to know</span>
           </div>
           <p class="note-body">
-            A duplicate on a claim your insurer processed has a filter in front of it: the plan's own claim edits deny exact copies, and the denied line shows on your explanation of benefits. A self pay bill has no such filter. If you paid cash or your claim never went to a plan, nobody checked the statement for repeats before it reached you. This page is general information and is not legal advice.
+            A duplicate on a claim your insurer processed has a filter in front of it: the plan runs its own claim checks, and a line it denied shows on your explanation of benefits. A self pay bill has no such filter. If you paid cash or your claim never went to a plan, no insurer checked the statement for repeats before it reached you. This page is general information and is not legal advice.
           </p>
         </div>
 
@@ -355,14 +355,14 @@
           <a href="https://medlineplus.gov/ency/patientinstructions/000881.htm" target="_blank" rel="noopener">MedlinePlus hospital bill guide</a>.
         </p>
         <p>
-          The units rule deserves a closer look because it cuts both ways. Medicare's NCCI program publishes a Medically Unlikely Edit for many codes, which is the ceiling on how many units of that code a provider can report for one patient on one day, and claims that exceed it are denied. That ceiling is set for the vast majority of correct claims, so a quantity under it is not proof the count is right, and a quantity at or above it is a strong sign something was counted twice. Your medication administration record, which you can request from the hospital's medical records department, is the document that settles how many doses you actually got. If the two bills for one visit are themselves confusing, our guide to the
+          The units rule deserves a closer look because it cuts both ways. Medicare's NCCI program publishes a Medically Unlikely Edit for many codes, which is the ceiling on how many units of that code a provider can report for one patient on one day, and claims that exceed it are denied. That ceiling is set for the vast majority of correct claims, so a quantity under it is not proof the count is right, and a quantity above it is one Medicare itself would deny. Your medication administration record, which you can request from the hospital's medical records department, is the document that settles how many doses you actually got. If the two bills for one visit are themselves confusing, our guide to the
           <a class="inline" href="/guides/facility-fee/">facility fee</a>
           explains why a hospital owned clinic sends a facility charge and a professional charge for the same appointment.
         </p>
 
         <h2 id="how-to-find">How to find duplicate charges on a hospital bill, step by step</h2>
         <p>
-          The summary statement most hospitals mail first groups charges by department, with one line for pharmacy and one for laboratory, which makes a duplicate impossible to see. Everything below starts from the itemized version.
+          A summary statement that groups charges by department, with one line for pharmacy and one for laboratory, makes a duplicate impossible to see. Everything below starts from the itemized version.
         </p>
         <ol>
           <li>
@@ -372,7 +372,7 @@
             <a href="https://oag.maryland.gov/resources-info/Pages/Understanding-Medical-Bills.aspx" target="_blank" rel="noopener">provide an itemized bill within 30 days of a request</a>.
             Texas goes further: under
             <a href="https://capitol.texas.gov/tlodocs/88R/billtext/html/SB00490F.HTM" target="_blank" rel="noopener">Senate Bill 490</a>,
-            effective September 1, 2023, a facility that asks a patient for payment must send a written itemized bill with a plain language description, each billing code and the amount due for every service and supply, no later than the 30th day after it receives final payment from a third party such as an insurer, and it may not pursue debt collection unless it has done so.
+            effective September 1, 2023, a facility that asks a patient for payment must send a written itemized bill with a plain language description of every service and supply, any billing code it sent to the insurer, and the amount due for each, no later than the 30th day after it receives final payment from a third party such as an insurer, and it may not pursue debt collection unless it has done so.
           </li>
           <li>
             <strong>Sort by date, then by code.</strong> On paper, mark every line with the same date of service, then look within each date for repeated codes and descriptions. On a portal download or a spreadsheet, sort the lines by date and code so identical lines land next to each other. Two lines with the same code, date and price are your first candidates.
@@ -413,7 +413,7 @@
 
         <h2 id="how-to-dispute">How to dispute a duplicate charge on a hospital bill</h2>
         <p>
-          A duplicate is the easiest billing error to dispute because the proof is on the bill itself. You are not arguing about medical judgment or pricing, only that one line is a copy of another. The sequence that works is a call to locate the charge, a written request to remove it, and a corrected statement before you pay. Our pillar guide on
+          A duplicate is one of the simpler billing errors to dispute because the proof is on the bill itself. You are not arguing about medical judgment or pricing, only that one line is a copy of another. The sequence that works is a call to locate the charge, a written request to remove it, and a corrected statement before you pay. Our pillar guide on
           <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a>
           covers the letter and the escalation path in full; the version below is specific to duplicates.
         </p>
@@ -450,7 +450,7 @@
         </p>
         <h3>Escalate when the billing office will not move</h3>
         <p>
-          Most hospitals have a patient advocate or patient relations office separate from billing, and a duplicate charge with both lines highlighted is a case they can resolve quickly. Beyond the hospital, your state attorney general or health department takes billing complaints, and the Texas and Maryland rules above are examples of the leverage those offices have. If you have Medicare and the duplicate is for a service you did not receive, Medicare asks you to
+          Ask whether the hospital has a patient advocate or patient relations office separate from billing; a duplicate charge with both lines highlighted is a clear case to bring them. Beyond the hospital, your state attorney general or health department takes billing complaints, and the Texas and Maryland rules above are examples of the leverage those offices have. If you have Medicare and the duplicate is for a service you did not receive, Medicare asks you to
           <a href="https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse" target="_blank" rel="noopener">compare the dates and services on your calendar with your Medicare statements</a>
           and report what does not match at 1-800-633-4227. Our guide to
           <a class="inline" href="/guides/hospital-bill-too-high/">why a hospital bill is too high</a>
@@ -491,7 +491,7 @@
             flags with the words kit, tray and room fees, and for a procedure billed on both the hospital bill and the surgeon's bill.
           </li>
           <li>
-            <strong>Inpatient stays.</strong> Room and board, daily nursing and daily pharmacy charges repeat by design, once per day. The duplicate is an extra day, usually the discharge day or a transfer between units that produced a charge from both units for the same night.
+            <strong>Inpatient stays.</strong> Room and board, daily nursing and daily pharmacy charges repeat by design, once per day. The duplicate is an extra day, often the discharge day or a transfer between units that produced a charge from both units for the same night.
           </li>
           <li>
             <strong>Pharmacy lines.</strong> Each dose is a line or a unit, so the medication administration record is the only way to check them. Medicines you brought from home and generic drugs billed as brand names are the related errors the
@@ -503,7 +503,7 @@
           </li>
         </ul>
         <p>
-          Whatever the bill type, the order of operations is the same: itemized statement, line by line comparison, records to confirm the count, a call, a letter and a corrected bill. A duplicate charge is a clerical fact, not a negotiation, and a billing office that sees both lines side by side usually treats it that way.
+          Whatever the bill type, the order of operations is the same: itemized statement, line by line comparison, records to confirm the count, a call, a letter and a corrected bill. A duplicate charge is a clerical fact, not a negotiation, so show the billing office both lines side by side.
         </p>
       </article>
 
@@ -535,7 +535,7 @@
         <details>
           <summary>Why would a hospital bill me twice for the same thing?</summary>
           <p>
-            Hospital charges are entered by many departments during a visit, so a supply can be scanned twice, a dose documented by two nurses, or an order entered twice and never cleaned up. A claim resubmitted to an insurer without voiding the original, or an emergency visit that opened a second account when you were admitted, can also produce two charges for one service. Most duplicates are clerical, which is why billing offices usually reverse them once both lines are pointed out.
+            Hospital charges are entered by many departments during a visit, so a supply can be scanned twice, a dose documented by two nurses, or an order entered twice and never cleaned up. A claim resubmitted to an insurer without voiding the original, or an emergency visit that opened a second account when you were admitted, can also produce two charges for one service. Each of these causes is clerical, which is why the first step is to point the billing office to both lines.
           </p>
         </details>
         <details>
@@ -547,7 +547,7 @@
         <details>
           <summary>How common are duplicate charges on hospital bills?</summary>
           <p>
-            There is no reliable national figure for private hospital bills, because no one audits them the way Medicare claims are audited. What the Medicare record shows is that duplicate billing happens often enough that Medicare runs standing claim edits that reject exact duplicates, holds near duplicates for review, and lists duplicate facility and professional claims as approved audit topics. The safest assumption is that any itemized bill deserves a line by line check.
+            There is no reliable national figure for private hospital bills, because there is no public audit of them like the ones Medicare claims get. What the Medicare record shows is that duplicate billing happens often enough that Medicare runs standing claim edits that reject exact duplicates, holds near duplicates for review, and lists duplicate facility and professional claims as approved audit topics. The safest assumption is that any itemized bill deserves a line by line check.
           </p>
         </details>
         <details>
@@ -838,7 +838,7 @@
             "name": "Why would a hospital bill me twice for the same thing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hospital charges are entered by many departments during a visit, so a supply can be scanned twice, a dose documented by two nurses, or an order entered twice and never cleaned up. A claim resubmitted to an insurer without voiding the original, or an emergency visit that opened a second account when you were admitted, can also produce two charges for one service. Most duplicates are clerical, which is why billing offices usually reverse them once both lines are pointed out."
+              "text": "Hospital charges are entered by many departments during a visit, so a supply can be scanned twice, a dose documented by two nurses, or an order entered twice and never cleaned up. A claim resubmitted to an insurer without voiding the original, or an emergency visit that opened a second account when you were admitted, can also produce two charges for one service. Each of these causes is clerical, which is why the first step is to point the billing office to both lines."
             }
           },
           {
@@ -854,7 +854,7 @@
             "name": "How common are duplicate charges on hospital bills?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "There is no reliable national figure for private hospital bills, because no one audits them the way Medicare claims are audited. What the Medicare record shows is that duplicate billing happens often enough that Medicare runs standing claim edits that reject exact duplicates, holds near duplicates for review, and lists duplicate facility and professional claims as approved audit topics. The safest assumption is that any itemized bill deserves a line by line check."
+              "text": "There is no reliable national figure for private hospital bills, because there is no public audit of them like the ones Medicare claims get. What the Medicare record shows is that duplicate billing happens often enough that Medicare runs standing claim edits that reject exact duplicates, holds near duplicates for review, and lists duplicate facility and professional claims as approved audit topics. The safest assumption is that any itemized bill deserves a line by line check."
             }
           },
           {
