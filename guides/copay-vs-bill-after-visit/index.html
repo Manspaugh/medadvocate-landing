@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copay vs Bill After Visit: Why You Still Owe Money</title>
+    <meta
+      name="description"
+      content="You paid a copay at the visit and a bill came later. Here is why a copay is not the whole cost, how to check the bill against your EOB, and what to do if it is wrong."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/copay-vs-bill-after-visit/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Copay vs Bill After Visit: Why You Still Owe Money"
+    />
+    <meta
+      property="og:description"
+      content="You paid a copay at the visit and a bill came later. Here is why a copay is not the whole cost, how to check the bill against your EOB, and what to do if it is wrong."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/copay-vs-bill-after-visit/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Copay vs Bill After Visit: Why You Still Owe Money"
+    />
+    <meta
+      name="twitter:description"
+      content="You paid a copay at the visit and a bill came later. Here is why a copay is not the whole cost, how to check the bill against your EOB, and what to do if it is wrong."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Copay vs Bill After Visit: Why You Still Owe Money</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">A copay is a fixed amount you pay for the office visit itself, and it is usually not the whole cost of the visit. HealthCare.gov's <a href="https://www.healthcare.gov/glossary/co-payment/" target="_blank" rel="noopener">definition of a copayment</a> uses a $20 copay on a visit with a $100 allowed amount: if you have met your deductible you pay the $20, and if you have not, you pay the full $100. The bill that arrives weeks later is for whatever the copay did not cover: the deductible, coinsurance on the allowed amount, tests or procedures billed separately from the visit, a facility fee at a hospital owned clinic, an out of network provider, or a visit your plan did not count as preventive. The way to tell a correct bill from a wrong one is the explanation of benefits from your insurer: the amount it lists as your responsibility, minus the copay you already paid, is what you owe, and a bill above that is one to question. This guide explains each reason, how to run that comparison, when the copay should have been the entire price, and what to do when the bill is wrong.</p>
+
+        <h2 id="what-a-copay-covers">What a copay is and what it does not cover</h2>
+        <p>
+          A copayment, usually shortened to copay, is a fixed dollar amount you
+          pay for a covered service. HealthCare.gov's
+          <a href="https://www.healthcare.gov/glossary/co-payment/" target="_blank" rel="noopener">definition of a copayment</a>
+          uses $20 as the example and adds the detail that explains a great many
+          surprise bills: the copay is what you pay after you have paid your
+          deductible. In its example, a plan allows $100 for an office visit and
+          sets a $20 copay. If you have met your deductible, you pay the $20,
+          usually at the time of the visit. If you have not met it, you pay the
+          full $100 allowed amount for the visit. The copay you handed over at the
+          front desk is then only a down payment on that larger number.
+        </p>
+        <p>
+          The copay sits inside a system of four other terms, and the bill after
+          a visit is usually one of them doing its job. The table below
+          gives each one as HealthCare.gov defines it.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              The five cost sharing terms that decide what you owe after a visit,
+              as HealthCare.gov defines them. The examples are the ones its
+              glossary uses.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Term</th>
+                <th scope="col">What it means</th>
+                <th scope="col">HealthCare.gov example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Copayment</td>
+                <td>A fixed amount you pay for a covered service after you have paid your deductible</td>
+                <td class="num">$20 for a doctor visit</td>
+              </tr>
+              <tr>
+                <td>Deductible</td>
+                <td>The amount you pay for covered services before your plan starts to pay</td>
+                <td class="num">$2,000 a year</td>
+              </tr>
+              <tr>
+                <td>Coinsurance</td>
+                <td>The percentage of a covered service's cost you pay after you have paid your deductible</td>
+                <td class="num">20% of a $100 visit, or $20</td>
+              </tr>
+              <tr>
+                <td>Allowed amount</td>
+                <td>The maximum a plan will pay for a covered service, also called the negotiated rate</td>
+                <td class="num">$100 for an office visit</td>
+              </tr>
+              <tr>
+                <td>Out of pocket maximum</td>
+                <td>The most you pay for covered in network services in a plan year, counting deductibles, copayments and coinsurance</td>
+                <td class="num">$10,600 for an individual Marketplace plan in 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: HealthCare.gov glossary entries for
+          <a href="https://www.healthcare.gov/glossary/co-payment/" target="_blank" rel="noopener">copayment</a>,
+          <a href="https://www.healthcare.gov/glossary/deductible/" target="_blank" rel="noopener">deductible</a>,
+          <a href="https://www.healthcare.gov/glossary/co-insurance/" target="_blank" rel="noopener">coinsurance</a>,
+          <a href="https://www.healthcare.gov/glossary/allowed-amount/" target="_blank" rel="noopener">allowed amount</a> and
+          <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">out of pocket maximum</a>.
+        </p>
+        <p>
+          Two of those definitions matter most here. The deductible and
+          coinsurance both describe money you owe after the visit, once the
+          plan has worked out the allowed amount, and neither one is collected at
+          the front desk. The out of pocket maximum is the ceiling on all of it:
+          HealthCare.gov's
+          <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">definition</a>
+          says that once you have spent that amount on deductibles, copayments
+          and coinsurance for in network care, the plan pays 100 percent of
+          covered benefits, and that for a Marketplace plan the limit can be no
+          more than $10,600 for an individual or $21,200 for a family in 2026,
+          rising to $12,000 and $24,000 in 2027. Premiums, care your plan does not
+          cover, out of network care and charges above the allowed amount do not
+          count toward it.
+        </p>
+        <p>
+          The copay amounts themselves are modest. The
+          <a href="https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf" target="_blank" rel="noopener">2026 KFF Employer Health Benefits Survey</a>
+          puts the average copay among covered workers who have one at $27 for a
+          primary care office visit and $46 for a specialist visit, and the
+          average coinsurance rate at 20 percent for primary care and 21 percent
+          for a specialist. Those are the numbers a visit is supposed to cost once
+          the deductible is out of the way. When a bill arrives for several
+          hundred dollars instead, the deductible usually is not out of the way,
+          or the visit involved more than the visit.
+        </p>
+
+        <h2 id="why-a-bill-follows-the-copay">Why you get a bill after paying a copay at the visit</h2>
+        <p>
+          Every bill that follows a copay comes down to one question: what did
+          the copay cover, and what did it not? The copay is priced for the
+          office visit itself, in network, after the deductible, with no extra
+          services. Change any one of those conditions and the plan calculates a
+          different patient share, which the provider then bills you for after
+          the claim is processed. The reasons below are the ones that come up
+          again and again, roughly in the order worth checking.
+        </p>
+        <h3>You have not met your deductible</h3>
+        <p>
+          This is the first thing to check, and the KFF survey shows how common
+          it has become. In the
+          <a href="https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf" target="_blank" rel="noopener">2026 survey</a>,
+          88 percent of workers with single coverage have a general annual
+          deductible, the average deductible among them is $1,955, and 38 percent
+          of covered workers are in a plan with a deductible of $2,000 or more for
+          single coverage. If your plan applies the deductible to office visits
+          and you have not met it, the plan allows the visit at the negotiated
+          rate and assigns the whole allowed amount to you. The copay you paid is
+          credited against it, and the rest is the bill.
+        </p>
+        <p>
+          Whether the deductible applies to the visit at all depends on your plan
+          type, and this is where many people are caught out. The
+          <a href="https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf" target="_blank" rel="noopener">same KFF report</a>
+          finds that among covered workers with a general annual deductible,
+          80 percent in HMOs, 80 percent in PPOs and 58 percent in POS plans are
+          in plans where the deductible does not have to be met before primary
+          care office visits are covered. In those plans the copay really is the
+          whole cost of a plain office visit. HSA qualified high deductible plans
+          work the other way: only 11 percent of covered workers in them have a
+          copay for a primary care visit, 55 percent have coinsurance and
+          28 percent have no cost sharing after the deductible is met. If you
+          moved from a PPO to an HSA plan this year, the visit that used to cost
+          a copay now costs the full negotiated rate until the deductible is
+          satisfied.
+        </p>
+        <h3>Your plan charges coinsurance, not a copay, for the visit</h3>
+        <p>
+          Some plans do not use a flat copay for the visit at all. The
+          <a href="https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf" target="_blank" rel="noopener">KFF survey</a>
+          reports that 66 percent of covered workers have a copay for a primary
+          care office visit while 19 percent have coinsurance, and for specialist
+          visits the split is 67 percent copay and 21 percent coinsurance.
+          Coinsurance cannot be collected at the front desk because nobody knows
+          the allowed amount yet, so a practice may collect an estimate or
+          nothing at all and bill the real share, usually 20 percent of the
+          allowed amount, once the claim comes back. The amount you paid at the
+          visit then shows up on the statement as a credit, not as the end of
+          the matter.
+        </p>
+        <h3>The visit included services the copay does not cover</h3>
+        <p>
+          A copay typically covers the evaluation and management service, which
+          is the billing term for the doctor seeing you. Blood work, a urine test,
+          an X ray, an EKG, an injection, a biopsy, removing a wart or draining a
+          cyst are separate line items with their own codes, and plans apply the
+          deductible or coinsurance to them even when the visit itself was a
+          copay. The clearest official statement of this is the rule for
+          preventive care in
+          <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec147-130.pdf" target="_blank" rel="noopener">45 CFR 147.130</a>,
+          whose first example is a patient who gets a cholesterol screening during
+          an office visit: the lab work is billed separately from the visit, the
+          plan may not charge cost sharing for the screening, and the plan may
+          charge cost sharing for the office visit. The same logic runs in reverse
+          for non preventive add ons. Our guide to
+          <a class="inline" href="/guides/how-to-read-a-hospital-bill/">reading a hospital bill</a>
+          explains how to recognize those extra lines, and the one on
+          <a class="inline" href="/guides/duplicate-charges-hospital-bill/">duplicate charges</a>
+          covers the case where the same service appears twice.
+        </p>
+        <h3>The office is part of a hospital, so there is a facility fee</h3>
+        <p>
+          If the practice is owned by a hospital or sits in a hospital outpatient
+          department, you can receive two bills for one visit: one from the
+          doctor and one from the facility. Medicare states the pattern plainly
+          on its
+          <a href="https://www.medicare.gov/coverage/outpatient-hospital-services" target="_blank" rel="noopener">outpatient hospital services page</a>:
+          you usually pay 20 percent of the approved amount for the doctor's
+          services, and in addition you usually pay the hospital a copayment for
+          each service you get in a hospital outpatient department, and you may
+          pay more there than for the same care in an independent doctor's
+          office. Private plans can apply your deductible or coinsurance to the
+          facility charge in the same way. Our
+          <a class="inline" href="/guides/facility-fee/">facility fee guide</a>
+          explains how to spot one and when it can be challenged.
+        </p>
+        <h3>The visit was supposed to be preventive but was billed as a problem visit</h3>
+        <p>
+          Preventive services from an in network provider are covered without a
+          copay or coinsurance under most plans, which is why a bill after an
+          annual physical feels like an error. The rule that decides it is the
+          office visit provision of
+          <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec147-130.pdf" target="_blank" rel="noopener">45 CFR 147.130</a>:
+          if the preventive service is not billed separately and the primary
+          purpose of the visit was preventive, the plan may not impose cost
+          sharing for the visit; if the primary purpose was something else, it
+          may. The regulation's third example is a patient who comes in for
+          recurring abdominal pain and gets a blood pressure screening along the
+          way, and the plan may charge cost sharing for that visit. In practice,
+          the moment you ask the doctor about a new symptom during a physical,
+          the office may add a second, problem oriented visit code, and that
+          second line carries a copay or the deductible. The section below on
+          when the copay should have been the whole cost goes deeper.
+        </p>
+        <h3>Someone involved was out of network</h3>
+        <p>
+          The copay is an in network price. If the doctor, the lab the sample
+          was sent to, the radiologist who read the film or the facility itself
+          was outside your plan's network, the plan pays a smaller share or
+          nothing, and the provider can bill you the difference between its
+          charge and the allowed amount. HealthCare.gov's
+          <a href="https://www.healthcare.gov/glossary/balance-billing/" target="_blank" rel="noopener">balance billing entry</a>
+          gives the arithmetic: a $100 charge against a $70 allowed amount leaves
+          a $30 balance bill, and a preferred, meaning in network, provider may
+          not balance bill you for covered services. Federal law limits this in
+          two settings. CMS's page on
+          <a href="https://www.cms.gov/medical-bill-rights/know-your-rights/using-insurance" target="_blank" rel="noopener">medical bill rights when using insurance</a>
+          explains that for emergency care, and for care related to a visit to an
+          in network hospital, hospital outpatient department or ambulatory
+          surgical center, you cannot be charged more than your in network cost
+          sharing, but those protections do not apply at an ordinary doctor's
+          office that is not a hospital outpatient department. Our guides on
+          <a class="inline" href="/guides/out-of-network-balance-billing/">the No Surprises Act</a>
+          and on
+          <a class="inline" href="/guides/anesthesiologist-out-of-network/">out of network anesthesiologists</a>
+          cover what to do when one of those bills arrives.
+        </p>
+        <h3>The claim was denied, delayed or processed wrong</h3>
+        <p>
+          If the insurer rejected the claim, the provider may bill you the full
+          charge as though you were uninsured. Denials happen for a wrong member
+          ID, a lapsed policy, a missing referral, a coding mismatch or a service
+          the plan calls not medically necessary, and the
+          <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">HealthCare.gov appeals page</a>
+          says the insurer must tell you in writing why, within 30 days for a
+          service you have already received. A bill that arrives before any
+          explanation of benefits, or one whose amount matches the provider's
+          full charge rather than a negotiated rate, is the sign that the claim
+          never went through cleanly. That is a bill to question, not to pay. The
+          guide on being
+          <a class="inline" href="/guides/billed-for-doctor-never-saw/">billed for a doctor you never saw</a>
+          handles the related case where the claim was filed under the wrong
+          provider.
+        </p>
+        <h3>The copay collected at the visit was simply the wrong amount</h3>
+        <p>
+          Front desk staff read the copay off your insurance card or the plan's
+          eligibility screen, and both can be stale. A card printed under last
+          year's plan, a specialist seen under the primary care copay, an urgent
+          care visit priced as an office visit, or a plan that changed its copay
+          at renewal all produce a small balance bill for the difference. The
+          reverse also happens: if you were charged a specialist copay for a
+          primary care visit, the practice owes you a refund once the claim
+          settles, which the section on what to do covers.
+        </p>
+
+        <h2 id="office-visit-cost-sharing-table">How often the copay is the whole cost of an office visit</h2>
+        <p>
+          The figures below, all from the 2026 KFF employer survey, show why the
+          same visit can cost one person a copay and another the full negotiated
+          rate. They cover workers with employer coverage at firms with ten or
+          more employees, for in network visits.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Cost sharing for in network physician office visits among covered
+              workers, 2026. The deductible rows are the share of workers with a
+              general annual deductible whose plan covers primary care visits
+              before the deductible is met; HSA qualified plans are excluded from
+              that measure because different deductible rules apply to them.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Measure</th>
+                <th scope="col">Primary care visit</th>
+                <th scope="col">Specialist visit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Workers whose plan uses a copay</td>
+                <td class="num">66%</td>
+                <td class="num">67%</td>
+              </tr>
+              <tr>
+                <td>Workers whose plan uses coinsurance</td>
+                <td class="num">19%</td>
+                <td class="num">21%</td>
+              </tr>
+              <tr>
+                <td>Average copay, among those with one</td>
+                <td class="num">$27</td>
+                <td class="num">$46</td>
+              </tr>
+              <tr>
+                <td>Average coinsurance rate, among those with one</td>
+                <td class="num">20%</td>
+                <td class="num">21%</td>
+              </tr>
+              <tr>
+                <td>HSA qualified plan workers with a copay for the visit</td>
+                <td class="num">11%</td>
+                <td class="num">14%</td>
+              </tr>
+              <tr>
+                <td>HSA qualified plan workers with coinsurance for the visit</td>
+                <td class="num">55%</td>
+                <td class="num">57%</td>
+              </tr>
+              <tr>
+                <td>Deductible waived for primary care visits, HMO enrollees</td>
+                <td class="num">80%</td>
+                <td class="num">n/a</td>
+              </tr>
+              <tr>
+                <td>Deductible waived for primary care visits, PPO enrollees</td>
+                <td class="num">80%</td>
+                <td class="num">n/a</td>
+              </tr>
+              <tr>
+                <td>Deductible waived for primary care visits, POS enrollees</td>
+                <td class="num">58%</td>
+                <td class="num">n/a</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: KFF,
+          <a href="https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf" target="_blank" rel="noopener">Employer Health Benefits 2026 Annual Survey</a>,
+          Section 7, Employee Cost Sharing (Figures 7.24, 7.32, 7.35 and 7.36), and the
+          <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">survey summary page</a>.
+        </p>
+        <p>
+          Read the table from the bottom up. If you are in an HMO or PPO, the
+          odds are good that your deductible does not touch a primary care visit
+          and the copay is the price. If you are in an HSA qualified plan, the
+          odds run the other way, and a bill for the full allowed amount after a
+          visit is the plan working as designed rather than a mistake. The
+          document that settles it for your own plan is the Summary of Benefits
+          and Coverage, which lists whether the deductible applies to primary
+          care, specialist and urgent care visits, and the plan's portal, which
+          shows how much of the deductible you have used this year.
+        </p>
+
+        <h2 id="check-the-bill-against-the-eob">How to tell whether the bill after your visit is correct</h2>
+        <p>
+          The document that answers it is the explanation of benefits, the
+          statement your insurer sends after processing the claim. CMS's page on
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits" target="_blank" rel="noopener">how to read an explanation of benefits</a>
+          breaks it into the amounts that matter: provider charges, which is
+          what the office billed; allowed charges, which is what the provider
+          will actually be paid; paid by insurer; and what you owe, also called
+          the patient balance. The same page adds two sentences that resolve most
+          copay disputes: the explanation of benefits only shows what you owe,
+          not whether you have already paid part of it, and your bill should not
+          be higher than the patient balance. Our
+          <a class="inline" href="/guides/what-is-an-eob/">guide to reading an EOB</a>
+          walks through a sample line by line.
+        </p>
+        <p>
+          The provider's bill has a matching set of lines. CMS's page on
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/how-read-your-bill" target="_blank" rel="noopener">how to read your medical bill</a>
+          lists total charges, the allowed amount, adjustments, the insurance
+          payment, the patient payment, which it describes as any amount you may
+          have already paid when you got the service, like a copayment, and the
+          balance due. It also says you should get an explanation of benefits
+          from your plan before you get a medical bill from the provider, except
+          for a copayment or coinsurance collected at the time of service, and
+          that if no explanation of benefits arrives you should contact the plan
+          to make sure the provider sent a claim at all.
+        </p>
+        <p>
+          Put the two documents side by side and work through these checks:
+        </p>
+        <ul class="flags">
+          <li>
+            <span class="flag-name">Same date, same provider</span>
+            The explanation of benefits and the bill should name the same date of
+            service and the same billing provider. A lab or imaging bill from a
+            company you have never heard of is often legitimate, but it needs its
+            own explanation of benefits.
+          </li>
+          <li>
+            <span class="flag-name">Balance due equals what you owe, minus the copay</span>
+            Take the patient balance on the explanation of benefits, subtract the
+            copay you paid at the visit, and compare the result to the balance
+            due on the bill. If the bill is higher, the copay was not credited or
+            the provider is billing above the allowed amount.
+          </li>
+          <li>
+            <span class="flag-name">The copay appears as a payment</span>
+            Look for a patient payment line dated the day of the visit. If it is
+            missing, the practice posted your copay to another account, another
+            date, or not at all. Your card statement or receipt is the proof.
+          </li>
+          <li>
+            <span class="flag-name">The allowed amount, not the charge, is the base</span>
+            An in network bill that asks for the provider's full charge, with no
+            adjustment line, means the claim was not processed as in network or
+            was not processed at all.
+          </li>
+          <li>
+            <span class="flag-name">Each line matches what happened</span>
+            A second visit code, a procedure you do not remember, a test you did
+            not have or a supply you never received is a reason to ask for an
+            itemized statement and the visit notes.
+          </li>
+          <li>
+            <span class="flag-name">The denial reason, if any</span>
+            A remark code on the explanation of benefits explains a reduced or
+            denied line. A denial for eligibility, referral or coding is often
+            fixable by the provider resubmitting the claim.
+          </li>
+        </ul>
+        <p>
+          CMS's page on
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors" target="_blank" rel="noopener">checking a medical bill for errors</a>
+          adds the rest of the method: ask the billing department for a detailed
+          bill, ask the plan for a copy of the explanation of benefits and make
+          sure the your share amount matches the bill, ask for your medical
+          records and compare them to the bill, check that you were not billed
+          twice for the same service, and look up the billing codes. Our guide to
+          <a class="inline" href="/guides/itemized-hospital-bill/">requesting an itemized bill</a>
+          has the script for the first of those calls.
+        </p>
+
+        <h2 id="when-the-copay-should-have-been-everything">When the copay should have been the whole cost</h2>
+        <p>
+          There are situations in which a bill after the visit is wrong on its
+          face, because the law or the plan design says the copay, or nothing
+          at all, was the full price. These are worth pressing on.
+        </p>
+        <h3>Preventive care from an in network provider</h3>
+        <p>
+          HealthCare.gov's page on
+          <a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">preventive health services</a>
+          says most health plans must cover a set of preventive services, like
+          screening tests and immunizations, at no cost to you when an in network
+          provider delivers them, even if you have not met your deductible, while
+          noting that coverage can vary and a zero dollar cost is not assured in
+          every case. The exceptions are specific. Under
+          <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec147-130.pdf" target="_blank" rel="noopener">45 CFR 147.130</a>,
+          a plan may charge cost sharing for the office visit when the preventive
+          service is billed separately from it, may charge for a visit whose
+          primary purpose was not preventive, and is not required to cover
+          preventive services from an out of network provider without cost
+          sharing when it has an in network provider who can deliver them. So a
+          physical at an in network office, with nothing else discussed, should
+          produce no copay and no bill; a physical that turned into a visit about
+          your knee can legitimately produce a copay for the knee.
+        </p>
+        <p>
+          One related rule is firmly on the patient's side. In its
+          <a href="https://www.cms.gov/cciio/resources/fact-sheets-and-faqs/aca_implementation_faqs12" target="_blank" rel="noopener">Affordable Care Act implementation FAQs</a>,
+          CMS states that polyp removal is an integral part of a colonoscopy, so a
+          plan may not impose cost sharing for a polyp removed during a screening
+          colonoscopy, though it may charge for treatment that is not itself a
+          recommended preventive service even when that treatment results from
+          a screening. A bill for the polyp after a screening colonoscopy is a
+          coding problem to send back, not a cost to absorb.
+        </p>
+        <h3>A plan whose deductible does not apply to office visits</h3>
+        <p>
+          If your Summary of Benefits and Coverage shows a copay for primary care
+          visits with the note that the deductible does not apply, then a bill
+          for the full allowed amount of a plain office visit is an error in how
+          the claim was processed or how the visit was coded. As the table above
+          shows, that describes a large share of HMO and PPO enrollees. The fix is
+          usually a call to the plan asking it to reprocess the claim under the
+          office visit benefit, followed by a corrected explanation of benefits
+          and a corrected bill.
+        </p>
+        <h3>Emergency care and out of network providers at an in network facility</h3>
+        <p>
+          Under the No Surprises Act, as CMS describes it on its
+          <a href="https://www.cms.gov/medical-bill-rights/know-your-rights/using-insurance" target="_blank" rel="noopener">page for insured patients</a>,
+          you cannot be charged more than your in network cost sharing for
+          emergency services, or for care related to a visit to an in network
+          hospital, hospital outpatient department or ambulatory surgical center,
+          unless you signed a notice and consent form giving up that protection.
+          If you paid the in network copay for an emergency visit and a bill
+          arrives from an out of network emergency physician for the difference
+          between their charge and the allowed amount, the No Surprises Help Desk
+          at 1-800-985-3059 takes complaints. Our guide to the
+          <a class="inline" href="/guides/out-of-network-balance-billing/">No Surprises Act</a>
+          explains the complaint and the letter to send the provider.
+        </p>
+        <h3>Medicare patients in the Qualified Medicare Beneficiary program</h3>
+        <p>
+          If you have Medicare and are enrolled in the QMB group, the answer is
+          simpler still. CMS's
+          <a href="https://www.cms.gov/medicare/medicaid-coordination/qualified-medicare-beneficiary-program" target="_blank" rel="noopener">QMB program page</a>
+          says federal law prohibits Medicare providers and suppliers from
+          billing QMB enrollees for Medicare cost sharing, and that those
+          enrollees have no legal obligation to pay Part A or Part B deductibles,
+          coinsurance or copayments for any Medicare covered item or service. Any
+          copay collected at the visit, and any bill after it, should be
+          refunded. Our guide to
+          <a class="inline" href="/guides/medical-debt-collection-cms/">Medicare billing rules</a>
+          covers how to prove QMB status to a provider.
+        </p>
+
+        <h2 id="why-the-bill-comes-later">Why the bill arrives weeks or months after the visit</h2>
+        <p>
+          The gap between the visit and the bill is built into how claims move.
+          The office submits a claim to your plan, the plan decides the allowed
+          amount and your share, it sends you an explanation of benefits and the
+          provider a remittance, and only then does the provider know what to
+          bill you. Each step has its own clock, and the clocks are longer than
+          most people expect.
+        </p>
+        <p>
+          The provider's deadline to file the claim comes first. Medicare's page on
+          <a href="https://www.medicare.gov/claims-appeals/how-do-i-file-a-claim" target="_blank" rel="noopener">filing a claim</a>
+          says the law requires your doctor to file Medicare claims for covered
+          services and that a claim must be filed no later than 12 months after
+          the date of service or Medicare will not pay its share. Private plan
+          and state rules set their own windows; the Texas Department of
+          Insurance's
+          <a href="https://tdi.texas.gov/hprovider/ppsb418faq.html" target="_blank" rel="noopener">prompt pay FAQ</a>,
+          for example, describes a 95 day period for a provider to file a clean
+          claim and then requires the carrier to pay an electronic clean claim
+          within 30 days and a paper claim within 45 days. A visit in January can
+          therefore produce a bill in April without anyone having done anything
+          wrong.
+        </p>
+        <p>
+          Outside Medicare's claim filing rule, a deadline for billing the
+          patient comes from state law where one exists at all. The Texas
+          State Law Library's
+          <a href="https://guides.sll.texas.gov/debt-collection/medical-debt" target="_blank" rel="noopener">medical debt guide</a>
+          describes that state's timely billing law, which requires a provider to
+          bill a patient no later than the first day of the eleventh month after
+          services and bars collection of certain charges when the deadline is
+          missed. Elsewhere the practical limit is the statute of limitations on
+          the debt, which our guide to the
+          <a class="inline" href="/guides/medical-bill-collections-statute-of-limitations/">statute of limitations on medical bills</a>
+          covers state by state, and the point at which an unpaid balance can
+          be sent to a collector, covered in
+          <a class="inline" href="/guides/how-long-before-medical-bills-go-to-collections/">how long before medical bills go to collections</a>.
+          A late bill is still a bill, but it is also one to check with special
+          care, because the longer the gap the more likely the claim was denied,
+          refiled or billed to the wrong plan along the way.
+        </p>
+
+        <h2 id="medicare-copay-vs-bill">Medicare: the copay at the visit versus the 20 percent after it</h2>
+        <p>
+          Original Medicare generally uses coinsurance rather than a flat copay
+          for doctor visits, which is why a Medicare patient who pays something
+          at the desk can be confused by the bill that follows. Medicare's
+          <a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">costs page</a>
+          sets the Part B deductible at $283 for 2026 and $292 for 2027, and
+          after that you usually pay 20 percent of the Medicare approved amount
+          for each covered service. A provider who accepts assignment agrees to
+          charge you only that deductible and coinsurance and, according to
+          Medicare's page on
+          <a href="https://www.medicare.gov/basics/costs/medicare-costs/provider-accept-medicare" target="_blank" rel="noopener">whether a provider accepts Medicare as full payment</a>,
+          usually waits for Medicare to pay its share before asking you to pay
+          yours. So the normal sequence is no payment at the visit, a Medicare
+          Summary Notice, then a bill for the deductible or the 20 percent.
+        </p>
+        <p>
+          Medicare's
+          <a href="https://www.medicare.gov/basics/costs/medicare-costs/provider-accept-medicare" target="_blank" rel="noopener">assignment page</a>
+          also explains the two cases where you may be asked to pay up front. A
+          non participating provider, one who has not agreed to accept
+          assignment for every service, might require the full amount at the time
+          of service, should still submit the claim to Medicare, and in many cases
+          may charge no more than 15 percent above the Medicare approved amount,
+          which is called the limiting charge. A provider who has opted out of
+          Medicare entirely can bill you under a private contract, and Medicare
+          pays nothing except in an emergency. If you paid at the visit and a
+          bill still arrives, compare both to the Medicare Summary Notice, and
+          ask a provider who accepts assignment to refund anything you paid
+          beyond the deductible and coinsurance it shows.
+        </p>
+        <p>
+          Medicare's preventive rules mirror the private ones. The
+          <a href="https://www.medicare.gov/coverage/yearly-wellness-visits" target="_blank" rel="noopener">yearly wellness visit</a>
+          costs nothing if the provider accepts assignment and the Part B
+          deductible does not apply, but if the provider performs additional
+          tests or services during the same visit that are not part of the
+          preventive benefit, you may owe coinsurance and the deductible for
+          them, and if Medicare does not cover the extra service, such as a
+          routine physical exam, you may owe the full amount. Medicare itself
+          suggests scheduling a separate appointment for specific health
+          concerns so the wellness visit stays preventive.
+        </p>
+
+        <h2 id="what-to-do">What to do about a bill that does not match your copay</h2>
+        <ol>
+          <li>
+            <strong>Wait for the explanation of benefits before paying.</strong>
+            CMS's
+            <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/how-read-your-bill" target="_blank" rel="noopener">bill reading guide</a>
+            says to make payments only after you get a bill from the provider and
+            have checked that the services and amounts match the explanation of
+            benefits. If the bill came first, call the plan and confirm a claim
+            was received.
+          </li>
+          <li>
+            <strong>Confirm you owe it at all.</strong> The CFPB's page on
+            <a href="https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-a-medical-bill-en-2125/" target="_blank" rel="noopener">what to do about a medical bill you cannot pay</a>
+            starts with the same step: you could have already paid it, or the
+            provider could have confused you with someone with a similar name.
+            Pull your receipt or card statement for the copay.
+          </li>
+          <li>
+            <strong>Do the subtraction.</strong> Patient balance on the
+            explanation of benefits, minus the copay you paid, should equal the
+            balance due. If it does, the bill is probably your deductible or
+            coinsurance, and the question becomes whether the plan applied them
+            correctly, not whether the provider did.
+          </li>
+          <li>
+            <strong>Call the provider's billing office first when the two
+            numbers disagree.</strong> Ask for an itemized statement, ask where
+            your copay was posted, and ask the office to correct the balance to
+            the patient responsibility on the explanation of benefits. Our
+            <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">guide to disputing a medical bill</a>
+            has the letter to send if the call does not resolve it.
+          </li>
+          <li>
+            <strong>Call the plan when the explanation of benefits itself looks
+            wrong.</strong> Ask why the deductible was applied to an office visit
+            your Summary of Benefits and Coverage says is copay only, why a
+            preventive visit carried cost sharing, or why an in network provider
+            was paid at out of network rates. The plan can reprocess the claim,
+            and the provider cannot correct a bill until it does.
+          </li>
+          <li>
+            <strong>Appeal a denial in writing within the deadline.</strong>
+            HealthCare.gov's
+            <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">internal appeals page</a>
+            gives you 180 days from the denial notice to file, requires the plan
+            to decide an appeal about a service you have already received within
+            60 days, and allows an external review if the plan still says no. The
+            state Consumer Assistance Program can file the appeal for you.
+          </li>
+          <li>
+            <strong>Ask for the refund if you overpaid.</strong> When the
+            explanation of benefits shows a patient balance lower than the copay
+            you paid, or zero, the practice is holding your money. Ask in writing
+            for the refund and for a statement showing the account at zero. Some
+            offices apply it as a credit to the next visit unless you ask for a
+            check.
+          </li>
+          <li>
+            <strong>Use the federal help desk for surprise bills.</strong> For an
+            out of network bill from emergency care or from a provider at an in
+            network facility, the
+            <a href="https://www.cms.gov/medical-bill-rights/know-your-rights/using-insurance" target="_blank" rel="noopener">No Surprises Help Desk</a>
+            at 1-800-985-3059 takes complaints and the provider must stop at your
+            in network cost sharing.
+          </li>
+          <li>
+            <strong>If you paid cash instead of using insurance, compare the
+            bill to your estimate.</strong> CMS's
+            <a href="https://www.cms.gov/medical-bill-rights/help/dispute-a-bill" target="_blank" rel="noopener">dispute a medical bill page</a>
+            lets a self pay patient with a good faith estimate dispute a bill
+            that is at least $400 above it, within 120 days of the bill date, for
+            a $25 fee. Our guide to the
+            <a class="inline" href="/guides/cash-price-vs-insurance-price-hospital/">cash price versus the insurance price</a>
+            explains when that route makes sense.
+          </li>
+          <li>
+            <strong>If the balance is real, arrange it before it ages.</strong> A
+            deductible you did not expect is still owed. Ask about a
+            <a class="inline" href="/guides/hospital-bill-payment-plan/">payment plan</a>
+            or a prompt pay discount, and get the terms in writing, so a correct
+            bill does not become a collection account while you were deciding
+            whether it was correct.
+          </li>
+        </ol>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            A bill after a copay is not proof of a mistake, and a copay receipt is
+            not proof that the visit was paid in full. The explanation of
+            benefits is the referee: whatever it lists as your responsibility,
+            minus what you already paid, is what you owe, and nothing more. Keep
+            the copay receipt with the explanation of benefits for that date of
+            service until the account shows zero. This page is general
+            information and is not legal advice.
+          </p>
+        </div>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>Why did I get a bill after I paid my copay?</summary>
+          <p>
+            Because the copay only covers the office visit itself, in network,
+            after your deductible. The bill is for whatever fell outside that:
+            the deductible if you have not met it, coinsurance, services
+            billed separately from the visit such as labs or imaging, a
+            facility fee, an out of network provider, or a visit your plan did
+            not treat as preventive. Compare the bill to the explanation of
+            benefits from your insurer, which shows what the plan decided you
+            owe.
+          </p>
+        </details>
+        <details>
+          <summary>Is a copay the same as the bill?</summary>
+          <p>
+            No. A copay is a fixed amount collected at the visit, and it is an
+            estimate of your share made before the claim is processed. The
+            bill is the provider's statement of what you still owe after your
+            plan has set the allowed amount, paid its part and credited the
+            copay. On a plain office visit with the deductible met, the two
+            should match and the bill should be zero.
+          </p>
+        </details>
+        <details>
+          <summary>Does my copay count toward my deductible?</summary>
+          <p>
+            It depends on your plan. HealthCare.gov describes the out of
+            pocket maximum as the total of deductibles, copayments and
+            coinsurance you pay for in network care, so copays count toward
+            that limit. Whether a copay also counts toward the deductible is a
+            plan design choice, and in many plans with a copay for office
+            visits the deductible does not apply to those visits at all. Your
+            Summary of Benefits and Coverage says which rule your plan uses.
+          </p>
+        </details>
+        <details>
+          <summary>Why am I being charged more than my copay for a doctor visit?</summary>
+          <p>
+            The usual reasons are that your plan applies the deductible to
+            office visits and you have not met it, that the plan uses
+            coinsurance rather than a copay for the visit, that the visit
+            included tests or procedures billed separately, that the office is
+            hospital owned and added a facility fee, or that a provider
+            involved was out of network. Less often, the copay collected at
+            the desk was the wrong amount for the type of visit. The
+            explanation of benefits tells you which one applied.
+          </p>
+        </details>
+        <details>
+          <summary>Why did I get a bill for my annual physical when preventive care is free?</summary>
+          <p>
+            Most plans cover preventive services from an in network provider
+            without cost sharing, but the rule has limits. If you discussed a
+            new symptom or an existing condition during the physical, the
+            office may have billed a second, problem oriented visit, and the
+            plan may charge cost sharing for that part. If a lab test or other
+            service that is not on the preventive list was done, that line can
+            carry the deductible or coinsurance. And if the provider was out
+            of network, the plan may charge cost sharing for the preventive
+            service itself. Ask the office which codes were billed and ask the
+            plan to reprocess the claim if the visit was purely preventive.
+          </p>
+        </details>
+        <details>
+          <summary>Do I have to pay a bill that is higher than what my EOB says I owe?</summary>
+          <p>
+            No. CMS's guide to reading an explanation of benefits says your
+            bill should not be higher than the patient balance shown on it,
+            and that you should talk to your provider if it is. An in network
+            provider has agreed to accept the allowed amount, so the most it
+            can collect from you is the patient responsibility on the
+            explanation of benefits, minus any copay you already paid. Send
+            the billing office a copy of the explanation of benefits and ask
+            for a corrected statement.
+          </p>
+        </details>
+        <details>
+          <summary>How long after a visit can a doctor send me a bill?</summary>
+          <p>
+            It varies. Providers first have to file the claim with your plan,
+            and Medicare gives them 12 months from the date of service to do
+            that, after which Medicare will not pay its share. Private plans
+            and state rules set their own filing and payment windows, so a
+            bill two or three months after the visit is normal. A few states
+            cap how late a provider can bill the patient, such as the Texas
+            rule requiring a bill by the first day of the eleventh month after
+            services. Otherwise the practical limit is the statute of
+            limitations on the debt in your state.
+          </p>
+        </details>
+        <details>
+          <summary>What if I paid a copay and the EOB says I owe nothing?</summary>
+          <p>
+            Then the practice is holding an overpayment and you are entitled
+            to it back. This happens when a visit turns out to be fully
+            covered preventive care, when a specialist copay was collected for
+            a primary care visit, or when you had already reached your out of
+            pocket maximum. Ask the billing office in writing for a refund
+            rather than a credit on your account, keep your receipt, and allow
+            one billing cycle for it to post.
+          </p>
+        </details>
+        <details>
+          <summary>Why did I get a bill after insurance paid?</summary>
+          <p>
+            Because insurance paying does not mean insurance paid everything.
+            The plan pays the allowed amount minus your share, and your share
+            is the deductible, coinsurance or copay the plan assigns to you on
+            the explanation of benefits. A bill after the plan has paid is
+            normal when that share is more than the copay you handed over at
+            the visit. It is a problem only when the bill exceeds the patient
+            responsibility on the explanation of benefits, or when the plan
+            applied your deductible to a service your plan documents say is
+            covered by a copay alone.
+          </p>
+        </details>
+        <details>
+          <summary>I have Medicare. Why did I get a bill after my visit?</summary>
+          <p>
+            Original Medicare does not generally use a flat copay for doctor
+            visits. After you meet the Part B deductible, which is $283 in
+            2026, you owe 20 percent of the Medicare approved amount for most
+            services, and a provider who accepts assignment usually waits for
+            Medicare to pay before billing you that share. So a bill after the
+            visit is normally the deductible or the 20 percent. If you are
+            enrolled in the Qualified Medicare Beneficiary program, you owe
+            neither and any bill should be withdrawn. Check the amount against
+            your Medicare Summary Notice before paying.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Find out what the copay did not cover</h2>
+            <p>A bill after a visit can hide a facility fee, a second visit code or a test you never had. Snap a photo of the bill and the explanation of benefits and MedAdvocate explains each line in plain language, points out where the two disagree and helps you write the letter asking for a corrected statement, all for a flat 29 dollars.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=copay-vs-bill-after-visit"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=copay-vs-bill-after-visit"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">Check the bill against your explanation of benefits</h2>
+          <p>The patient balance on the EOB, minus the copay you paid, is what you owe. Snap a photo of both and MedAdvocate does the comparison, flags charges worth questioning and drafts the request for a refund or a correction, all for a flat 29 dollars.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=copay-vs-bill-after-visit"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=copay-vs-bill-after-visit"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Copay vs Bill After Visit: Why You Still Owe Money",
+        "description": "You paid a copay at the visit and a bill came later. Here is why a copay is not the whole cost, how to check the bill against your EOB, and what to do if it is wrong.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/copay-vs-bill-after-visit/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why did I get a bill after I paid my copay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the copay only covers the office visit itself, in network, after your deductible. The bill is for whatever fell outside that: the deductible if you have not met it, coinsurance, services billed separately from the visit such as labs or imaging, a facility fee, an out of network provider, or a visit your plan did not treat as preventive. Compare the bill to the explanation of benefits from your insurer, which shows what the plan decided you owe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a copay the same as the bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A copay is a fixed amount collected at the visit, and it is an estimate of your share made before the claim is processed. The bill is the provider's statement of what you still owe after your plan has set the allowed amount, paid its part and credited the copay. On a plain office visit with the deductible met, the two should match and the bill should be zero."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my copay count toward my deductible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on your plan. HealthCare.gov describes the out of pocket maximum as the total of deductibles, copayments and coinsurance you pay for in network care, so copays count toward that limit. Whether a copay also counts toward the deductible is a plan design choice, and in many plans with a copay for office visits the deductible does not apply to those visits at all. Your Summary of Benefits and Coverage says which rule your plan uses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why am I being charged more than my copay for a doctor visit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The usual reasons are that your plan applies the deductible to office visits and you have not met it, that the plan uses coinsurance rather than a copay for the visit, that the visit included tests or procedures billed separately, that the office is hospital owned and added a facility fee, or that a provider involved was out of network. Less often, the copay collected at the desk was the wrong amount for the type of visit. The explanation of benefits tells you which one applied."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did I get a bill for my annual physical when preventive care is free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most plans cover preventive services from an in network provider without cost sharing, but the rule has limits. If you discussed a new symptom or an existing condition during the physical, the office may have billed a second, problem oriented visit, and the plan may charge cost sharing for that part. If a lab test or other service that is not on the preventive list was done, that line can carry the deductible or coinsurance. And if the provider was out of network, the plan may charge cost sharing for the preventive service itself. Ask the office which codes were billed and ask the plan to reprocess the claim if the visit was purely preventive."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to pay a bill that is higher than what my EOB says I owe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. CMS's guide to reading an explanation of benefits says your bill should not be higher than the patient balance shown on it, and that you should talk to your provider if it is. An in network provider has agreed to accept the allowed amount, so the most it can collect from you is the patient responsibility on the explanation of benefits, minus any copay you already paid. Send the billing office a copy of the explanation of benefits and ask for a corrected statement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long after a visit can a doctor send me a bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It varies. Providers first have to file the claim with your plan, and Medicare gives them 12 months from the date of service to do that, after which Medicare will not pay its share. Private plans and state rules set their own filing and payment windows, so a bill two or three months after the visit is normal. A few states cap how late a provider can bill the patient, such as the Texas rule requiring a bill by the first day of the eleventh month after services. Otherwise the practical limit is the statute of limitations on the debt in your state."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I paid a copay and the EOB says I owe nothing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Then the practice is holding an overpayment and you are entitled to it back. This happens when a visit turns out to be fully covered preventive care, when a specialist copay was collected for a primary care visit, or when you had already reached your out of pocket maximum. Ask the billing office in writing for a refund rather than a credit on your account, keep your receipt, and allow one billing cycle for it to post."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did I get a bill after insurance paid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because insurance paying does not mean insurance paid everything. The plan pays the allowed amount minus your share, and your share is the deductible, coinsurance or copay the plan assigns to you on the explanation of benefits. A bill after the plan has paid is normal when that share is more than the copay you handed over at the visit. It is a problem only when the bill exceeds the patient responsibility on the explanation of benefits, or when the plan applied your deductible to a service your plan documents say is covered by a copay alone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I have Medicare. Why did I get a bill after my visit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Original Medicare does not generally use a flat copay for doctor visits. After you meet the Part B deductible, which is $283 in 2026, you owe 20 percent of the Medicare approved amount for most services, and a provider who accepts assignment usually waits for Medicare to pay before billing you that share. So a bill after the visit is normally the deductible or the 20 percent. If you are enrolled in the Qualified Medicare Beneficiary program, you owe neither and any bill should be withdrawn. Check the amount against your Medicare Summary Notice before paying."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
