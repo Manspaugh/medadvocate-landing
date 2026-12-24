@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Denied Claim vs Billing Error: How to Tell Which You Have</title>
+    <meta
+      name="description"
+      content="A denied claim is your insurer refusing to pay. A billing error is your provider charging the wrong thing. Here is how to tell them apart on your EOB and how to fix each one."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/denied-claim-vs-billing-error/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Denied Claim vs Billing Error: How to Tell Which You Have"
+    />
+    <meta
+      property="og:description"
+      content="A denied claim is your insurer refusing to pay. A billing error is your provider charging the wrong thing. Here is how to tell them apart on your EOB and how to fix each one."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/denied-claim-vs-billing-error/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Denied Claim vs Billing Error: How to Tell Which You Have"
+    />
+    <meta
+      name="twitter:description"
+      content="A denied claim is your insurer refusing to pay. A billing error is your provider charging the wrong thing. Here is how to tell them apart on your EOB and how to fix each one."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Denied Claim vs Billing Error: How to Tell Which You Have</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">A denied claim is a decision by your insurer: it looked at the claim your provider sent and refused to pay some or all of it, and the fix is an appeal to the insurer. A billing error is a mistake by your provider: the claim or the bill carries the wrong code, date, patient, amount or service, and the fix is a corrected claim or a corrected statement from the billing office. The fastest way to tell them apart is to put the provider's bill next to the explanation of benefits from your plan. The CMS action plan for a <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/find-action-plan/bill-network-provider" target="_blank" rel="noopener">bill from an in network provider</a> says the "what you owe" column on the EOB should equal the amount on your bill, that you should not have to pay more than the EOB shows, and that if the two match but you still believe the plan got it wrong, the next step is an internal appeal. A bill higher than the EOB balance, or a bill with no EOB behind it, is a provider problem. A bill that matches an EOB where the insurer paid nothing is a denial. Many denials are caused by billing errors, so the Washington State insurance commissioner's <a href="https://www.insurance.wa.gov/sites/default/files/2024-10/appeals-guide.pdf" target="_blank" rel="noopener">appeals guide</a> tells consumers to rule out a billing error first, by calling the provider's office, before appealing anything. This guide explains what each problem looks like, the five checks that separate them, how to get a billing error corrected, how to appeal a denial and the deadlines on each path.</p>
+
+        <h2 id="what-a-denied-claim-is">What a denied claim is</h2>
+        <p>
+          A claim is the request for payment that your provider, or sometimes you,
+          sends to your health plan after a visit. HealthCare.gov's <a href="https://www.healthcare.gov/glossary/claim/" target="_blank" rel="noopener">definition of a claim</a>
+          is simply a request for payment for items or services you think are
+          covered. A denied claim is the plan's answer that it will not pay some or
+          all of that request. The provider billed what it billed; the insurer
+          looked at it and said no.
+        </p>
+        <p>
+          The denial shows up in two places. The first is the explanation of
+          benefits, the statement your plan sends after it processes a claim. The
+          CMS guide to <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits" target="_blank" rel="noopener">reading an explanation of benefits</a>
+          explains that the EOB is not a bill; it lists the provider's charges, the
+          allowed charges, the amount paid by the insurer, the patient balance, and
+          a remark code, usually two or three letters and numbers, that explains
+          more about how the plan handled the charge. On a denied claim the paid
+          by insurer column is zero or short, and the remark code tells you why.
+          The second place is a written notice. HealthCare.gov's page on
+          <a href="https://www.healthcare.gov/appeal-insurance-company-decision/appeals/" target="_blank" rel="noopener">appealing an insurance company decision</a>
+          says insurers have to tell you why they denied your claim and have to let
+          you know how you can dispute the decision.
+        </p>
+        <p>
+          Denials are common enough that a bill after a denial is not a sign you
+          did something wrong. KFF's analysis of
+          <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">claims denials in ACA Marketplace plans in 2024</a>
+          found that insurers selling plans on HealthCare.gov denied 19 percent of
+          in network claims and 37 percent of out of network claims that year, for
+          a combined average of 20 percent, and that the in network rate ranged
+          from 3 percent to 36 percent depending on the insurer. The same analysis
+          found that fewer than 1 percent of denied claims were appealed, and that
+          insurers upheld their own decision in 66 percent of the appeals that were
+          filed.
+        </p>
+        <p>
+          The reasons a plan gives for saying no fall into a few families.
+          HealthCare.gov's page on <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">internal appeals</a>
+          lists them: the benefit is not offered under your plan, your medical
+          problem began before you joined the plan, you got care from a provider or
+          facility outside the plan's network, the plan calls the service not
+          medically necessary, the plan calls it experimental or investigative, or
+          the plan says you are no longer enrolled. Every one of those is a
+          judgment the insurer made about coverage, which is why the remedy is an
+          appeal to the insurer and not a phone call to the billing office.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Reasons insurers gave for denying in network claims on HealthCare.gov
+              plans in 2024. A claim can carry more than one reason, so the shares
+              describe denial reasons rather than claims. The administrative
+              category covers claims that were duplicated, missing information,
+              untimely or from an unapproved provider, which is the family of
+              denials most often traced back to a provider's billing mistake.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Reason the insurer reported</th>
+                <th scope="col">Share of denial reasons</th>
+                <th scope="col">Who usually has to act</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Other, reason not listed</td>
+                <td class="num">36%</td>
+                <td>Depends on the remark code; ask the plan</td>
+              </tr>
+              <tr>
+                <td>Administrative: duplicate, missing information, untimely, unapproved provider</td>
+                <td class="num">25%</td>
+                <td>The provider's billing office, with a corrected claim</td>
+              </tr>
+              <tr>
+                <td>Excluded service</td>
+                <td class="num">13%</td>
+                <td>You, with an appeal if you believe the service is covered</td>
+              </tr>
+              <tr>
+                <td>Lack of prior authorization or referral</td>
+                <td class="num">9%</td>
+                <td>The provider, who was supposed to get the approval; then an appeal</td>
+              </tr>
+              <tr>
+                <td>Not medically necessary</td>
+                <td class="num">5%</td>
+                <td>You and your doctor, with an appeal and a letter of medical necessity</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: KFF, <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">Claims Denials and Appeals in ACA Marketplace Plans in 2024</a>,
+          published March 2026, using the CMS transparency data that HealthCare.gov
+          insurers must report. The third column is this guide's reading of who
+          normally fixes each category, not part of the KFF data.
+        </p>
+
+        <h2 id="what-a-billing-error-is">What a billing error is</h2>
+        <p>
+          A billing error is a mistake on the provider's side. The claim the
+          provider sent to your plan, or the bill the provider sent to you, says
+          something that did not happen or says it the wrong way. The insurer may
+          have processed that claim perfectly; it just processed the wrong facts.
+          The CMS guide to <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors" target="_blank" rel="noopener">checking your medical bill for errors</a>
+          tells you to ask the billing department for a detailed bill, compare it
+          to your medical records, look for anything billed twice, and look up the
+          billing code for each line to see whether the description matches the
+          care you got. If a line does not match, the fix comes from the billing
+          department, not from an appeal.
+        </p>
+        <p>
+          The Washington State Office of the Insurance Commissioner's
+          <a href="https://www.insurance.wa.gov/sites/default/files/2024-10/appeals-guide.pdf" target="_blank" rel="noopener">consumer guide to appealing a health insurance decision</a>
+          puts the test in one list. Before you treat a denial as a denial, reread
+          the EOB and confirm that you or a covered family member actually made the
+          visit, that the right patient, provider and plan are named, and that the
+          provider billed the correct charges, the correct date of service and the
+          current medical codes with the services in the right order. If any of
+          those is wrong, the guide says to call the provider's office and ask
+          them. The errors that show up most often look like this.
+        </p>
+        <ul class="flags">
+          <li>
+            <span class="flag-name">Wrong procedure code</span>
+            The CPT code on the claim describes a longer, more complex or different
+            service than the one you had. The plan may deny it or price it high
+            based on that code. Our guide to <a class="inline" href="/guides/upcoding/">upcoding</a>
+            explains how to spot a code that is a level too high.
+          </li>
+          <li>
+            <span class="flag-name">Duplicate charge</span>
+            The same service, supply or visit appears twice, or two providers both
+            billed the same thing. Plans often deny the second copy as a duplicate,
+            and the provider then bills you for it. See
+            <a class="inline" href="/guides/duplicate-charges-hospital-bill/">duplicate charges on a hospital bill</a>.
+          </li>
+          <li>
+            <span class="flag-name">Wrong date, patient or insurance ID</span>
+            A typo in your member number, a date of service outside your coverage
+            dates or a family member's name on your claim produces a denial for
+            eligibility that has nothing to do with coverage.
+          </li>
+          <li>
+            <span class="flag-name">Service you did not receive</span>
+            A line for a consult, a drug or a procedure that never happened. Our
+            guide to being <a class="inline" href="/guides/billed-for-doctor-never-saw/">billed for a doctor you never saw</a>
+            covers the most common version.
+          </li>
+          <li>
+            <span class="flag-name">Bill higher than the EOB balance</span>
+            The provider's statement asks for more than the patient balance on the
+            EOB. The CMS EOB guide says your bill should not be higher than the
+            patient balance, and that if it is, you talk to your provider.
+          </li>
+          <li>
+            <span class="flag-name">Claim never sent, or sent late</span>
+            The provider billed you directly without filing with your plan, or
+            filed after the plan's deadline and got a denial for untimely filing.
+            Either way the plan never made a coverage decision you could appeal.
+          </li>
+        </ul>
+        <p>
+          Notice that several of those errors still produce a denial code on your
+          EOB. That is the heart of the confusion, and the next section is about
+          it.
+        </p>
+
+        <h2 id="why-they-get-confused">Why a billing error often looks like a denied claim</h2>
+        <p>
+          Insurers do not sort claims into "our decision" and "the provider's
+          mistake." They apply a code and move on. A duplicate claim is denied with
+          a duplicate code. A claim with a mistyped member number is denied for
+          eligibility. A claim filed after the deadline is denied as untimely. From
+          your side of the mailbox, each of those is a denial. From the provider's
+          side, each is a clerical problem they can fix by sending a corrected
+          claim. KFF's <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">2024 denials analysis</a>
+          notes that the same claim can be denied more than once,
+          for example when the first submission misspelled a patient's name and was
+          denied because the patient could not be identified, then was corrected
+          and resubmitted. Each denial is counted even if the claim is eventually
+          paid.
+        </p>
+        <p>
+          The Washington insurance commissioner's
+          <a href="https://www.insurance.wa.gov/sites/default/files/2024-10/appeals-guide.pdf" target="_blank" rel="noopener">appeals guide</a>
+          describes the phone call that settles it. Call the provider's office,
+          tell them you received a notice of a denied payment, and ask why the plan
+          denied payment for the visit. The guide says they will tell you it is
+          either a billing error or a claims processing error, both of which the
+          provider's office should clear up, and that only if it is neither do you
+          need to appeal to overturn the denial. The same guide adds, in its list of
+          common reasons consumers lose appeals, that a plan can only respond to
+          the information your doctor provided, and that if your doctor used the
+          wrong CPT code or did not get the prior authorization the plan requires,
+          the provider may be held responsible for the mistake.
+        </p>
+        <p>
+          Medicare makes the split visible on paper. The CMS Medicare Learning
+          Network guide to
+          <a href="https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnproducts/downloads/icn905367textonly.pdf" target="_blank" rel="noopener">remittance advice resources</a>
+          explains that every adjustment on a Medicare remittance carries a group
+          code: a Contractual Obligation code, CO, assigns responsibility for the
+          unpaid amount to the provider, and a Patient Responsibility code, PR,
+          assigns it to you. Providers may bill a Medicare patient for an unpaid
+          portion only when the adjustment shows group code PR. A claim adjustment
+          reason code explains the adjustment and a remittance advice remark code
+          adds detail. If you have Medicare and a provider bills you for an amount
+          its own remittance marked CO, that is a billing error no matter what
+          denial language the bill uses. Our guide to
+          <a class="inline" href="/guides/what-is-an-eob/">what an EOB is</a>
+          walks through the equivalent columns on a private plan's statement.
+        </p>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            A denial that was caused by a billing error should be fixed by a
+            corrected claim, not by an appeal. Appealing a duplicate or an
+            eligibility denial asks the insurer to review a decision it made
+            correctly on bad data, and the appeal clock is still running on any
+            real coverage issue underneath. Sort out which problem you have before
+            you pick the remedy. This page is general information and is not legal
+            advice.
+          </p>
+        </div>
+
+        <h2 id="how-to-tell-which-you-have">How to tell a denied claim from a billing error in five checks</h2>
+        <p>
+          You need two documents side by side: the bill from the provider and the
+          EOB from your plan for the same date of service. If you have the bill and
+          no EOB, that is itself a finding, covered in the first check. Our guide
+          to <a class="inline" href="/guides/how-to-read-a-hospital-bill/">how to read a hospital bill</a>
+          explains each line on the provider's side.
+        </p>
+        <ol>
+          <li>
+            <strong>Is there an EOB at all?</strong> The CMS guide to
+            <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/how-read-your-bill" target="_blank" rel="noopener">reading a medical bill</a>
+            says you should get an EOB from your plan before you get a bill from
+            the provider, apart from a copay or coinsurance collected at the visit,
+            and that if you do not get one you should contact your plan to make
+            sure the provider sent a claim. A bill with no EOB behind it usually
+            means the claim was never filed, was filed to the wrong plan or is
+            still in process. Nothing has been denied yet. Call the provider and
+            ask them to file, or refile with the correct insurance.
+          </li>
+          <li>
+            <strong>Does the bill match the EOB's patient balance?</strong> The CMS
+            action plan for a
+            <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/find-action-plan/bill-network-provider" target="_blank" rel="noopener">bill from an in network provider</a>
+            says to look at the "what you owe" column on the EOB, that it should be
+            the same as the amount on your bill, and that if the two do not match
+            you contact the provider because you should not have to pay more than
+            the EOB shows. A bill above the patient balance is a billing error by
+            definition. A bill equal to the patient balance, where the balance is
+            high because the plan paid nothing, is a denial.
+          </li>
+          <li>
+            <strong>Do the services, dates and codes match what happened?</strong>
+            Compare the line items on an itemized bill to the service descriptions
+            on the EOB and to your own memory or records of the visit. The CMS
+            <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors" target="_blank" rel="noopener">errors guide</a>
+            says you should not get a bill for anything that is not documented in
+            your records, and that double billing is especially common when more
+            than one provider was involved. Wrong facts point to a billing error
+            even when the EOB shows a denial. Our guide to requesting an
+            <a class="inline" href="/guides/itemized-hospital-bill/">itemized hospital bill</a>
+            covers how to get the detailed version.
+          </li>
+          <li>
+            <strong>What does the remark code say?</strong> The CMS
+            <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits" target="_blank" rel="noopener">EOB guide</a>
+            says to check the bottom of the EOB for a description of each code.
+            Codes about duplicates, missing information, timely filing, invalid
+            member numbers or the provider's enrollment describe a provider
+            problem. Codes about coverage, medical necessity, prior authorization,
+            network status or plan limits describe an insurer decision.
+          </li>
+          <li>
+            <strong>Did the insurer send a denial letter?</strong> HealthCare.gov's
+            <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">internal appeals page</a>
+            says the plan must notify you in writing and explain why, within 30
+            days for medical services you have already received, within 15 days
+            for a prior authorization request and within 72 hours for urgent
+            cases. A letter that cites a plan provision, a medical policy or a
+            network rule is a coverage denial. If all you have is an EOB with an
+            administrative code and no letter, call the provider first.
+          </li>
+        </ol>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              The two problems side by side. Use the row that matches what you are
+              holding to decide who to call first and which clock is running.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Question</th>
+                <th scope="col">Denied claim</th>
+                <th scope="col">Billing error</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Who made the mistake or decision</td>
+                <td>The insurer decided not to cover or pay</td>
+                <td>The provider sent wrong information or billed the wrong amount</td>
+              </tr>
+              <tr>
+                <td>What the EOB shows</td>
+                <td>Paid by insurer is zero or reduced; remark code cites coverage, medical necessity, network or authorization</td>
+                <td>Services, dates or codes do not match the visit, or the remark code cites a duplicate, missing data or timely filing</td>
+              </tr>
+              <tr>
+                <td>What the bill shows</td>
+                <td>Equals the EOB patient balance, which is high because the plan paid little or nothing</td>
+                <td>Higher than the EOB patient balance, lists things that did not happen, or arrived with no EOB at all</td>
+              </tr>
+              <tr>
+                <td>Who fixes it</td>
+                <td>The insurer, through an internal appeal and then an external review</td>
+                <td>The provider's billing office, through a corrected claim or a corrected statement</td>
+              </tr>
+              <tr>
+                <td>The deadline that matters</td>
+                <td>180 days from the denial notice to file an internal appeal with a private plan</td>
+                <td>The plan's timely filing limit for the provider's corrected claim; Medicare's is 12 months from the date of service</td>
+              </tr>
+              <tr>
+                <td>First call</td>
+                <td>The provider's office, to confirm it is not a billing error, then the plan's appeals line</td>
+                <td>The provider's billing department</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: CMS, <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits" target="_blank" rel="noopener">How to read an explanation of benefits</a>;
+          HealthCare.gov, <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">Internal appeals</a>;
+          Medicare.gov, <a href="https://www.medicare.gov/claims-appeals/how-do-i-file-a-claim" target="_blank" rel="noopener">How do I file a claim</a>;
+          Washington State Office of the Insurance Commissioner, <a href="https://www.insurance.wa.gov/sites/default/files/2024-10/appeals-guide.pdf" target="_blank" rel="noopener">How to appeal a health care insurance decision</a>.
+        </p>
+
+        <h2 id="how-to-fix-a-billing-error">How to fix a billing error</h2>
+        <p>
+          Billing errors are fixed by the people who made them. Start with the
+          billing department phone number on the statement, and have the account
+          number, the date of service, the EOB and your notes in front of you. Ask
+          for three things: an itemized statement, the specific reason the plan
+          gave on their copy of the denial, and a corrected claim if anything on
+          it is wrong. Write down the date, the name of the person and what they
+          agreed to do. The Washington
+          <a href="https://www.insurance.wa.gov/sites/default/files/2024-10/appeals-guide.pdf" target="_blank" rel="noopener">appeals guide</a>
+          recommends a records log for exactly this, because it says insurance
+          companies will often honor their own mistakes when you can show what you
+          were told and when.
+        </p>
+        <p class="callout">
+          "Hello, my name is [your name] and I am calling about account number
+          [account number] for a visit on [date of service]. My explanation of
+          benefits shows a patient balance of [amount], and your statement asks
+          for [amount]. The EOB remark code says [code description]. Can you tell
+          me whether this was a billing or coding problem on the claim, and if so,
+          can you send a corrected claim to my plan and put the account on hold
+          until it is reprocessed?"
+        </p>
+        <p>
+          If the office agrees the claim was wrong, the normal fix is a corrected
+          claim to the plan, after which the plan issues a new EOB and the provider
+          issues a new statement. Ask for a date by which the corrected claim will
+          go out, and ask the office to note on your account that the balance is
+          disputed so it is not sent to collections while the plan reprocesses it.
+          If the office says the claim was right but you can see that it was not,
+          put the dispute in writing. Our pillar guide on
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a>
+          has the letter structure and the records request. The CMS
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors" target="_blank" rel="noopener">errors guide</a>
+          also notes that your health insurance company might be able to fix
+          billing errors with your provider, so a three way call with the plan's
+          customer service line is a reasonable next step when the office will not
+          move.
+        </p>
+        <p>
+          Two billing errors deserve special handling. The first is a claim that was
+          never filed or was filed late. For Medicare, the
+          <a href="https://www.medicare.gov/claims-appeals/how-do-i-file-a-claim" target="_blank" rel="noopener">Medicare.gov claims page</a>
+          says claims must be filed no later than 12 months after the date of
+          service unless an exception applies, that Medicare will not pay its share
+          if the claim is late, and that if a provider has not filed you should ask
+          them to, then call Medicare at 1-800-633-4227 if they still do not. For a private
+          plan, the timely filing window is in the provider's contract with the
+          plan, and the Washington guide's point that a provider may be held
+          responsible for its own billing mistakes is the argument to make. The
+          second is a bill above the EOB's patient balance from an in network
+          provider, which is the one case where the
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/find-action-plan/bill-network-provider" target="_blank" rel="noopener">CMS action plan</a>
+          suggests a complaint if the provider will not correct it, while noting
+          you remain responsible for the amount the EOB lists as what you owe.
+          If the extra amount is an out of network charge in a setting the No
+          Surprises Act covers, our guide to
+          <a class="inline" href="/guides/out-of-network-balance-billing/">out of network balance billing</a>
+          explains the protections.
+        </p>
+
+        <h2 id="how-to-appeal-a-denied-claim">How to appeal a denied claim</h2>
+        <p>
+          Once you have confirmed the facts on the claim were right and the plan
+          still refused to pay, the remedy is an appeal, and it has two stages. The
+          first is an internal appeal, which HealthCare.gov's
+          <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">internal appeals page</a>
+          describes as asking your insurer to conduct a full and fair review of its
+          own decision. You file it by completing the plan's forms or by writing to
+          the plan with your name, claim number and health insurance ID number,
+          and you attach anything you want considered, such as a letter from your
+          doctor. You must file within 180 days of receiving notice that the claim
+          was denied. The plan must finish the review within 30 days if the appeal
+          is for a service you have not received yet and within 60 days if it is
+          for a service you already received, and it must give you a written
+          decision that tells you how to ask for an external review.
+        </p>
+        <p>
+          The second stage is an external review by an independent reviewer.
+          HealthCare.gov's <a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">external review page</a>
+          says you must file a written request within 4 months after the date you
+          receive the final denial from your insurer, that standard reviews are
+          decided no later than 45 days after the request is received, that
+          expedited reviews are decided within 72 hours, and that the insurer is
+          required by law to accept the reviewer's decision. External review is
+          available for denials that involve medical judgment, denials that call a
+          treatment experimental or investigational, and rescissions of coverage.
+          If the plan uses the federal external review process there is no charge;
+          if it uses a state process or its own independent review organization
+          the fee cannot be more than $25 per review. Our guide to an
+          <a class="inline" href="/guides/ambulance-bill-not-covered-by-insurance/">ambulance bill insurance did not cover</a>
+          walks through a full appeal packet for one common denial.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Appeal deadlines and decision timelines for a denied claim, for a
+              private plan under the federal rules and for Original Medicare. Your
+              plan's denial notice may give you more time than the federal rules
+              require; read the notice.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Step</th>
+                <th scope="col">Private plan</th>
+                <th scope="col">Original Medicare</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Plan must explain the denial</td>
+                <td class="num">30 days after a claim for care already received; 15 days for prior authorization; 72 hours if urgent</td>
+                <td class="num">On the Medicare Summary Notice</td>
+              </tr>
+              <tr>
+                <td>Your deadline to start the first appeal</td>
+                <td class="num">180 days from the denial notice</td>
+                <td class="num">120 days from the date you get the Medicare Summary Notice</td>
+              </tr>
+              <tr>
+                <td>First appeal decided</td>
+                <td class="num">30 days if care not yet received; 60 days if already received</td>
+                <td class="num">Generally within 60 days of the contractor receiving the appeal</td>
+              </tr>
+              <tr>
+                <td>Your deadline for the second stage</td>
+                <td class="num">4 months from the final internal denial to request external review</td>
+                <td class="num">180 days from the redetermination letter to ask for reconsideration</td>
+              </tr>
+              <tr>
+                <td>Second stage decided</td>
+                <td class="num">45 days, or 72 hours if expedited</td>
+                <td class="num">Within 60 days of the independent contractor receiving the request</td>
+              </tr>
+              <tr>
+                <td>Cost to you</td>
+                <td class="num">None under the federal process; up to $25 otherwise</td>
+                <td class="num">Level 3 requires at least $200 in dispute in 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: HealthCare.gov, <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">Internal appeals</a>
+          and <a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">External review</a>;
+          Medicare.gov, <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare" target="_blank" rel="noopener">Appeals in Original Medicare</a>
+          and the <a href="https://www.medicare.gov/publications/summarynoticeb.pdf" target="_blank" rel="noopener">Medicare Summary Notice Part B sample</a>.
+        </p>
+        <p>
+          A few details change the plan. If you get insurance through work, the
+          CMS action plan for a
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/find-action-plan/health-insurance-plan-denied-claim" target="_blank" rel="noopener">health plan that denied a claim</a>
+          says to ask your human resources department whether the plan is self
+          funded or fully insured, because in a self funded plan the employer takes
+          on the risk and can make exceptions in line with its plan rules, so
+          asking the employer to reconsider is a real option alongside the formal
+          appeal. If your situation is urgent, HealthCare.gov says you can file the
+          internal appeal and the external review request at the same time. And if
+          you have Medicare, the
+          <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare" target="_blank" rel="noopener">Original Medicare appeals page</a>
+          explains that there are 5 levels, starting with a redetermination you
+          request by circling the item on a copy of your Medicare Summary Notice,
+          explaining why you disagree and mailing it to the address on the notice.
+        </p>
+        <p>
+          Whatever the plan type, the appeal itself should be short, factual and
+          organized around the reason in the denial letter. If the denial says not
+          medically necessary, the strongest attachment is a letter from the
+          treating doctor explaining why the service met the plan's definition.
+          HealthCare.gov's <a href="https://www.healthcare.gov/glossary/medically-necessary/" target="_blank" rel="noopener">glossary</a>
+          defines medically necessary as services or supplies needed to diagnose
+          or treat an illness, injury, condition, disease or its symptoms that meet
+          accepted standards of medicine, and a good letter speaks to each part of
+          that. If the denial says no prior authorization, ask the provider's
+          office whether it requested one, because HealthCare.gov's definition of
+          <a href="https://www.healthcare.gov/glossary/preauthorization/" target="_blank" rel="noopener">preauthorization</a>
+          notes that plans may require it for certain services before you receive
+          them except in an emergency, which is the point to raise if an emergency
+          visit was denied for lack of authorization. If the denial
+          says out of network, check whether the care was at an in network
+          hospital or was an emergency; our guide to an
+          <a class="inline" href="/guides/anesthesiologist-out-of-network/">out of network anesthesiologist</a>
+          covers the surprise billing rules that apply there.
+        </p>
+
+        <h2 id="while-you-sort-it-out">What to do about the bill while you sort it out</h2>
+        <p>
+          The bill does not pause by itself. For a billing error, ask the billing
+          office to place the account on hold while the corrected claim is
+          reprocessed, and get the name of the person who agreed. For a denied
+          claim under appeal, tell the provider in writing that the claim is under
+          appeal with the plan and ask them to hold the balance until the plan
+          decides. Put both requests in writing and keep the replies. Our guides on a
+          <a class="inline" href="/guides/medical-bill-sent-to-collections-without-notice/">medical bill sent to collections without notice</a>
+          and on the
+          <a class="inline" href="/guides/hospital-bill-dispute-time-limit/">time limit to dispute a hospital bill</a>
+          explain what happens if the provider will not wait.
+        </p>
+        <p>
+          Pay what is not in dispute. If the EOB shows a copay or coinsurance you
+          agree you owe and a separate denied line you are appealing, paying the
+          undisputed part and saying so in writing keeps the account current
+          without conceding the rest. Our guide to a
+          <a class="inline" href="/guides/copay-vs-bill-after-visit/">copay versus the bill after a visit</a>
+          explains how to separate the two on the EOB.
+        </p>
+        <p>
+          Do not let the appeal deadline pass while you wait on the provider. The
+          KFF <a href="https://www.kff.org/affordable-care-act/consumer-survey-highlights-problems-with-denied-health-insurance-claims/" target="_blank" rel="noopener">survey of consumer experiences with health insurance</a>
+          found that 18 percent of insured adults had a claim denied in the past
+          year, that 69 percent of those with a denied claim did not know they had
+          appeal rights, and that only 15 percent filed a formal appeal. The 180
+          day internal appeal window runs from the denial notice, so if the
+          provider's billing office is slow to confirm whether the problem is a
+          coding error, file the appeal anyway and note in it that a corrected
+          claim may be on its way. An appeal you did not need is withdrawn in one
+          sentence; a deadline you missed is not.
+        </p>
+
+        <h2 id="where-to-get-help">Where to get help with a denied claim or a billing error</h2>
+        <p>
+          You do not have to do either process alone, and most of the help is free.
+          HealthCare.gov's <a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">external review page</a>
+          points to your state's Consumer Assistance Program or Department of
+          Insurance for help filing an internal appeal or an external review. The
+          KFF <a href="https://www.kff.org/affordable-care-act/consumer-survey-highlights-problems-with-denied-health-insurance-claims/" target="_blank" rel="noopener">consumer survey</a>
+          found that private plan denial notices must include contact information
+          for the Consumer Assistance Program where one exists, that only 3 percent
+          of adults with insurance problems had contacted one, and that 86 percent
+          of people with a denied claim did not know what government agency to
+          call. The notice in your hand has the number.
+        </p>
+        <p>
+          For a billing dispute with the provider, or a surprise bill, the CMS
+          <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/find-action-plan/bill-network-provider" target="_blank" rel="noopener">action plan</a>
+          lists the No Surprises Help Desk at 1-800-985-3059, Consumer Assistance
+          Programs and patient advocates. If you have Medicare, the
+          <a href="https://www.medicare.gov/claims-appeals/how-do-i-file-an-appeal" target="_blank" rel="noopener">Medicare appeals page</a>
+          points to your State Health Insurance Assistance Program for free
+          counseling and lets you appoint a family member or friend as your
+          representative. If the amount is large or the provider has stopped
+          responding, our guides to hiring a
+          <a class="inline" href="/guides/medical-bill-advocate/">medical bill advocate</a>
+          and to a <a class="inline" href="/guides/medical-billing-dispute-lawyer/">medical billing dispute lawyer</a>
+          explain when paid help is worth it.
+        </p>
+
+        <h2 id="step-by-step">Denied claim or billing error: the step by step checklist</h2>
+        <ol>
+          <li>Gather the provider's bill and the EOB for the same date of service. If there is no EOB, call the plan and ask whether a claim was received.</li>
+          <li>Compare the bill total to the EOB's patient balance. Higher means a billing error; equal with a zero insurer payment means a denial.</li>
+          <li>Read the remark code description at the bottom of the EOB and any denial letter from the plan.</li>
+          <li>Request an itemized bill and check every line against the visit: services, dates, codes, patient name and member number.</li>
+          <li>Call the provider's billing office, say you received a denial, and ask whether it was a billing or claims processing error on their side.</li>
+          <li>If it was, ask for a corrected claim, a date it will be sent and a hold on the account, and log the call.</li>
+          <li>If it was not, file an internal appeal with the plan within 180 days of the denial notice, with a doctor's letter if the denial is about medical necessity, and keep copies of everything. HealthCare.gov's <a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">internal appeals page</a> lists the papers to keep.</li>
+          <li>If the plan upholds the denial, request an external review within 4 months, as HealthCare.gov's <a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">external review page</a> describes, or for Medicare the next appeal level named in the decision letter.</li>
+          <li>Pay any undisputed copay or coinsurance and say in writing which amount remains in dispute.</li>
+          <li>Ask your state's Consumer Assistance Program, the No Surprises Help Desk or a State Health Insurance Assistance Program for help if you get stuck at any step.</li>
+        </ol>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>What is the difference between a denied claim and a billing error?</summary>
+          <p>
+            A denied claim is the insurer's decision not to pay some or all of a claim, shown on your explanation of benefits with a remark code and explained in a denial letter. A billing error is a mistake the provider made on the claim or the bill, such as a wrong procedure code, a duplicate line, a wrong date or member number, or a bill for more than the EOB's patient balance. A denial is fixed by appealing to the insurer. A billing error is fixed by the provider's billing office sending a corrected claim or statement.
+          </p>
+        </details>
+        <details>
+          <summary>How do I know if my insurance claim was denied?</summary>
+          <p>
+            Look at the explanation of benefits from your plan for that date of service. If the paid by insurer amount is zero or lower than expected and the remark code at the bottom cites coverage, medical necessity, network status or authorization, the claim was denied. Under the federal rules your plan must also tell you in writing why it denied the claim and how to appeal, generally within 30 days of a claim for care you already received.
+          </p>
+        </details>
+        <details>
+          <summary>Can a billing error cause a claim denial?</summary>
+          <p>
+            Yes, and it is one of the most common reasons an EOB shows a denial. A duplicate submission, a missing or wrong member number, a wrong date of service, a code that does not match the diagnosis or a claim filed after the plan's deadline all come back as denials. KFF's analysis of 2024 HealthCare.gov plan data found that administrative reasons, which include duplicates, missing information and untimely claims, made up about a quarter of in network denial reasons. Those denials are fixed by a corrected claim from the provider, not by an appeal.
+          </p>
+        </details>
+        <details>
+          <summary>Who fixes a billing error, the provider or the insurer?</summary>
+          <p>
+            The provider. Call the billing department on the statement, ask for an itemized bill, explain what is wrong and ask for a corrected claim to be sent to your plan. The plan then issues a new explanation of benefits and the provider issues a new bill. The CMS guide to checking a bill for errors also notes that your insurer might be able to help fix billing errors with your provider, so a call to the plan is a reasonable second step if the office will not act.
+          </p>
+        </details>
+        <details>
+          <summary>How long do I have to appeal a denied claim?</summary>
+          <p>
+            For a private plan under the federal rules, you must file an internal appeal within 180 days of receiving the denial notice, and if the plan upholds the denial you have 4 months from that final decision to request an external review. For Original Medicare, your first appeal must reach the claims office within 120 days of the date you get the Medicare Summary Notice. Read your own denial notice, because a plan can give you more time than the federal floor.
+          </p>
+        </details>
+        <details>
+          <summary>How long does the insurer have to decide my appeal?</summary>
+          <p>
+            For a private plan, an internal appeal must be completed within 30 days if it is for a service you have not received yet and within 60 days if it is for a service you already received. A standard external review is decided no later than 45 days after the request is received, and an expedited one within 72 hours. For Original Medicare, the first level decision generally comes within 60 days of the contractor receiving your appeal.
+          </p>
+        </details>
+        <details>
+          <summary>Do I have to pay the bill while my claim is denied or under appeal?</summary>
+          <p>
+            The amount the explanation of benefits lists as your responsibility is what the provider can expect from you, and a bill above that amount is one to question rather than pay. While a billing error is being corrected or a denial is under appeal, ask the provider in writing to hold the account, pay any copay or coinsurance you agree you owe, and say which amount remains in dispute. If the appeal succeeds the plan pays its share and the provider sends a new statement; if it fails, the balance is yours to pay or negotiate.
+          </p>
+        </details>
+        <details>
+          <summary>What if my provider never sent the claim to my insurance?</summary>
+          <p>
+            Then nothing has been denied yet. You should get an explanation of benefits from your plan before you get a bill from the provider, apart from a copay or coinsurance collected at the visit, so a bill with no EOB usually means the claim was not filed or was filed to the wrong plan. Call the plan to confirm no claim was received, then ask the provider to file it. For Medicare, claims must be filed within 12 months of the date of service or Medicare will not pay its share, so do not let a provider sit on it.
+          </p>
+        </details>
+        <details>
+          <summary>What is the remark code on my EOB?</summary>
+          <p>
+            A remark code is a short note from the health plan, usually two or three letters and numbers, that explains how the plan handled a charge. The description of each code is printed at the bottom of the explanation of benefits. Codes about duplicates, missing information, timely filing or an invalid member number describe a provider problem. Codes about coverage, medical necessity, prior authorization or network status describe an insurer decision you can appeal.
+          </p>
+        </details>
+        <details>
+          <summary>What if the provider missed the deadline to file my claim?</summary>
+          <p>
+            A claim filed after the plan's timely filing limit is denied as untimely, and that is the provider's error, not a coverage decision. For Medicare, claims must be filed within 12 months of the date of service, and a Medicare provider may bill you only for amounts its remittance assigns to patient responsibility, not for amounts marked as the provider's contractual obligation. For a private plan, the filing limit is in the provider's contract with the plan, and the Washington State insurance commissioner's guide notes that a provider may be held responsible for its own billing mistakes. Ask the billing office in writing to write off a balance created by its own late filing.
+          </p>
+        </details>
+        <details>
+          <summary>How do I appeal a denied Medicare claim?</summary>
+          <p>
+            Original Medicare has 5 levels of appeal. Start with the Medicare Summary Notice: circle the item you disagree with on a copy, write why you think it should be covered, add your Medicare number and any supporting records from your provider, and mail it to the claims office address on the notice within 120 days of receiving it. The Medicare Administrative Contractor generally decides within 60 days. If it upholds the denial you have 180 days to ask for a reconsideration by a Qualified Independent Contractor, and the decision letter at each level tells you how to move to the next one.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Find out whether the bill is the insurer's decision or the provider's mistake</h2>
+            <p>Snap a photo of the bill and the explanation of benefits. MedAdvocate explains each line in plain language, points out where the two documents disagree, and helps you write the right letter, a corrected claim request to the billing office or an appeal to your plan, all for a flat 29 dollars.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=denied-claim-vs-billing-error"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=denied-claim-vs-billing-error"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">Check the bill against the EOB before you appeal anything</h2>
+          <p>A denial code on the EOB can be a billing error in disguise. MedAdvocate reads both documents, flags the charges worth questioning and drafts the letter that fits the problem, for a flat 29 dollars.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=denied-claim-vs-billing-error"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=denied-claim-vs-billing-error"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Denied Claim vs Billing Error: How to Tell Which You Have",
+        "description": "A denied claim is your insurer refusing to pay. A billing error is your provider charging the wrong thing. Here is how to tell them apart on your EOB and how to fix each one.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-24",
+        "dateModified": "2026-12-24",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/denied-claim-vs-billing-error/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between a denied claim and a billing error?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A denied claim is the insurer's decision not to pay some or all of a claim, shown on your explanation of benefits with a remark code and explained in a denial letter. A billing error is a mistake the provider made on the claim or the bill, such as a wrong procedure code, a duplicate line, a wrong date or member number, or a bill for more than the EOB's patient balance. A denial is fixed by appealing to the insurer. A billing error is fixed by the provider's billing office sending a corrected claim or statement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if my insurance claim was denied?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Look at the explanation of benefits from your plan for that date of service. If the paid by insurer amount is zero or lower than expected and the remark code at the bottom cites coverage, medical necessity, network status or authorization, the claim was denied. Under the federal rules your plan must also tell you in writing why it denied the claim and how to appeal, generally within 30 days of a claim for care you already received."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a billing error cause a claim denial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and it is one of the most common reasons an EOB shows a denial. A duplicate submission, a missing or wrong member number, a wrong date of service, a code that does not match the diagnosis or a claim filed after the plan's deadline all come back as denials. KFF's analysis of 2024 HealthCare.gov plan data found that administrative reasons, which include duplicates, missing information and untimely claims, made up about a quarter of in network denial reasons. Those denials are fixed by a corrected claim from the provider, not by an appeal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who fixes a billing error, the provider or the insurer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The provider. Call the billing department on the statement, ask for an itemized bill, explain what is wrong and ask for a corrected claim to be sent to your plan. The plan then issues a new explanation of benefits and the provider issues a new bill. The CMS guide to checking a bill for errors also notes that your insurer might be able to help fix billing errors with your provider, so a call to the plan is a reasonable second step if the office will not act."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long do I have to appeal a denied claim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a private plan under the federal rules, you must file an internal appeal within 180 days of receiving the denial notice, and if the plan upholds the denial you have 4 months from that final decision to request an external review. For Original Medicare, your first appeal must reach the claims office within 120 days of the date you get the Medicare Summary Notice. Read your own denial notice, because a plan can give you more time than the federal floor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does the insurer have to decide my appeal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a private plan, an internal appeal must be completed within 30 days if it is for a service you have not received yet and within 60 days if it is for a service you already received. A standard external review is decided no later than 45 days after the request is received, and an expedited one within 72 hours. For Original Medicare, the first level decision generally comes within 60 days of the contractor receiving your appeal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to pay the bill while my claim is denied or under appeal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The amount the explanation of benefits lists as your responsibility is what the provider can expect from you, and a bill above that amount is one to question rather than pay. While a billing error is being corrected or a denial is under appeal, ask the provider in writing to hold the account, pay any copay or coinsurance you agree you owe, and say which amount remains in dispute. If the appeal succeeds the plan pays its share and the provider sends a new statement; if it fails, the balance is yours to pay or negotiate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my provider never sent the claim to my insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Then nothing has been denied yet. You should get an explanation of benefits from your plan before you get a bill from the provider, apart from a copay or coinsurance collected at the visit, so a bill with no EOB usually means the claim was not filed or was filed to the wrong plan. Call the plan to confirm no claim was received, then ask the provider to file it. For Medicare, claims must be filed within 12 months of the date of service or Medicare will not pay its share, so do not let a provider sit on it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the remark code on my EOB?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A remark code is a short note from the health plan, usually two or three letters and numbers, that explains how the plan handled a charge. The description of each code is printed at the bottom of the explanation of benefits. Codes about duplicates, missing information, timely filing or an invalid member number describe a provider problem. Codes about coverage, medical necessity, prior authorization or network status describe an insurer decision you can appeal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the provider missed the deadline to file my claim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A claim filed after the plan's timely filing limit is denied as untimely, and that is the provider's error, not a coverage decision. For Medicare, claims must be filed within 12 months of the date of service, and a Medicare provider may bill you only for amounts its remittance assigns to patient responsibility, not for amounts marked as the provider's contractual obligation. For a private plan, the filing limit is in the provider's contract with the plan, and the Washington State insurance commissioner's guide notes that a provider may be held responsible for its own billing mistakes. Ask the billing office in writing to write off a balance created by its own late filing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I appeal a denied Medicare claim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Original Medicare has 5 levels of appeal. Start with the Medicare Summary Notice: circle the item you disagree with on a copy, write why you think it should be covered, add your Medicare number and any supporting records from your provider, and mail it to the claims office address on the notice within 120 days of receiving it. The Medicare Administrative Contractor generally decides within 60 days. If it upholds the denial you have 180 days to ask for a reconsideration by a Qualified Independent Contractor, and the decision letter at each level tells you how to move to the next one."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
