@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Out of Network Bill: What You Owe and How to Lower It</title>
+    <meta
+      name="description"
+      content="An out of network bill is the provider's charge minus what your plan allowed. Learn when the No Surprises Act caps it at in network cost sharing, when a directory error or a network change makes the plan reprocess it, and how to appeal or negotiate the rest."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/out-of-network-bill/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Out of Network Bill: What You Owe and How to Lower It"
+    />
+    <meta
+      property="og:description"
+      content="An out of network bill is the provider's charge minus what your plan allowed. Learn when the No Surprises Act caps it at in network cost sharing, when a directory error or a network change makes the plan reprocess it, and how to appeal or negotiate the rest."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/out-of-network-bill/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Out of Network Bill: What You Owe and How to Lower It"
+    />
+    <meta
+      name="twitter:description"
+      content="An out of network bill is the provider's charge minus what your plan allowed. Learn when the No Surprises Act caps it at in network cost sharing, when a directory error or a network change makes the plan reprocess it, and how to appeal or negotiate the rest."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Out of Network Bill: What You Owe and How to Lower It</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">An out of network bill is what a provider with no contract with your health plan charges you after the plan pays, if it pays at all, the amount it decides is allowed. The provider can bill you the rest, which is called balance billing, and HealthCare.gov's example is a $100 charge, a $70 allowed amount and a $30 bill to you (<a href="https://www.healthcare.gov/glossary/balance-billing/" target="_blank" rel="noopener">HealthCare.gov</a>). But not every out of network bill is legal. If the visit was an emergency, the provider worked at an in network hospital or surgery center and you did not pick them, or it was an air ambulance, the No Surprises Act limits what you owe to your normal in network cost sharing, and it is the provider, not you, who has to sort out the rest with the plan (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS</a>). This guide shows how to tell which kind of out of network bill you have, how the number was built, the two rules that can turn it back into an in network bill, and how to appeal or negotiate the part you really owe.</p>
+
+        <h2 id="what-it-is">What an out of network bill is and why it costs more</h2>
+        <p>
+          In network means the provider has an agreement with your health plan to accept
+          negotiated rates. Out of network means there is no such agreement, so the provider
+          sets its own price and your plan, if it covers the visit at all, pays only the
+          amount it decides is allowed. The Washington Office of the Insurance Commissioner
+          lists the risks plainly: some plans do not cover out of network services at all,
+          some do not count out of network coinsurance toward your out of pocket limit, the
+          provider can charge you for everything the plan does not pay, and the provider does
+          not even have to send the claim to your plan, so you may be asked to pay in full and
+          seek reimbursement yourself (<a href="https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/what-you-need-know-about-medical-provider-networks" target="_blank" rel="noopener">Washington OIC, medical provider networks</a>).
+        </p>
+        <p>
+          Three terms decide the size of the bill. The <strong>allowed amount</strong> is the
+          most your plan will pay for a covered service, which HealthCare.gov notes may also be
+          called the eligible expense, payment allowance or negotiated rate, and if the provider
+          charges more than that, you may have to pay the difference
+          (<a href="https://www.healthcare.gov/glossary/allowed-amount/" target="_blank" rel="noopener">HealthCare.gov, allowed amount</a>).
+          For out of network care, plans often set that allowed amount from a
+          <strong>usual, customary and reasonable</strong> figure, meaning what providers in
+          your area typically charge for the same service
+          (<a href="https://www.healthcare.gov/glossary/ucr-usual-customary-and-reasonable/" target="_blank" rel="noopener">HealthCare.gov, UCR</a>).
+          <strong>Balance billing</strong> is the provider charging you the gap between its
+          full charge and the allowed amount. HealthCare.gov's example is a $100 charge against
+          a $70 allowed amount, leaving a $30 balance bill, and it adds that a preferred
+          provider may not balance bill you for covered services
+          (<a href="https://www.healthcare.gov/glossary/balance-billing/" target="_blank" rel="noopener">HealthCare.gov, balance billing</a>).
+        </p>
+        <p>
+          Your share of the allowed amount is also higher out of network. HealthCare.gov gives
+          40 percent as its example of out of network coinsurance, and says it usually costs
+          more than in network coinsurance
+          (<a href="https://www.healthcare.gov/glossary/out-of-network-coinsurance/" target="_blank" rel="noopener">HealthCare.gov, out of network coinsurance</a>).
+          The out of pocket maximum offers less shelter than people expect: the federal
+          definition caps what you pay for in network care, and the list of things the limit
+          does not include is premiums, services the plan does not cover, out of network care
+          and services, and charges above the allowed amount. For a Marketplace plan the 2026
+          limit is no more than $10,600 for one person or $21,200 for a family, and a plan can
+          keep charging out of network coinsurance after you reach it
+          (<a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov, out of pocket maximum</a>).
+        </p>
+        <p>
+          Whether a plan pays anything out of network depends on its type. The table shows the
+          four common designs and how they treat care outside the network.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              How the common plan types treat out of network care and specialist referrals.
+              Even where a plan covers out of network care, using it generally means a higher
+              deductible, copay or coinsurance.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Plan type</th>
+                <th scope="col">Covers out of network care</th>
+                <th scope="col">Referral needed for a specialist</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Preferred provider organization (PPO)</td>
+                <td>Yes, at higher cost sharing</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td>Point of service (POS)</td>
+                <td>Yes, at higher cost sharing</td>
+                <td>Usually</td>
+              </tr>
+              <tr>
+                <td>Exclusive provider organization (EPO)</td>
+                <td>No, emergency only</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td>Health maintenance organization (HMO)</td>
+                <td>No, emergency only</td>
+                <td>Usually</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: the <a href="https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/what-you-need-know-about-medical-provider-networks" target="_blank" rel="noopener">Washington Office of the Insurance Commissioner</a>, which notes that even plans that cover out of network care generally require a higher deductible, copay or coinsurance for it.
+        </p>
+        <p>
+          Out of network bills are common enough that the federal government wrote a law about
+          them. Before that law took effect, the Peterson KFF Health System Tracker found that
+          18 percent of emergency visits and 16 percent of in network hospital stays by people
+          with large employer coverage carried at least one out of network charge in 2017, with
+          rates in Texas, New York, Florida and New Jersey among the highest
+          (<a href="https://www.healthsystemtracker.org/brief/an-examination-of-surprise-medical-bills-and-proposals-to-protect-consumers-from-them-3/" target="_blank" rel="noopener">Health System Tracker</a>).
+          The problem did not vanish with the law. In KFF's 2023 survey of insured adults,
+          14 percent said a doctor or hospital they needed was not covered by their insurance,
+          and among the 16 percent who had trouble paying medical bills, 46 percent said an out
+          of network provider was part of the reason
+          (<a href="https://www.kff.org/affordable-care-act/kff-survey-of-consumer-experiences-with-health-insurance/" target="_blank" rel="noopener">KFF Survey of Consumer Experiences with Health Insurance</a>).
+        </p>
+
+        <h2 id="is-it-legal">Is your out of network bill legal? The three protected situations</h2>
+        <p>
+          The No Surprises Act took effect on January 1, 2022
+          (<a href="https://www.cms.gov/files/document/nsa-at-a-glance.pdf" target="_blank" rel="noopener">CMS</a>),
+          and it makes certain out of network bills illegal for people with employer coverage, Marketplace coverage, an
+          individual policy bought directly from an insurer, or Federal Employees Health
+          Benefits coverage. Where it applies, the provider cannot bill you more than your in
+          network cost sharing, and the plan must calculate that share using your in network
+          copay or coinsurance, not the out of network figure. The three protected situations
+          are most emergency services, including the care that follows until you are stable
+          enough to move, non emergency care from an out of network provider during a visit to
+          an in network hospital, hospital outpatient department, critical access hospital or
+          ambulatory surgical center, and air ambulance transport
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, No Surprises Act key consumer protections</a>).
+          Our guide to the <a class="inline" href="/guides/out-of-network-balance-billing/">No Surprises Act</a> covers the law itself in depth; this page is about sorting your own bill into the right pile and acting on it.
+        </p>
+        <p>
+          The same law is clear about what it leaves out. CMS's own summary says the federal
+          protections do not reach non emergency care at an out of network facility, non
+          emergency care in a setting other than those four facility types, such as a community
+          clinic or a doctor's office, care you agreed to by signing a valid notice and consent
+          form, care your plan would not have covered in network anyway, and ground ambulance
+          transport
+          (<a href="https://www.cms.gov/files/document/nsa-at-a-glance.pdf" target="_blank" rel="noopener">CMS, the No Surprises Act at a glance</a>).
+          The table sorts the situations people most often ask about.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Which out of network bills the federal No Surprises Act limits to in network cost
+              sharing, for people with employer, Marketplace, individual or federal employee
+              coverage. State law may add protection where the federal law stops.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">How the out of network bill arose</th>
+                <th scope="col">Federal protection</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Emergency room visit at any hospital or freestanding emergency department, including post stabilization care</td>
+                <td>Protected</td>
+              </tr>
+              <tr>
+                <td>Out of network doctor, anesthesiologist, radiologist, pathologist or assistant surgeon during a visit to an in network hospital or surgery center</td>
+                <td>Protected</td>
+              </tr>
+              <tr>
+                <td>Air ambulance</td>
+                <td>Protected</td>
+              </tr>
+              <tr>
+                <td>Ground ambulance</td>
+                <td>Not protected by federal law; some states cover it</td>
+              </tr>
+              <tr>
+                <td>Scheduled care at an out of network hospital, clinic or doctor's office you chose</td>
+                <td>Not protected</td>
+              </tr>
+              <tr>
+                <td>Out of network provider at an in network facility after you signed a valid notice and consent form</td>
+                <td>Not protected, unless the service was one the form cannot waive</td>
+              </tr>
+              <tr>
+                <td>Care your plan would not cover even in network</td>
+                <td>Not protected</td>
+              </tr>
+              <tr>
+                <td>Any of the above with Medicare, Medicaid, TRICARE, VA or Indian Health Service coverage</td>
+                <td>Federal law does not apply; those programs have their own limits</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: CMS, <a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">No Surprises Act key consumer protections</a>, and CMS, <a href="https://www.cms.gov/files/document/nsa-at-a-glance.pdf" target="_blank" rel="noopener">the No Surprises Act at a glance</a>.
+        </p>
+        <p>
+          Each protected situation has its own guide here. An emergency visit is covered in our
+          guide to the <a class="inline" href="/guides/er-bill/">ER bill</a>, a surgery day
+          bill from a doctor you never picked in our guide to an
+          <a class="inline" href="/guides/anesthesiologist-out-of-network/">out of network anesthesiologist</a>,
+          and a flight in our guide to the
+          <a class="inline" href="/guides/air-ambulance-no-surprises-act/">air ambulance rules</a>.
+          A ground ambulance bill is the big exception, and our guide to the
+          <a class="inline" href="/guides/ambulance-bill/">ambulance bill</a> explains which
+          states filled the gap.
+        </p>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            The federal law is a floor, not a ceiling. CMS says state surprise billing laws
+            that give at least the same protection generally apply instead, and some go
+            further, though a state law may reach only some kinds of coverage. Your state insurance department can tell you which rules apply
+            to your plan (<a href="https://www.cms.gov/files/document/nsa-at-a-glance.pdf" target="_blank" rel="noopener">CMS</a>). This page is general information and is not legal advice.
+          </p>
+        </div>
+
+        <h2 id="notice-and-consent">The notice and consent form that can turn a protected bill into a legal one</h2>
+        <p>
+          The one way to lose a protection you would otherwise have is to sign it away. For
+          scheduled, non emergency care at an in network facility, an out of network provider
+          may ask you to sign a notice and consent form that waives the balance billing
+          protection for that visit. CMS's rules for the form are strict. It must be the
+          standard federal form or a state version that meets the federal requirements, and
+          providers may not write their own. It must be given to you as a separate document,
+          with a good faith estimate of the expected charges. If you booked at least 72 hours
+          ahead, you must receive it at least 72 hours before the service; if you booked
+          within 72 hours, you must receive it the day you book; and if you receive it on the
+          day of care, it must come at least 3 hours before the service
+          (<a href="https://www.cms.gov/files/document/standard-notice-consent-forms-nonparticipating-providers-emergency-facilities-regarding-consumer.pdf" target="_blank" rel="noopener">CMS, standard notice and consent documents</a>).
+        </p>
+        <p>
+          Some providers can never use the form. The waiver is not available for ancillary
+          services, which CMS defines to include emergency medicine, anesthesiology,
+          pathology, radiology, neonatology, diagnostic services such as laboratory work, care
+          from assistant surgeons, hospitalists and intensivists, and any service for which no
+          in network provider was available at that facility. It is also unavailable when the
+          need for the service arose unexpectedly during care, and for post stabilization care
+          it can be used only if you were stable enough to travel to an in network provider
+          and able to give informed consent
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, key consumer protections</a>).
+          So a bill from an out of network anesthesiologist or radiologist at an in network
+          hospital is protected even if you signed something at check in.
+        </p>
+        <p>
+          You do not have to sign. CMS notes a provider may decline to treat you if you refuse,
+          where state law allows, so you may need to reschedule with an in network provider
+          (<a href="https://www.cms.gov/files/document/nsa-at-a-glance.pdf" target="_blank" rel="noopener">CMS, at a glance</a>).
+          If you are now holding a bill and are not sure whether you signed, CMS's action plan
+          for this situation says to check your paperwork, ask the provider for a copy of any
+          signed form, and appeal the bill if the provider needed your consent and did not
+          get it
+          (<a href="https://www.cms.gov/medical-bill-rights/help/plan/insurance-care-out-of-network" target="_blank" rel="noopener">CMS, action plan for care you did not know was out of network</a>).
+        </p>
+
+        <h2 id="directory-and-continuity">Two rules that can turn an out of network bill back into an in network one</h2>
+        <p>
+          Many out of network bills start with bad information rather than a bad choice. The
+          same federal law added two protections for exactly that, and they apply to scheduled
+          care in an ordinary office, where the surprise billing rules above do not reach.
+        </p>
+        <h3>You relied on the plan's provider directory</h3>
+        <p>
+          Plans must verify their directories at least once every 90 days, update a listing
+          within two business days of hearing from a provider, and answer a question about a
+          provider's network status within one business day. If the directory was wrong and
+          you got out of network care as a result, the plan may not charge you more than the
+          in network cost sharing, must count what you pay toward your in network deductible
+          and out of pocket maximum, and if you already paid the provider more than that, you
+          are entitled to a full refund of the excess plus interest
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, key consumer protections</a>).
+          The evidence that makes this work is a dated screenshot of the directory listing, or
+          a note of the day, time and name from the call where the plan told you the provider
+          was in network. Keep both from now on.
+        </p>
+        <h3>Your provider left the network during treatment</h3>
+        <p>
+          If a provider or facility drops out of your network while you are in the middle of
+          care, you can elect up to 90 days of continued benefits with that provider on the
+          same terms as before, provided you are being treated for a serious and complex
+          condition, are in a course of inpatient or institutional care, are scheduled for non
+          elective surgery including the follow up care, are pregnant and receiving pregnancy
+          care, or are being treated for a terminal illness. The plan must notify you of the
+          change and your right to elect transitional care, and the provider must accept the
+          plan's payment plus your cost sharing as payment in full for those 90 days or until
+          the care is finished, whichever comes first. The rule does not apply if the provider
+          was dropped for quality failures or fraud
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, key consumer protections</a>).
+        </p>
+        <p>
+          States add their own versions. In Washington, for example, you can keep seeing a
+          primary care provider at the in network price for up to 60 days after you are told
+          the contract is ending, and if your insurer cannot find you an in network provider
+          for a covered service, it must help you find an out of network one and cover the
+          care as if it were in network
+          (<a href="https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/what-you-need-know-about-medical-provider-networks" target="_blank" rel="noopener">Washington OIC</a>).
+          Ask your own state's insurance department whether it has a similar rule. Even where
+          none exists, a plan can agree case by case to what is often called a network gap
+          exception, and that is the argument to make when the nearest in network specialist
+          is months out or hundreds of miles away.
+        </p>
+
+        <h2 id="what-you-owe">When the out of network bill is legal: what you actually owe</h2>
+        <p>
+          If none of the protections apply, the bill is probably legal, but legal is not the
+          same as correct. Start with the explanation of benefits, which your plan sends for
+          every claim it processes. It shows the provider's charge, the allowed amount, what
+          the plan paid and the figure labeled as what you owe. CMS's advice for a bill that
+          does not match the explanation of benefits is to contact the provider, because the
+          mismatch is often an error, and if the two match but you still believe there is a
+          mistake, to file an internal appeal with the plan
+          (<a href="https://cms.gov/medical-bill-rights/help/plan/insurance-in-network-surprise-bill" target="_blank" rel="noopener">CMS, action plan for a bill with an in network provider</a>).
+          On a legal out of network bill the provider's balance bill can sit on top of the
+          plan's figure, so the number to check is whether the total you are asked for equals
+          the full charge minus what the plan paid, and nothing more. Our guide to
+          <a class="inline" href="/guides/what-is-an-eob/">what an EOB is</a> walks through
+          each column.
+        </p>
+        <p>
+          Then check the charge itself. An out of network provider's full charge is the one
+          number nobody negotiated, so an error on it lands on you at full price. Ask for an
+          itemized bill with a billing code on every line and read it against your memory of
+          the visit. The things to look for are the same as on any hospital bill: a charge that
+          appears twice, a visit coded at a higher level than the care you received, supplies
+          billed separately that belong inside a procedure, and a provider you never saw. Our
+          guides to <a class="inline" href="/guides/duplicate-charges-hospital-bill/">duplicate charges</a>
+          and to <a class="inline" href="/guides/upcoding/">upcoding</a> show what each looks
+          like on the page, and the pillar guide on
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a>
+          has the letter to send when you find one.
+        </p>
+        <p>
+          Finally, ask the plan how it set the allowed amount. If it used a usual and customary
+          rate, ask which database and which percentile, and whether it would reprocess the
+          claim at the in network rate for any of the reasons in the next section. CMS notes
+          that when the surprise billing protections do not apply, out of network cost sharing
+          is often based on the plan's usual and customary rate and the provider may bill you
+          the difference between its charge and what the plan paid, so the allowed amount is
+          the lever that moves both numbers
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, key consumer protections</a>).
+        </p>
+
+        <h2 id="appeal">How to appeal an out of network bill with your insurance</h2>
+        <p>
+          A plan's decision to process a claim as out of network is appealable. HealthCare.gov
+          lists receiving services from a provider or facility that is not in the plan's
+          network among the denials you can take through an internal appeal. You must file
+          within 180 days of receiving the denial notice, the plan must decide within 60 days
+          for a service you already received, and your state's Consumer Assistance Program can
+          file the appeal for you
+          (<a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">HealthCare.gov, internal appeals</a>).
+          The appeal letter should say which of these applies: the visit was an emergency, the
+          provider worked at an in network facility, the directory listed the provider as in
+          network, no in network provider was available within a reasonable time or distance,
+          or the provider left the network during a protected course of treatment. Attach the
+          explanation of benefits, the itemized bill, any directory screenshot and any letter
+          from your treating doctor. Washington's insurance commissioner publishes an
+          <a href="https://www.insurance.wa.gov/sites/default/files/2024-09/example-of-letter-seeking-payment-to-an-out-of-network-provider.pdf" target="_blank" rel="noopener">example letter asking a plan to pay an out of network provider</a>
+          that shows the tone: plain, specific about what was asked and who said no, and clear
+          about why no in network option was adequate.
+        </p>
+        <p>
+          If the plan upholds its decision, you can request an external review within 4 months
+          of the final denial. An independent reviewer decides a standard case within 45 days,
+          the plan must accept the result, and the fee, where one is charged at all, cannot
+          exceed $25
+          (<a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov, external review</a>).
+          Our guide to the <a class="inline" href="/guides/hospital-bill-dispute-time-limit/">hospital bill dispute time limit</a>
+          lays every deadline on one timeline, and our guide to a
+          <a class="inline" href="/guides/denied-claim-vs-billing-error/">denied claim versus a billing error</a>
+          explains how to tell which problem you are appealing.
+        </p>
+        <p>
+          When a protected bill arrives anyway, there is a second channel. CMS runs the No
+          Surprises Help Desk at 1-800-985-3059 and takes complaints online, and it notes that
+          while a complaint is open you remain responsible for the amount shown as what you owe
+          on your explanation of benefits
+          (<a href="https://www.cms.gov/medical-bill-rights/help/plan/insurance-care-out-of-network" target="_blank" rel="noopener">CMS, action plan</a>).
+          Tell the provider's billing office in writing that the bill is a surprise bill under
+          the No Surprises Act, that you have filed a complaint, and that you will pay the in
+          network cost sharing on the explanation of benefits and nothing more.
+        </p>
+
+        <h2 id="negotiate">How to negotiate an out of network bill you do owe</h2>
+        <p>
+          A legal balance bill is still a starting offer. CMS's own action plan for out of
+          network care says providers and their billing departments can sometimes lower the
+          price and may offer payment plans, and that nonprofit hospitals must give financial
+          assistance to eligible patients who cannot afford to pay, while other facilities may
+          offer it too
+          (<a href="https://www.cms.gov/medical-bill-rights/help/plan/insurance-care-out-of-network" target="_blank" rel="noopener">CMS, action plan</a>).
+          Three anchors give you a number to ask for.
+        </p>
+        <ul>
+          <li>
+            <strong>The plan's allowed amount.</strong> Ask the provider to accept the plan's
+            payment plus your in network cost sharing as payment in full. Some providers
+            will take it rather than spend months chasing a balance.
+          </li>
+          <li>
+            <strong>The hospital's posted prices.</strong> Every hospital in the United States
+            has been required since January 1, 2021 to post its prices online, both as a full
+            machine readable file and as a consumer display of shoppable services, and a
+            hospital that does not comply can face civil monetary penalties
+            (<a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS, hospital price transparency</a>).
+            For a hospital bill, look up the posted standard charges for the same codes, and ask
+            for the lowest one the hospital accepts.
+          </li>
+          <li>
+            <strong>Financial assistance.</strong> If the bill is from a nonprofit hospital,
+            ask for the financial assistance application before you negotiate; a discount under
+            that policy is set by your income, not by how hard you bargain. Our guides to the
+            <a class="inline" href="/guides/charity-care-application/">charity care application</a>
+            and <a class="inline" href="/guides/charity-care-income-limits/">charity care income limits</a>
+            cover who qualifies.
+          </li>
+        </ul>
+        <p>
+          Make the call with the itemized bill, the explanation of benefits and your anchor
+          number in front of you, and ask for the billing manager rather than the first person
+          who answers. Something like this works:
+        </p>
+        <p class="callout">
+          "Hello, my name is [your name], calling about account [account number] for my visit
+          on [date]. My plan processed this out of network and allowed [allowed amount]. I
+          would like to settle the account for [your offer], which is [the plan's rate, the
+          posted cash price, or the in network rate for these codes]. If you can accept that,
+          I can pay it today or set up a plan. Can you note the account and send me the
+          agreement in writing?"
+        </p>
+        <p>
+          Get any agreement in writing before paying, and if the office will only offer a
+          payment plan, make sure it is interest free and that the account stays out of
+          collections while you pay. Our guides to how to
+          <a class="inline" href="/guides/negotiate-hospital-bill/">negotiate a hospital bill</a>
+          and to a <a class="inline" href="/guides/hospital-bill-payment-plan/">hospital bill payment plan</a>
+          go deeper on both.
+        </p>
+
+        <h2 id="medicare-medicaid-uninsured">Out of network bills with Medicare, Medicaid or no insurance</h2>
+        <p>
+          The No Surprises Act does not apply to Medicare, Medicare Advantage, Medicaid,
+          CHIP, TRICARE, VA care or the Indian Health Service, because those programs already
+          carry their own limits on what a provider can charge
+          (<a href="https://www.cms.gov/files/document/nsa-keyprotections.pdf" target="_blank" rel="noopener">CMS, key consumer protections</a>).
+          For Original Medicare the limit is the limiting charge. A provider who accepts
+          assignment agrees to the Medicare approved amount as full payment and may charge you
+          only the deductible and coinsurance. A non participating provider can ask for the
+          full amount at the time of service and can charge more than the approved amount, but
+          in many cases no more than 15 percent above it. A provider who has opted out of
+          Medicare can bill you under a private contract, and Medicare pays nothing except in
+          an emergency
+          (<a href="https://www.medicare.gov/basics/costs/medicare-costs/provider-accept-Medicare" target="_blank" rel="noopener">Medicare.gov, does your provider accept Medicare as full payment</a>).
+          Our guide to the <a class="inline" href="/guides/copay-vs-bill-after-visit/">copay versus the bill after a visit</a>
+          explains how to read a Medicare Summary Notice against the bill.
+        </p>
+        <p>
+          Medicare Advantage plans have networks like any private plan. A Medicare Advantage
+          PPO generally lets you use out of network providers for covered services if they
+          participate in Medicare or accept assignment, but you will usually pay more, and
+          emergency and urgent care are always covered
+          (<a href="https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/PPO" target="_blank" rel="noopener">Medicare.gov, PPOs</a>).
+          In a Medicare Advantage HMO you generally must use the plan's network, apart from
+          emergency care, out of area urgent care and temporary out of area dialysis, unless
+          the plan has a point of service option that covers some outside care at a higher
+          cost
+          (<a href="https://www.medicare.gov/publications/11941-understanding-your-medicare-advantage-plans-provider-network.pdf" target="_blank" rel="noopener">Medicare.gov, understanding your Medicare Advantage plan's provider network</a>).
+        </p>
+        <p>
+          If you have no insurance or chose not to use it, every provider is out of network,
+          and a different part of the same law protects you. A provider must give you a good
+          faith estimate of the expected charges when you schedule care at least 3 business
+          days ahead or when you ask for one, and if the final bill from that provider is at
+          least $400 more than its estimate, you can take it to an independent dispute process,
+          as long as you start within 120 days of the first bill
+          (<a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-medical-bill-rights/know-your-medical-bill-rights-when-not-using-insurance" target="_blank" rel="noopener">CMS, medical bill rights when not using insurance</a>).
+          Without insurance you are also the one setting the price, which is where our guide to
+          the <a class="inline" href="/guides/cash-price-vs-insurance-price-hospital/">cash price versus the insurance price</a>
+          comes in.
+        </p>
+
+        <h2 id="steps">What to do when an out of network bill arrives, step by step</h2>
+        <ol>
+          <li>
+            <strong>Do not pay yet.</strong> Request the itemized bill from the provider and
+            pull the explanation of benefits from your plan's website. Check that both are for
+            the same date of service and the same codes.
+          </li>
+          <li>
+            <strong>Sort the bill.</strong> Use the table above. Emergency care, a provider you
+            did not choose at an in network facility, or an air ambulance means the bill is
+            protected and you owe only the in network cost sharing on the explanation of
+            benefits.
+          </li>
+          <li>
+            <strong>If it is protected, say so.</strong> Call the provider's billing office,
+            state that the bill is a surprise bill under the No Surprises Act, and ask them to
+            reprocess it. Call the plan and ask it to confirm the claim was priced under the
+            law. If either refuses, file the complaint at 1-800-985-3059 or online, and keep the
+            complaint number.
+          </li>
+          <li>
+            <strong>If the directory or a network change caused it,</strong> gather the
+            screenshot or call notes and ask the plan in writing to reprocess the claim at in
+            network cost sharing under the provider directory or continuity of care rules.
+          </li>
+          <li>
+            <strong>If it is legal,</strong> appeal the network decision with the plan if you
+            have grounds, and negotiate the balance with the provider using one of the three
+            anchors above. Ask about financial assistance before you settle.
+          </li>
+          <li>
+            <strong>Mind the clock.</strong> Keep the provider informed that the bill is in
+            dispute, in writing, and pay the undisputed part if you can. Our guide to
+            <a class="inline" href="/guides/how-long-before-medical-bills-go-to-collections/">how long before medical bills go to collections</a>
+            explains how much time an open dispute usually buys and what has to happen before
+            a collector can report the balance.
+          </li>
+        </ol>
+        <p>
+          If the amount is large and the provider will not move, an advocate who reads bills
+          for a living can take over the calls. Our guide to a
+          <a class="inline" href="/guides/medical-bill-advocate/">medical bill advocate</a>
+          explains what they do and what they charge.
+        </p>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>What is an out of network bill?</summary>
+          <p>
+            It is a bill from a doctor, hospital or other provider that has no contract with
+            your health plan. Because there is no negotiated rate, the provider charges its
+            full price, your plan pays only the amount it allows, if your plan covers out of
+            network care at all, and the provider can bill you for the difference. That
+            difference is called a balance bill, and it comes on top of any deductible or
+            coinsurance the plan already assigned to you.
+          </p>
+        </details>
+        <details>
+          <summary>Do I have to pay an out of network bill?</summary>
+          <p>
+            It depends on how the bill arose. If it came from emergency care, from a provider
+            you did not choose at an in network hospital or surgery center, or from an air
+            ambulance, the No Surprises Act limits you to your in network cost sharing and the
+            rest of the bill is not legal. If you chose an out of network provider for
+            scheduled care, the bill is usually legal, but you can still appeal how the plan
+            processed it, check it for errors and negotiate the balance.
+          </p>
+        </details>
+        <details>
+          <summary>How do I know if my out of network bill is a surprise bill the law bans?</summary>
+          <p>
+            Ask three questions. Was it an emergency? Was the facility in network even though
+            the provider was not? Was it an air ambulance? A yes to any of them means the
+            federal law applies, as long as you have employer, Marketplace, individual or
+            federal employee coverage and did not sign a valid notice and consent form. A bill
+            for scheduled care at an out of network office, clinic or hospital you picked, or
+            a ground ambulance bill, is outside the federal law, though your state may protect
+            you.
+          </p>
+        </details>
+        <details>
+          <summary>What if the insurer's directory said the doctor was in network?</summary>
+          <p>
+            Then the plan may not charge you more than in network cost sharing. Under the No
+            Surprises Act, when a plan's directory is wrong and you get out of network care
+            because of it, your cost sharing is capped at the in network amount, it must count
+            toward your in network deductible and out of pocket maximum, and if you already
+            paid the provider more, you are owed a refund of the excess with interest. Save a
+            dated screenshot of the listing or notes from the call, and ask the plan in
+            writing to reprocess the claim.
+          </p>
+        </details>
+        <details>
+          <summary>Can I appeal an out of network bill with my insurance?</summary>
+          <p>
+            Yes. Getting care from a provider outside the network is one of the denial reasons
+            HealthCare.gov says you can appeal. You have 180 days from the denial notice to
+            file an internal appeal, and if the plan upholds its decision you can ask for an
+            external review within 4 months. The strongest appeals explain why the care should
+            be priced as in network: an emergency, an in network facility, a wrong directory
+            listing, no in network provider available within a reasonable time or distance, or
+            a provider who left the network during your treatment.
+          </p>
+        </details>
+        <details>
+          <summary>Can I negotiate an out of network bill?</summary>
+          <p>
+            Usually, yes. Providers can lower the price or offer a payment plan, and nonprofit
+            hospitals must offer financial assistance to patients who qualify. Ask the
+            provider to accept the plan's allowed amount plus your in network cost sharing as
+            payment in full, or point to the hospital's posted prices for the same codes and
+            ask for one of those. Get any agreement in writing before you pay.
+          </p>
+        </details>
+        <details>
+          <summary>Does an out of network bill count toward my deductible or out of pocket maximum?</summary>
+          <p>
+            Often only partly. Many plans keep a separate, higher deductible for out of
+            network care, and the federal definition of the out of pocket maximum does not
+            have to include out of network care or charges above the allowed amount, so a plan
+            can keep charging out of network coinsurance after you reach the limit. The
+            exceptions are the protected situations under the No Surprises Act and a directory
+            error, where the plan must count what you pay toward your in network deductible
+            and maximum.
+          </p>
+        </details>
+        <details>
+          <summary>What happens if I ignore an out of network bill?</summary>
+          <p>
+            The provider can treat it like any other unpaid balance, send it to a collection
+            agency and eventually report it to the credit bureaus, even if the bill was one
+            the law bans. Do not ignore it. Dispute it in writing, file a complaint with the
+            No Surprises Help Desk if it is a surprise bill, pay the undisputed in network
+            share, and keep copies of everything.
+          </p>
+        </details>
+        <details>
+          <summary>Does the No Surprises Act protect me if I have Medicare?</summary>
+          <p>
+            No, but Medicare has its own limits. The federal surprise billing law does not
+            apply to Medicare, Medicare Advantage, Medicaid, TRICARE or VA care. In Original
+            Medicare a provider who accepts assignment takes the Medicare approved amount as
+            full payment, a non participating provider can in many cases charge no more than
+            15 percent above it, and a provider who has opted out can bill you privately with
+            Medicare paying nothing except in an emergency. A Medicare Advantage PPO usually
+            covers out of network care at a higher cost, and an HMO generally does not except
+            for emergencies.
+          </p>
+        </details>
+        <details>
+          <summary>I signed a form at check in. Did I give up my protection?</summary>
+          <p>
+            Only if it was a valid notice and consent form. It must be the standard federal or
+            approved state form, given as a separate document with a cost estimate, at least
+            72 hours before a scheduled service or at least 3 hours before same day care. It
+            can never waive protection for emergency care, for anesthesiology, radiology,
+            pathology, laboratory and other ancillary services, or where no in network
+            provider was available. If the form you signed does not meet those rules, appeal
+            the bill and file a complaint.
+          </p>
+        </details>
+        <details>
+          <summary>I have no insurance. Is every bill an out of network bill?</summary>
+          <p>
+            In effect, yes, because there is no plan to set an allowed amount, so you are
+            negotiating the full charge yourself. You do have a federal protection: a provider
+            must give you a good faith estimate when you schedule care at least 3 business
+            days ahead or ask for one, and if the final bill from that provider is at least
+            $400 above the estimate, you can take it to an independent dispute process within
+            120 days of the first bill. Ask every hospital about financial assistance and its
+            cash price before you agree to anything.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Check the out of network bill before you pay it</h2>
+            <p>MedAdvocate reads your itemized bill line by line and flags duplicate charges, upcoding and fees that do not match your visit, so you negotiate an out of network balance from a number you can trust. One flat price per bill, no percentage of savings.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=out-of-network-bill"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=out-of-network-bill"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">Know what the bill should say before you call</h2>
+          <p>Scan the statement and get a plain language review of every line, plus the dispute letter if something is wrong. MedAdvocate charges one flat price per bill and never takes a cut of what you save.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=out-of-network-bill"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=out-of-network-bill"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Out of Network Bill: What You Owe and How to Lower It",
+        "description": "An out of network bill is the provider's charge minus what your plan allowed. Learn when the No Surprises Act caps it at in network cost sharing, when the plan must reprocess it, and how to appeal or negotiate the rest.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/out-of-network-bill/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an out of network bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a bill from a doctor, hospital or other provider that has no contract with your health plan. Because there is no negotiated rate, the provider charges its full price, your plan pays only the amount it allows, if your plan covers out of network care at all, and the provider can bill you for the difference. That difference is called a balance bill, and it comes on top of any deductible or coinsurance the plan already assigned to you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to pay an out of network bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on how the bill arose. If it came from emergency care, from a provider you did not choose at an in network hospital or surgery center, or from an air ambulance, the No Surprises Act limits you to your in network cost sharing and the rest of the bill is not legal. If you chose an out of network provider for scheduled care, the bill is usually legal, but you can still appeal how the plan processed it, check it for errors and negotiate the balance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if my out of network bill is a surprise bill the law bans?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ask three questions. Was it an emergency? Was the facility in network even though the provider was not? Was it an air ambulance? A yes to any of them means the federal law applies, as long as you have employer, Marketplace, individual or federal employee coverage and did not sign a valid notice and consent form. A bill for scheduled care at an out of network office, clinic or hospital you picked, or a ground ambulance bill, is outside the federal law, though your state may protect you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the insurer's directory said the doctor was in network?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Then the plan may not charge you more than in network cost sharing. Under the No Surprises Act, when a plan's directory is wrong and you get out of network care because of it, your cost sharing is capped at the in network amount, it must count toward your in network deductible and out of pocket maximum, and if you already paid the provider more, you are owed a refund of the excess with interest. Save a dated screenshot of the listing or notes from the call, and ask the plan in writing to reprocess the claim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I appeal an out of network bill with my insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Getting care from a provider outside the network is one of the denial reasons HealthCare.gov says you can appeal. You have 180 days from the denial notice to file an internal appeal, and if the plan upholds its decision you can ask for an external review within 4 months. The strongest appeals explain why the care should be priced as in network: an emergency, an in network facility, a wrong directory listing, no in network provider available within a reasonable time or distance, or a provider who left the network during your treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I negotiate an out of network bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually, yes. Providers can lower the price or offer a payment plan, and nonprofit hospitals must offer financial assistance to patients who qualify. Ask the provider to accept the plan's allowed amount plus your in network cost sharing as payment in full, or point to the hospital's posted prices for the same codes and ask for one of those. Get any agreement in writing before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does an out of network bill count toward my deductible or out of pocket maximum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often only partly. Many plans keep a separate, higher deductible for out of network care, and the federal definition of the out of pocket maximum does not have to include out of network care or charges above the allowed amount, so a plan can keep charging out of network coinsurance after you reach the limit. The exceptions are the protected situations under the No Surprises Act and a directory error, where the plan must count what you pay toward your in network deductible and maximum."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I ignore an out of network bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The provider can treat it like any other unpaid balance, send it to a collection agency and eventually report it to the credit bureaus, even if the bill was one the law bans. Do not ignore it. Dispute it in writing, file a complaint with the No Surprises Help Desk if it is a surprise bill, pay the undisputed in network share, and keep copies of everything."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the No Surprises Act protect me if I have Medicare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, but Medicare has its own limits. The federal surprise billing law does not apply to Medicare, Medicare Advantage, Medicaid, TRICARE or VA care. In Original Medicare a provider who accepts assignment takes the Medicare approved amount as full payment, a non participating provider can in many cases charge no more than 15 percent above it, and a provider who has opted out can bill you privately with Medicare paying nothing except in an emergency. A Medicare Advantage PPO usually covers out of network care at a higher cost, and an HMO generally does not except for emergencies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I signed a form at check in. Did I give up my protection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if it was a valid notice and consent form. It must be the standard federal or approved state form, given as a separate document with a cost estimate, at least 72 hours before a scheduled service or at least 3 hours before same day care. It can never waive protection for emergency care, for anesthesiology, radiology, pathology, laboratory and other ancillary services, or where no in network provider was available. If the form you signed does not meet those rules, appeal the bill and file a complaint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I have no insurance. Is every bill an out of network bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In effect, yes, because there is no plan to set an allowed amount, so you are negotiating the full charge yourself. You do have a federal protection: a provider must give you a good faith estimate when you schedule care at least 3 business days ahead or ask for one, and if the final bill from that provider is at least $400 above the estimate, you can take it to an independent dispute process within 120 days of the first bill. Ask every hospital about financial assistance and its cash price before you agree to anything."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
