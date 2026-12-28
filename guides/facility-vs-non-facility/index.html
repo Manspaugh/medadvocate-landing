@@ -199,18 +199,18 @@
       <article class="article wrap">
         <h1>Facility vs Non Facility: Why the Same Visit Has Two Prices</h1>
         <p class="updated">Updated December 2026</p>
-        <p class="lede">Facility and non facility are the two price columns in the Medicare Physician Fee Schedule. The facility rate is what Medicare pays a doctor for the professional part of a service when you are seen in a hospital, a hospital outpatient department, an emergency room or an ambulatory surgical center. The non facility rate is the higher amount paid when the same service happens in a doctor's office, an urgent care center or your home, because the practice has to supply its own staff, supplies and equipment. Which one applies is decided by the two digit place of service code on the claim, and if you are a hospital inpatient or outpatient the facility rate applies no matter where the doctor actually saw you (<a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf" target="_blank" rel="noopener">Medicare Claims Processing Manual, chapter 12, section 20.4.2</a>). For a patient, the catch is that a lower doctor fee in a facility setting usually comes with a second bill from the facility itself, so the visit as a whole often costs more. This guide explains the two columns, lists which places count as which, shows how to find the setting on your own claim, and walks through what to do when the code does not match where you were treated.</p>
+        <p class="lede">Facility and non facility are the two price columns in the Medicare Physician Fee Schedule. The facility rate is what Medicare pays a doctor for the professional part of a service when you are seen in a hospital, a hospital outpatient department, an emergency room or an ambulatory surgical center. The non facility rate is usually the higher amount paid when the same service happens in a doctor's office, an urgent care center or your home, because the practice has to supply its own staff, supplies and equipment. Which one applies is decided by the two digit place of service code on the claim, and if you are a hospital inpatient or outpatient the facility rate applies no matter where the doctor actually saw you (<a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf" target="_blank" rel="noopener">Medicare Claims Processing Manual, chapter 12, section 20.4.2</a>). For a patient, the catch is that a lower doctor fee in a facility setting usually comes with a second bill from the facility itself, so the visit as a whole can cost more. This guide explains the two columns, lists which places count as which, shows how to find the setting on your own claim, and walks through what to do when the code does not match where you were treated.</p>
 
         <h2 id="what-it-means">What facility vs non facility means on a fee schedule</h2>
         <p>
-          Medicare does not pay one price per service. For many services it publishes two: a
+          Medicare does not pay one price per service. For some services it publishes two: a
           non facility price and a facility price. CMS's own guide to the fee schedule puts it
           this way: some procedures have a separate fee schedule for a physician's professional
           services when given in a facility, such as a hospital, or a non facility, and
           generally Medicare gives higher payments to physicians for procedures performed in
           their offices because they must supply clinical staff, supplies and equipment
           (<a href="https://www.cms.gov/sites/default/files/2021-04/How_to_MPFS_Booklet_ICN901344_0.pdf" target="_blank" rel="noopener">CMS, How to Use the MPFS Look Up Tool</a>). The two columns are the
-          site of service differential, and many private insurers price by setting in the same
+          site of service differential, and some private insurers price by setting in the same
           way even when their dollar amounts differ.
         </p>
         <p>
@@ -279,9 +279,9 @@
         <p>
           CMS has also started to question how the gap is sized. In the 2026 rule it finalized
           changes to recognize greater indirect costs for practitioners in office based settings
-          compared to facility settings, reasoning that the old formulas assumed every doctor
-          kept a separate office even when most of their work was in a hospital, which is no
-          longer how medicine is organized (<a href="https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2026-medicare-physician-fee-schedule-final-rule-cms-1832-f" target="_blank" rel="noopener">CMS, CY 2026 PFS final rule fact sheet</a>).
+          compared to facility settings, reasoning that the old formulas assumed doctors
+          kept separate practice locations even if they gave some care in hospitals, which fits
+          fewer doctors now that more of them work for hospitals and health systems (<a href="https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2026-medicare-physician-fee-schedule-final-rule-cms-1832-f" target="_blank" rel="noopener">CMS, CY 2026 PFS final rule fact sheet</a>).
           In the 2027 rule it asked the public whether the site of service differential between
           facility and non facility is still appropriate at all, particularly for physicians
           employed by a hospital or health system, and said it will consider the feedback in
@@ -327,7 +327,7 @@
               <tr>
                 <td class="num">11</td>
                 <td>Office</td>
-                <td>A location other than a hospital, skilled nursing facility or clinic where the professional routinely provides exams, diagnosis and treatment</td>
+                <td>A location other than a hospital, skilled nursing facility, military treatment facility, community health center, public health clinic or intermediate care facility, where the professional routinely provides exams, diagnosis and treatment</td>
                 <td>Non facility</td>
               </tr>
               <tr>
@@ -406,12 +406,12 @@
           A few of these surprise people. An urgent care center is non facility, so the doctor
           there is paid the office rate even though the sign on the door says facility. A
           nursing facility resident who is not in a Part A skilled stay is also non facility,
-          while the same resident during a Part A stay is facility, which is exactly the line
-          the inspector general audits have found doctors crossing
-          (<a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf" target="_blank" rel="noopener">Claims Processing Manual, chapter 12, section 20.4.2</a>). And a
+          while the same resident during a Part A stay is facility
+          (<a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf" target="_blank" rel="noopener">Claims Processing Manual, chapter 12, section 20.4.2</a>). That is
+          the line the 2023 inspector general audit described below found being crossed. And a
           hospital owned clinic in a strip mall can be code 19, a facility, even though it looks
-          like a doctor's office from the parking lot. That last one is the setting most likely
-          to produce a bill you did not expect.
+          like a doctor's office from the parking lot. That last one can produce a bill you did
+          not expect.
         </p>
 
         <h2 id="on-your-claim">Where the place of service code sits on your claim</h2>
@@ -434,8 +434,9 @@
           <a class="inline" href="/guides/what-is-an-eob/">reading an explanation of benefits</a> shows where to look.
           Second, on an itemized bill, which you can request from any provider; see our guide to
           <a class="inline" href="/guides/itemized-hospital-bill/">getting an itemized hospital bill</a>. Third, in your
-          Medicare Summary Notice or your plan's online claim detail, where each professional
-          line shows a service date, a procedure code and a setting. If none of these shows the
+          plan's online claim detail, which may show the setting for each line, or in your
+          Medicare Summary Notice, which lists each service with its date and the provider who
+          billed it. If none of these shows the
           code, the billing office can tell you in one phone call which code was on the claim.
         </p>
         <p>
@@ -448,7 +449,7 @@
 
         <h2 id="what-you-pay">What the facility setting does to the bill you pay</h2>
         <p>
-          The facility rate is lower for the doctor, but it is rarely cheaper for you. Medicare
+          The facility rate is lower for the doctor, but it may cost you more overall. Medicare
           says so directly: you may pay more for outpatient services you get in a hospital
           outpatient setting than you would pay for the same care in a doctor's office that is
           independent from the outpatient department. In the hospital setting you usually pay
@@ -522,12 +523,12 @@
         </p>
         <p>
           People with private insurance see the same structure with different labels. Commercial
-          plans use the same national place of service codes, and many pay a professional claim
-          and a facility claim separately, so a hospital owned clinic produces a facility fee
+          plans use the same national place of service codes, and some pay a professional claim
+          and a facility claim separately, so a hospital owned clinic can produce a facility fee
           that an independent office does not. How that fee is applied to your deductible,
           copay or coinsurance is a plan design question, and our guide to
           <a class="inline" href="/guides/copay-vs-bill-after-visit/">why you got a bill after paying a copay</a> covers
-          the most common versions of that surprise.
+          that surprise.
         </p>
 
         <h2 id="when-wrong">When the facility vs non facility coding is wrong</h2>
@@ -579,8 +580,9 @@
           </li>
           <li>
             <span class="flag-name">Two facility charges for one visit</span>
-            Both the professional claim at the facility rate and a facility fee, plus a third
-            charge for the clinic itself. One visit should produce at most two claims.
+            A facility fee and a separate clinic charge for the same visit, on top of the
+            professional claim. Ask what each charge covers, because the facility fee is
+            already the overhead.
           </li>
           <li>
             <span class="flag-name">Therapy priced at the facility rate</span>
@@ -638,9 +640,10 @@
             how long you have.
           </li>
           <li>
-            <strong>If you are on Medicare, you can also report it.</strong> A claim coded for the
-            wrong setting is a billing error Medicare wants to know about. Call Medicare at 1-800-633-4227 or
-            raise it with your plan's member services if you are in Medicare Advantage.
+            <strong>If you are on Medicare, you can also report it.</strong> Medicare asks you to
+            check that every detail on your statements is correct and to call Medicare at
+            1-800-633-4227 if you suspect fraud (<a href="https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse" target="_blank" rel="noopener">Medicare.gov, reporting Medicare fraud and abuse</a>).
+            If you are in Medicare Advantage, you can also raise it with your plan's member services.
           </li>
         </ol>
         <p class="callout">
@@ -689,7 +692,7 @@
         </p>
         <p>
           For planned procedures, the choice between an ambulatory surgical center and a
-          hospital outpatient department is often yours or your surgeon's, and both are facility
+          hospital outpatient department may be yours or your surgeon's, and both are facility
           settings for the doctor's fee. The difference is in the facility's own bill, which is
           the subject of our facility fee guide. If you are weighing an <a class="inline" href="/guides/out-of-network-bill/">out of network bill</a>
           on top of a facility question, settle the network issue first, because it changes who
@@ -756,19 +759,19 @@
         <details>
           <summary>What place of service code is a doctor's office?</summary>
           <p>
-            Code 11, office. CMS defines it as a location other than a hospital, skilled nursing facility or clinic where the health professional routinely provides health examinations, diagnosis and treatment. It is paid at the non facility rate. A clinic owned by a hospital and operated as a provider based department is not code 11, even if it looks like an ordinary office; it is 19 or 22.
+            Code 11, office. CMS defines it as a location, other than a hospital, skilled nursing facility, military treatment facility, community health center, public health clinic or intermediate care facility, where the health professional routinely provides health examinations, diagnosis and treatment. It is paid at the non facility rate. A clinic owned by a hospital and operated as a provider based department is not code 11, even if it looks like an ordinary office; it is 19 or 22.
           </p>
         </details>
         <details>
           <summary>Does facility vs non facility apply to private insurance?</summary>
           <p>
-            The rate columns are Medicare's, but the place of service codes are national and commercial plans use the same ones. Many private insurers pay a professional claim and a facility claim separately and price them differently by setting, so a hospital owned clinic generally produces a facility charge that an independent office does not. How that charge counts toward your deductible or copay depends on your plan.
+            The rate columns are Medicare's, but the place of service codes are national and commercial plans use the same ones. Some private insurers pay a professional claim and a facility claim separately and price them differently by setting, so a hospital owned clinic can produce a facility charge that an independent office does not. How that charge counts toward your deductible or copay depends on your plan.
           </p>
         </details>
         <details>
           <summary>Why did I get two bills for one visit?</summary>
           <p>
-            Because you were seen in a facility setting. The doctor billed a professional claim at the facility rate, and the hospital or surgery center billed a separate facility claim for the room, staff and supplies. In an independent office the non facility rate already includes those costs, so there is only one bill. If you were at an off campus hospital clinic on Medicare, the hospital was required to tell you in writing before the visit that the second charge was coming.
+            Because you were seen in a facility setting. The doctor billed a professional claim at the facility rate, and the hospital or surgery center billed a separate facility claim for the room, staff and supplies. In an independent office the non facility rate already includes those costs, so there is only one bill. If you were at an off campus hospital clinic on Medicare, the hospital was in most cases required to tell you in writing before the visit that the second charge was coming.
           </p>
         </details>
         <details>
@@ -790,7 +793,7 @@
         <section class="cta cta-feature" aria-labelledby="cta1-title">
           <div class="cta-content">
             <h2 id="cta1-title">Find out which rate you were billed under</h2>
-            <p>MedAdvocate reads your itemized bill line by line and flags the setting, the visit level and any facility charge that does not match where you were treated, so you can question the code with the bill in hand. One flat price per bill, no percentage of savings.</p>
+            <p>MedAdvocate reads your itemized bill line by line and flags duplicate charges, upcoding and fees that do not match your visit, so you can question a setting or a facility charge with the bill in hand. One flat price per bill, no percentage of savings.</p>
             <div class="store-row">
               <a
                 class="store-badge"
@@ -878,7 +881,7 @@
             loading="lazy"
           />
           <h2 id="cta2-title">Know what the two bills should say before you call</h2>
-          <p>Scan the doctor's statement and the hospital's statement and get a plain language review of every line, plus the dispute letter if a setting or a charge is wrong. MedAdvocate charges one flat price per bill and never takes a cut of what you save.</p>
+          <p>Scan the doctor's statement and the hospital's statement and get a plain language review of every line, plus the dispute letter if something is wrong. MedAdvocate charges one flat price per bill and never takes a cut of what you save.</p>
           <div class="store-row">
             <a
               class="store-badge"
@@ -1073,7 +1076,7 @@
             "name": "What place of service code is a doctor's office?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Code 11, office. CMS defines it as a location other than a hospital, skilled nursing facility or clinic where the health professional routinely provides health examinations, diagnosis and treatment. It is paid at the non facility rate. A clinic owned by a hospital and operated as a provider based department is not code 11, even if it looks like an ordinary office; it is 19 or 22."
+              "text": "Code 11, office. CMS defines it as a location, other than a hospital, skilled nursing facility, military treatment facility, community health center, public health clinic or intermediate care facility, where the health professional routinely provides health examinations, diagnosis and treatment. It is paid at the non facility rate. A clinic owned by a hospital and operated as a provider based department is not code 11, even if it looks like an ordinary office; it is 19 or 22."
             }
           },
           {
@@ -1081,7 +1084,7 @@
             "name": "Does facility vs non facility apply to private insurance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The rate columns are Medicare's, but the place of service codes are national and commercial plans use the same ones. Many private insurers pay a professional claim and a facility claim separately and price them differently by setting, so a hospital owned clinic generally produces a facility charge that an independent office does not. How that charge counts toward your deductible or copay depends on your plan."
+              "text": "The rate columns are Medicare's, but the place of service codes are national and commercial plans use the same ones. Some private insurers pay a professional claim and a facility claim separately and price them differently by setting, so a hospital owned clinic can produce a facility charge that an independent office does not. How that charge counts toward your deductible or copay depends on your plan."
             }
           },
           {
@@ -1089,7 +1092,7 @@
             "name": "Why did I get two bills for one visit?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Because you were seen in a facility setting. The doctor billed a professional claim at the facility rate, and the hospital or surgery center billed a separate facility claim for the room, staff and supplies. In an independent office the non facility rate already includes those costs, so there is only one bill. If you were at an off campus hospital clinic on Medicare, the hospital was required to tell you in writing before the visit that the second charge was coming."
+              "text": "Because you were seen in a facility setting. The doctor billed a professional claim at the facility rate, and the hospital or surgery center billed a separate facility claim for the room, staff and supplies. In an independent office the non facility rate already includes those costs, so there is only one bill. If you were at an off campus hospital clinic on Medicare, the hospital was in most cases required to tell you in writing before the visit that the second charge was coming."
             }
           },
           {
