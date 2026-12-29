@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deductible Not Met Bill: What It Means and How to Check It</title>
+    <meta
+      name="description"
+      content="A deductible not met bill means your plan accepted the claim but paid nothing because you had not reached your deductible. Here is how to check the bill against your EOB, when the message is wrong, and what to do if you cannot pay."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/deductible-not-met-bill/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Deductible Not Met Bill: What It Means and How to Check It"
+    />
+    <meta
+      property="og:description"
+      content="A deductible not met bill means your plan accepted the claim but paid nothing because you had not reached your deductible. Here is how to check the bill against your EOB, when the message is wrong, and what to do if you cannot pay."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/deductible-not-met-bill/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Deductible Not Met Bill: What It Means and How to Check It"
+    />
+    <meta
+      name="twitter:description"
+      content="A deductible not met bill means your plan accepted the claim but paid nothing because you had not reached your deductible. Here is how to check the bill against your EOB, when the message is wrong, and what to do if you cannot pay."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Deductible Not Met Bill: What It Means and How to Check It</h1>
+        <p class="updated">Updated December 2026</p>
+        <p class="lede">A deductible not met bill means your insurer processed the claim, agreed the care was covered, and paid nothing because you had not yet paid your plan's deductible for the year, so the plan's negotiated price for the visit was passed to you. It is not a denial, and you usually do owe it, but only up to the allowed amount shown on your explanation of benefits, and only if the deductible really applied to that service and really was unmet. In KFF's <a class="inline" href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">2026 Employer Health Benefits Survey</a>, 88 percent of covered workers with single coverage have a general annual deductible and the average among them is $1,955, so most insured people see this bill at least once a year. This guide explains how to read it, the six checks that catch a wrong one, and what to do when it is right.</p>
+
+        <h2 id="what-deductible-not-met-means">What "deductible not met" means on a medical bill</h2>
+        <p>
+          A deductible is the amount you pay for covered care before your plan
+          starts paying its share. HealthCare.gov puts it plainly in its
+          <a class="inline" href="https://www.healthcare.gov/glossary/deductible/">glossary</a>:
+          with a $2,000 deductible you pay the first $2,000 of covered services
+          yourself, and only after that do you usually pay just a copayment or
+          coinsurance. "Deductible not met" is the insurer's way of saying your
+          claim was processed, the plan agreed the care was covered, and the
+          plan's payment on this claim was zero because you had not yet reached
+          that number for the year.
+        </p>
+        <p>
+          The phrase causes confusion because it looks like a rejection. It is
+          not. A denied claim means the plan decided it will not pay for the
+          service at all, and that opens an appeal. A deductible not met claim
+          means the plan accepted the service, repriced it to its negotiated
+          rate, and assigned that repriced amount to you. The two look alike on
+          a statement, because in both cases the plan paid nothing, but the
+          remedies are different, and our guide to telling a
+          <a class="inline" href="/guides/denied-claim-vs-billing-error/">denied claim from a billing error</a>
+          walks through the clues that separate them.
+        </p>
+        <p>
+          The important detail is that the plan still did something for you.
+          Under the
+          <a class="inline" href="https://www.healthcare.gov/glossary/allowed-amount/">allowed amount</a>,
+          the maximum the plan will pay for a covered service, an in network
+          provider can only charge you the negotiated rate, not its full list
+          price. So a deductible not met bill from an in network provider should
+          be the allowed amount, and the money you pay counts toward the
+          deductible so that later claims in the same year are covered.
+        </p>
+
+        <h2 id="how-deductible-works">How the deductible, coinsurance and out of pocket maximum fit together</h2>
+        <p>
+          HealthCare.gov's worked
+          <a class="inline" href="https://www.healthcare.gov/choose-a-plan/your-total-costs/">cost sharing example</a>
+          follows one plan through a year: a $1,500 deductible, 20 percent
+          coinsurance and a $5,000 out of pocket maximum. In February the
+          patient has not met the deductible, so a $125 office visit costs her
+          $125 and the plan pays nothing. By May she has paid $1,500 and the
+          deductible is met, so the same visit costs her $25 and the plan pays
+          $100. By October she has reached $5,000 in total and the plan pays
+          every covered service in full through the end of the plan year. A
+          deductible not met bill is the February stage of that cycle.
+        </p>
+        <p>
+          The out of pocket maximum is the ceiling on the whole cycle. Federal
+          law caps it, and the
+          <a class="inline" href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">HealthCare.gov glossary</a>
+          lists the limits for a Marketplace plan: no more than $10,600 for an individual or $21,200
+          for a family in 2026, and no more than $12,000 for an individual or
+          $24,000 for a family in 2027. The same entry explains what never
+          counts toward that limit: premiums, services the plan does not cover,
+          out of network care and any charge above the allowed amount.
+        </p>
+        <p>
+          Many people confuse "deductible not met" with "I have no coverage
+          until I pay thousands." The deductible applies to most services, but
+          not all of them, and the table below gives the federal figures that
+          set the outer boundaries for 2026 and 2027.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Federal deductible and out of pocket figures for 2026 and 2027.
+              Your own plan's numbers sit inside these limits and are printed in
+              its summary of benefits and coverage.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Figure</th>
+                <th scope="col">2026</th>
+                <th scope="col">2027</th>
+                <th scope="col">Applies to</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Maximum in network out of pocket limit, individual</td>
+                <td class="num">$10,600</td>
+                <td class="num">$12,000</td>
+                <td>Marketplace plans</td>
+              </tr>
+              <tr>
+                <td>Maximum in network out of pocket limit, family</td>
+                <td class="num">$21,200</td>
+                <td class="num">$24,000</td>
+                <td>Marketplace plans</td>
+              </tr>
+              <tr>
+                <td>Minimum deductible for an HSA qualified high deductible plan, self only</td>
+                <td class="num">$1,700</td>
+                <td class="num">$1,750</td>
+                <td>Plans paired with a health savings account</td>
+              </tr>
+              <tr>
+                <td>Minimum deductible for an HSA qualified high deductible plan, family</td>
+                <td class="num">$3,400</td>
+                <td class="num">$3,500</td>
+                <td>Plans paired with a health savings account</td>
+              </tr>
+              <tr>
+                <td>Out of pocket ceiling for an HSA qualified plan, self only and family</td>
+                <td class="num">$8,500 and $17,000</td>
+                <td class="num">$8,700 and $17,400</td>
+                <td>Plans paired with a health savings account</td>
+              </tr>
+              <tr>
+                <td>Medicare Part B annual deductible</td>
+                <td class="num">$283</td>
+                <td class="num">$292</td>
+                <td>Original Medicare, once per year</td>
+              </tr>
+              <tr>
+                <td>Medicare Part A inpatient hospital deductible</td>
+                <td class="num">$1,736</td>
+                <td class="num">$1,776</td>
+                <td>Original Medicare, once per benefit period</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: the
+          <a class="inline" href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">HealthCare.gov out of pocket maximum entry</a>
+          for the private plan limits, the IRS revenue procedures that set the
+          <a class="inline" href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf">2026</a>
+          and
+          <a class="inline" href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf">2027</a>
+          high deductible plan figures, and the CMS fact sheets on
+          <a class="inline" href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles">2026</a>
+          and
+          <a class="inline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">2027</a>
+          Medicare deductibles.
+        </p>
+
+        <h2 id="why-bill-after-insurance">Why a deductible not met bill shows up weeks after the visit</h2>
+        <p>
+          The bill is late because the provider could not know your share until
+          the plan told it. The office sends a claim, the plan reprices each line
+          to its allowed amount, checks how much of your deductible is left,
+          decides what it owes, and sends both of you the result. You get it as
+          an explanation of benefits. CMS's guide to
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits">reading an explanation of benefits</a>
+          stresses that this document is not a bill. It shows the provider's
+          charges, the allowed charges, what the plan paid and the patient
+          balance. Only after the provider receives that same answer does it
+          bill you for the balance, which is why the statement often arrives a
+          month or more after the appointment.
+        </p>
+        <p>
+          That timing also explains a common surprise early in the year. If you
+          had care in December and January, the December claim may have been
+          paid in full because last year's deductible was met, while the January
+          claim lands on a fresh deductible. Under the HealthCare.gov definition
+          of a
+          <a class="inline" href="https://www.healthcare.gov/glossary/plan-year/">plan year</a>,
+          an employer plan's year does not have to match the calendar, so the
+          reset can land in July or October rather than January. Your plan
+          documents or your employer can tell you the date.
+        </p>
+        <p>
+          How common is this situation? In KFF's
+          <a class="inline" href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">2026 Employer Health Benefits Survey</a>,
+          88 percent of covered workers with single coverage are in a plan with a
+          general annual deductible, the average deductible among them is
+          $1,955, and 38 percent of covered workers are in a plan with a
+          deductible of $2,000 or more. Workers at smaller firms carry more of
+          this: 55 percent of covered workers at firms with 10 to 199 workers
+          face a deductible of $2,000 or more, against 33 percent at larger
+          firms. A bill that says deductible not met is, for most insured
+          adults, a normal part of the first months of a plan year.
+        </p>
+
+        <h2 id="check-deductible-not-met-bill">How to check a deductible not met bill against your explanation of benefits</h2>
+        <p>
+          Before you pay, line the provider's statement up against the
+          explanation of benefits for the same date of service. CMS's
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits">explanation of benefits guide</a>
+          gives the one rule that settles most questions: your bill should not
+          be higher than the patient balance on the explanation of benefits,
+          and if it is, talk to the provider. Our guide to
+          <a class="inline" href="/guides/what-is-an-eob/">what an EOB is and how to read one</a>
+          goes column by column. For a deductible not met claim, these are the
+          checks that matter.
+        </p>
+        <ul class="flags">
+          <li>
+            <span class="flag-name">The bill equals the allowed amount</span>
+            On a deductible not met claim the patient balance should equal the
+            allowed amount, not the provider's charge. If the bill matches the
+            provider's full charge rather than the smaller allowed figure, the
+            office is charging you the list price it agreed not to charge.
+          </li>
+          <li>
+            <span class="flag-name">The remark code says deductible</span>
+            The explanation of benefits carries a short remark code for each
+            line explaining why the plan paid what it paid. A deductible code
+            is a cost sharing message. A code about medical necessity, a missing
+            authorization or an out of network provider is a denial, not a
+            deductible, and should be appealed rather than paid.
+          </li>
+          <li>
+            <span class="flag-name">The deductible applied matches your plan</span>
+            Find the year to date deductible figure on the explanation of
+            benefits or in your plan's online account. If the plan shows you
+            have already met the deductible, or the amount applied on this claim
+            pushes the total past your plan's deductible, part of the balance
+            belongs to the plan.
+          </li>
+          <li>
+            <span class="flag-name">The provider was in network</span>
+            A claim processed as out of network can carry a separate, higher
+            deductible. If you chose an in network office, the claim should
+            have been priced against the in network deductible.
+          </li>
+          <li>
+            <span class="flag-name">Nothing is billed twice</span>
+            A payment you made at the front desk should appear as a credit on
+            the statement. A deductible not met bill that ignores a copay or
+            deposit you already paid is asking for the same money twice.
+          </li>
+          <li>
+            <span class="flag-name">Each line is a service you received</span>
+            Because the plan paid nothing, every line of the claim became your
+            cost. Ask for an itemized statement and confirm each code matches
+            what happened at the visit.
+          </li>
+        </ul>
+        <p>
+          The last check is the one people skip. When the plan pays most of a
+          claim, a wrong code costs you a few dollars. When the whole claim is
+          applied to your deductible, a wrong code costs you the whole line.
+          Our guide to requesting an
+          <a class="inline" href="/guides/itemized-hospital-bill/">itemized hospital bill</a>
+          explains how to get the line level detail, and the pillar on
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a>
+          covers what to do with an error once you find one.
+        </p>
+
+        <h2 id="what-counts-toward-deductible">What counts toward the deductible and what does not</h2>
+        <p>
+          The deductible is measured in allowed amounts for covered, in network
+          services. Several kinds of spending feel like they should count and
+          do not, and they are the usual reason a plan's running total looks
+          lower than the money you remember paying.
+        </p>
+        <ul>
+          <li>
+            <strong>Premiums never count.</strong> The HealthCare.gov
+            <a class="inline" href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">out of pocket maximum entry</a>
+            lists monthly premiums first among the costs that do not count
+            toward your limit, and the same is true of the deductible.
+          </li>
+          <li>
+            <strong>Charges above the allowed amount do not count.</strong> If an
+            out of network provider bills more than the plan's allowed amount,
+            the
+            <a class="inline" href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">same entry</a>
+            says the excess does not count toward your limit. You paid it, but
+            the plan does not credit it.
+          </li>
+          <li>
+            <strong>Out of network spending may sit on a separate meter.</strong>
+            Under
+            <a class="inline" href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-156/subpart-C/section-156.130">45 CFR 156.130</a>,
+            a plan that uses a network is not required to count cost sharing
+            paid for out of network benefits toward the annual limit at all.
+            Many plans keep a separate out of network deductible that is higher
+            than the in network one, so a bill from an out of network provider
+            can say deductible not met even when your in network deductible is
+            finished. Our guide to the
+            <a class="inline" href="/guides/out-of-network-bill/">out of network bill</a>
+            covers that case.
+          </li>
+          <li>
+            <strong>Services the plan does not cover do not count.</strong> A
+            service excluded from your plan is not applied to the deductible
+            because the plan never processed it as covered care. On the
+            explanation of benefits it appears as a denial, not as a deductible
+            line.
+          </li>
+          <li>
+            <strong>Copays usually count toward the out of pocket maximum, and
+            plan rules decide whether they count toward the deductible.</strong>
+            Plans differ here, and the summary of benefits and coverage says
+            which way yours works. The question comes up most often after an
+            office visit that produced a copay and then a bill, which our guide
+            to the
+            <a class="inline" href="/guides/copay-vs-bill-after-visit/">copay versus the bill after a visit</a>
+            takes apart.
+          </li>
+        </ul>
+        <p>
+          One category runs the other way. Under the No Surprises Act, when you
+          get emergency care or are treated by an out of network clinician at an
+          in network facility, the plan must apply in network cost sharing and
+          must count what you pay toward your in network deductible and in
+          network out of pocket maximum. The rule for emergency services is at
+          <a class="inline" href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-B/section-149.110">45 CFR 149.110</a>
+          and the rule for out of network clinicians at in network facilities is
+          at
+          <a class="inline" href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-B/section-149.120">45 CFR 149.120</a>.
+          A deductible not met bill from one of those encounters that was priced
+          against an out of network deductible was processed wrong.
+        </p>
+
+        <h2 id="family-deductible">Family deductibles: aggregate versus per person</h2>
+        <p>
+          If you have family coverage, "deductible not met" can be true for one
+          family member and false for another, and the structure of the family
+          deductible decides which. KFF's
+          <a class="inline" href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">2026 survey</a>
+          describes the two designs. Under an aggregate family deductible, the
+          spending of every family member counts against one family amount, and
+          nobody's care is covered until the whole family figure is met. Under a
+          separate per person family deductible, each family member has an
+          individual amount, and that person's care is covered once he or she
+          meets it. Many per person plans also treat the deductible as met for
+          everyone once a set number of family members, most commonly two, have
+          each met theirs.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              How employer plans structure the family deductible in 2026, among
+              covered workers enrolled in family coverage, and the average
+              deductible under each design.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Plan type</th>
+                <th scope="col">Share with an aggregate family deductible</th>
+                <th scope="col">Average aggregate family deductible</th>
+                <th scope="col">Share with a separate per person deductible</th>
+                <th scope="col">Average per person deductible</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HMO</td>
+                <td class="num">42 percent</td>
+                <td class="num">$3,207</td>
+                <td class="num">10 percent</td>
+                <td class="num">Not reported</td>
+              </tr>
+              <tr>
+                <td>PPO</td>
+                <td class="num">56 percent</td>
+                <td class="num">$3,320</td>
+                <td class="num">36 percent</td>
+                <td class="num">$1,693</td>
+              </tr>
+              <tr>
+                <td>POS</td>
+                <td class="num">55 percent</td>
+                <td class="num">$3,875</td>
+                <td class="num">21 percent</td>
+                <td class="num">Not reported</td>
+              </tr>
+              <tr>
+                <td>HSA qualified plan</td>
+                <td class="num">72 percent</td>
+                <td class="num">$5,380</td>
+                <td class="num">28 percent</td>
+                <td class="num">$4,614</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Source: KFF,
+          <a class="inline" href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">2026 Employer Health Benefits Survey</a>,
+          Section 7, Figures 7.17 and 7.18. The remaining share in each row is
+          workers in plans with no general annual deductible for family
+          coverage, which KFF puts at 49 percent of HMO enrollees, 8 percent of
+          PPO enrollees and 23 percent of POS enrollees.
+        </p>
+        <p>
+          The practical consequence is this. Under an aggregate design, a child's
+          first visit can arrive as a deductible not met bill even though the
+          child has never used the plan before, because the family total, not
+          the child's, is what has to be reached. Under a per person design,
+          the parent who had surgery in March may be fully covered by June while
+          the child's first visit of the year is still applied to the child's
+          own deductible. Neither is an error. The error is a plan that applies
+          the wrong design to a claim, which you can check by comparing the year
+          to date figures for each family member in your online account.
+        </p>
+        <p>
+          High deductible plans paired with a health savings account have a
+          federal floor on this. IRS
+          <a class="inline" href="https://www.irs.gov/pub/irs-pdf/p969.pdf">Publication 969</a>
+          explains that a family plan may carry both a family deductible and
+          individual deductibles, so that meeting the individual amount for one
+          member means that member does not have to meet the higher family
+          amount, but if either the family deductible or any individual's
+          deductible is below the minimum annual deductible for family
+          coverage, the plan does not qualify as a high deductible health plan.
+          For 2026 that family minimum is $3,400, set in the IRS
+          <a class="inline" href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf">revenue procedure</a>
+          for the year. That is why the per person deductible in an HSA
+          qualified plan is so much larger than in a PPO: the law does not let
+          it be small.
+        </p>
+
+        <h2 id="services-deductible-does-not-apply">Services the deductible does not apply to</h2>
+        <p>
+          A deductible not met message is only right if the deductible applies
+          to the service in question. For a meaningful set of services it does
+          not, and a bill for one of them deserves a call to the plan rather
+          than a payment.
+        </p>
+        <p>
+          <strong>Preventive care.</strong> Under
+          <a class="inline" href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-147/section-147.130">45 CFR 147.130</a>,
+          non grandfathered plans must cover recommended preventive services and
+          may not impose any cost sharing for them, and the rule names the
+          deductible along with copayments and coinsurance. HealthCare.gov's
+          <a class="inline" href="https://www.healthcare.gov/coverage/preventive-care-benefits/">preventive care page</a>
+          adds the condition people miss: the service generally has to come
+          from an in network provider, and a visit that starts as a screening
+          and turns into treatment of a problem can be billed as both. A
+          deductible not met bill for an annual physical, a recommended
+          screening or a routine vaccine from an in network provider is worth
+          questioning line by line.
+        </p>
+        <p>
+          <strong>Office visits and prescriptions in many plans.</strong> The
+          <a class="inline" href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">KFF survey</a>
+          finds that among covered workers with a general annual deductible,
+          80 percent in HMOs, 80 percent in PPOs and 58 percent in POS plans are
+          in plans where the deductible does not have to be met before primary
+          care office visits are covered, and 92 percent in HMOs, 82 percent in
+          PPOs and 78 percent in POS plans are in plans where it does not have
+          to be met before prescription drugs are covered. HSA qualified plans
+          are excluded from those figures because different rules apply to
+          them. If your PPO charges a flat copay for primary care, a deductible
+          not met bill for a plain office visit is a reason to read the summary
+          of benefits and call the plan.
+        </p>
+        <p>
+          <strong>Telehealth in a high deductible plan.</strong> IRS
+          <a class="inline" href="https://www.irs.gov/pub/irs-pdf/p969.pdf">Publication 969</a>
+          notes that a federal law enacted in July 2025 lets a high deductible
+          plan cover telehealth and other remote care before the deductible
+          without losing its status, for plan years beginning after 2024. The
+          same publication lists the preventive care a high deductible plan may
+          cover before the deductible, including periodic health evaluations,
+          routine prenatal and well child care, immunizations and a long list of
+          screenings. Whether your plan uses that permission is up to the plan,
+          so check the plan documents before assuming.
+        </p>
+
+        <h2 id="deductible-not-met-wrong">When the plan says deductible not met and it is wrong</h2>
+        <p>
+          Insurers track your deductible in a running total that is only as
+          good as the claims feeding it. Several ordinary mistakes make the
+          total too low, and each one turns a bill the plan should have paid
+          into a deductible not met bill addressed to you.
+        </p>
+        <ul>
+          <li>
+            <strong>A claim from earlier in the year has not posted.</strong> If
+            a January claim is still pending or was never filed, the March
+            claim is measured against a deductible that looks untouched. Ask
+            the plan for a claims history and look for the gap.
+          </li>
+          <li>
+            <strong>An in network provider was processed as out of network.</strong>
+            A wrong tax identification number or a new office location can send
+            a claim down the out of network path and its separate deductible.
+            The fix is a corrected claim from the provider, not a payment from
+            you.
+          </li>
+          <li>
+            <strong>You changed plans or employers mid year.</strong> A new plan
+            starts a new deductible. Some employers arrange credit for the
+            deductible you met under the old plan when they switch carriers,
+            but it is a plan feature and not a right, so ask human resources
+            whether yours did.
+          </li>
+          <li>
+            <strong>The plan applied the family amount instead of the individual
+            one.</strong> On a per person design, a member who has met the
+            individual deductible should not be told the family deductible is
+            unmet.
+          </li>
+          <li>
+            <strong>A No Surprises Act encounter was priced out of network.</strong>
+            Emergency care and out of network clinicians at in network
+            facilities must be processed with in network cost sharing, as
+            covered above.
+          </li>
+          <li>
+            <strong>The service was preventive.</strong> A screening coded as a
+            diagnostic visit draws the deductible that preventive care is
+            exempt from.
+          </li>
+        </ul>
+        <p>
+          Correcting any of these starts with the plan, not the provider.
+          HealthCare.gov's
+          <a class="inline" href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/">internal appeals page</a>
+          explains that you can write to the insurer with your name, claim
+          number and member ID, attach the supporting documents, and that you
+          must file within 180 days of receiving notice of the decision. The
+          same page notes that your state's Consumer Assistance Program can file
+          the appeal for you. Ask the provider to hold the bill while the plan
+          reprocesses the claim, and get the name of the person who agreed.
+        </p>
+
+        <h2 id="deductible-not-met-cannot-pay">What to do when the deductible not met bill is correct but you cannot pay it</h2>
+        <p>
+          If the checks above come back clean, the bill is cost sharing you
+          agreed to when you picked the plan, and the plan will not pay it. That
+          does not leave you without options, and the order matters.
+        </p>
+        <p>
+          <strong>Ask the hospital about financial assistance even though you are
+          insured.</strong> IRS rules under
+          <a class="inline" href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4">section 501(r)(4)</a>
+          require a nonprofit hospital to keep a written financial assistance
+          policy that applies to all emergency and other medically necessary
+          care it provides. Nothing in that requirement limits the policy to
+          the uninsured, and many hospital policies discount the deductible and
+          coinsurance of insured patients below an income line. Our guides to
+          the
+          <a class="inline" href="/guides/charity-care-application/">charity care application</a>
+          and to
+          <a class="inline" href="/guides/charity-care-income-limits/">charity care income limits</a>
+          explain how to apply and where the lines usually sit.
+        </p>
+        <p>
+          <strong>Ask for a payment plan before the bill ages.</strong> The
+          CFPB's advice on
+          <a class="inline" href="https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-a-medical-bill-en-2125/">what to do if you cannot pay a medical bill</a>
+          is to confirm you owe it, check that your insurance was applied
+          correctly, look for financial assistance, and then ask about payment
+          plans or other options before the debt becomes harder to manage. Our
+          guide to the
+          <a class="inline" href="/guides/hospital-bill-payment-plan/">hospital bill payment plan</a>
+          covers the terms to ask for and the states that cap the monthly
+          amount and the interest.
+        </p>
+        <p>
+          <strong>Use the account built for this.</strong> If you are in an HSA
+          qualified plan, the health savings account exists to pay the
+          deductible with pretax money. HealthCare.gov's page on
+          <a class="inline" href="https://www.healthcare.gov/high-deductible-health-plan/">HSA eligible plans</a>
+          describes the account as a way to pay the deductible, copayments and
+          coinsurance, though not the premium. A flexible spending account
+          through your employer serves the same purpose for other plan types.
+        </p>
+        <p>
+          <strong>Negotiate the allowed amount if it is high.</strong> Because
+          the plan paid nothing, the provider's billing office is the only
+          party you need to persuade. Offices that would never adjust an
+          insurer's payment often discount a patient balance for prompt
+          payment. Our guide to
+          <a class="inline" href="/guides/hospital-bill-too-high/">a hospital bill that is too high</a>
+          includes the figures to bring to that conversation.
+        </p>
+
+        <h2 id="medicare-deductible">Deductible not met on a Medicare bill</h2>
+        <p>
+          Original Medicare has two deductibles that behave differently, and a
+          Medicare Summary Notice that says the deductible was applied is read
+          the same way as a private explanation of benefits. Medicare.gov's
+          <a class="inline" href="https://www.medicare.gov/basics/costs/medicare-costs">costs page</a>
+          explains that the Part B deductible is yearly, $283 in 2026 and $292
+          in 2027, paid once each year before Medicare starts to pay, after
+          which you usually owe 20 percent of the Medicare approved amount for
+          each covered service.
+        </p>
+        <p>
+          Part A works per benefit period rather than per year. The same
+          <a class="inline" href="https://www.medicare.gov/basics/costs/medicare-costs">Medicare.gov page</a>
+          states the inpatient hospital deductible as $1,736 in 2026 and $1,776
+          in 2027 for each benefit period, that you pay it each time you start a
+          new benefit period, and that there is no limit to the number of
+          benefit periods you can have in a year, so you may pay it more than
+          once. A second hospital admission later in the same year can
+          therefore carry a deductible not met line that is correct, where the
+          same pattern on a private plan would be a mistake. A Medigap policy
+          or a Medicare Advantage plan may change what you owe, so check the
+          plan's own notice.
+        </p>
+
+        <h2 id="deductible-not-met-steps">Step by step: what to do with a deductible not met bill</h2>
+        <ol>
+          <li>
+            Find the explanation of benefits for the same date of service and
+            confirm the remark code is a deductible message, not a denial.
+          </li>
+          <li>
+            Confirm the bill equals the patient balance on the explanation of
+            benefits and does not exceed the allowed amount.
+          </li>
+          <li>
+            Check the year to date deductible figure in your plan account
+            against your plan's deductible, for you and, on a family plan, for
+            each member.
+          </li>
+          <li>
+            Confirm the provider was processed as in network, and that the
+            encounter was not emergency care or an out of network clinician at
+            an in network facility.
+          </li>
+          <li>
+            Ask whether the service was preventive or, in a plan with a copay
+            for office visits, a plain office visit that should not have drawn
+            the deductible.
+          </li>
+          <li>
+            Request an itemized statement and confirm each line is a service you
+            received.
+          </li>
+          <li>
+            If any check fails, call the plan, ask for the claim to be
+            reprocessed, and put the request in writing within the appeal
+            window. Ask the provider to hold the account meanwhile.
+          </li>
+          <li>
+            If every check passes, apply for the hospital's financial
+            assistance, then ask for a payment plan or a prompt pay discount,
+            and pay from a health savings or flexible spending account if you
+            have one.
+          </li>
+        </ol>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>What does deductible not met mean on a medical bill?</summary>
+          <p>
+            It means your health plan received the claim, accepted the service as covered, repriced it to the plan's allowed amount, and paid nothing because you had not yet paid your full deductible for the plan year. The allowed amount was assigned to you as your cost, and the amount you pay counts toward the deductible so later claims in the same year are covered.
+          </p>
+        </details>
+        <details>
+          <summary>Do I have to pay the full bill if my deductible is not met?</summary>
+          <p>
+            You owe the plan's allowed amount for the service, not the provider's full charge, as long as the provider is in network. Compare the bill to the patient balance on your explanation of benefits. If the bill is higher than that balance, the provider is overcharging and you should call the billing office before paying.
+          </p>
+        </details>
+        <details>
+          <summary>Is deductible not met the same as a denied claim?</summary>
+          <p>
+            No. A denied claim means the plan decided not to cover the service, and the remedy is an appeal. A deductible not met claim means the plan covered the service but applied the cost to your deductible. Both show the plan paying zero, so read the remark code on the explanation of benefits to tell them apart.
+          </p>
+        </details>
+        <details>
+          <summary>Why did I get a deductible not met bill if I already paid a copay?</summary>
+          <p>
+            In many plans the deductible does not apply to a plain office visit, but it does apply to lab work, imaging, procedures and other services billed alongside the visit, and in high deductible plans it applies to the visit itself. The copay you paid should appear as a credit on the statement. If it does not, you are being asked to pay the same money twice.
+          </p>
+        </details>
+        <details>
+          <summary>Does the deductible reset every year?</summary>
+          <p>
+            Yes. The deductible starts over at the beginning of each plan year. For many employer plans that is January 1, but a plan year does not have to match the calendar year, so the reset can fall in another month. Your plan documents or your employer can tell you the date.
+          </p>
+        </details>
+        <details>
+          <summary>Do premiums or copays count toward my deductible?</summary>
+          <p>
+            Premiums never count toward the deductible or the out of pocket maximum. Whether copays count toward the deductible depends on the plan, and the summary of benefits and coverage says which way yours works. Copays generally do count toward the out of pocket maximum.
+          </p>
+        </details>
+        <details>
+          <summary>Can a bill say deductible not met when I already met my deductible?</summary>
+          <p>
+            Yes, and it is usually a processing problem. Common causes are an earlier claim that has not posted, an in network provider processed as out of network against a separate deductible, a family plan applying the family amount to a member who met the individual one, or a change of plans during the year. Ask the plan to reprocess the claim and file a written appeal if it refuses.
+          </p>
+        </details>
+        <details>
+          <summary>Does the deductible apply to preventive care?</summary>
+          <p>
+            Not for recommended preventive services from an in network provider under a non grandfathered plan. Federal rules bar any cost sharing, including the deductible, for those services. A screening that turns into diagnosis or treatment during the same visit can be billed in part as a regular visit, which is the usual reason a preventive visit draws a deductible charge.
+          </p>
+        </details>
+        <details>
+          <summary>What if I cannot afford to pay my deductible?</summary>
+          <p>
+            Apply for the hospital's financial assistance program, which nonprofit hospitals must offer for emergency and medically necessary care and which often covers insured patients' deductibles below an income line. Then ask the provider for a payment plan or a prompt pay discount, and use a health savings or flexible spending account if you have one. Do not ignore the bill, since an unpaid balance can be sent to collections.
+          </p>
+        </details>
+        <details>
+          <summary>How does a Medicare deductible not met bill work?</summary>
+          <p>
+            Original Medicare has a yearly Part B deductible you pay once per year and a Part A hospital deductible you pay for each benefit period, which can happen more than once in a year. A Medicare Summary Notice that applies the Part B deductible early in the year, or the Part A deductible on a second admission after a gap in care, is working as designed.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Check a deductible not met bill before you pay it</h2>
+            <p>Upload the bill and the explanation of benefits, and MedAdvocate compares the two line by line, flags a balance above the allowed amount, a service that should not have drawn the deductible, and any duplicate, and drafts the call or letter to fix it. One flat price, no percentage of your savings.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=deductible-not-met-bill"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=deductible-not-met-bill"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">Know what you really owe</h2>
+          <p>A bill that says deductible not met is only right if the math behind it is. MedAdvocate reads the claim the way a billing specialist would, shows you where the allowed amount, the deductible applied and the provider's charge disagree, and tells you what to say to the plan and the office. Flat price, no surprises.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=deductible-not-met-bill"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=deductible-not-met-bill"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Deductible Not Met Bill: What It Means and How to Check It",
+        "description": "A deductible not met bill means your plan accepted the claim but paid nothing because you had not reached your deductible.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/deductible-not-met-bill/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does deductible not met mean on a medical bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It means your health plan received the claim, accepted the service as covered, repriced it to the plan's allowed amount, and paid nothing because you had not yet paid your full deductible for the plan year. The allowed amount was assigned to you as your cost, and the amount you pay counts toward the deductible so later claims in the same year are covered."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to pay the full bill if my deductible is not met?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You owe the plan's allowed amount for the service, not the provider's full charge, as long as the provider is in network. Compare the bill to the patient balance on your explanation of benefits. If the bill is higher than that balance, the provider is overcharging and you should call the billing office before paying."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is deductible not met the same as a denied claim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A denied claim means the plan decided not to cover the service, and the remedy is an appeal. A deductible not met claim means the plan covered the service but applied the cost to your deductible. Both show the plan paying zero, so read the remark code on the explanation of benefits to tell them apart."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did I get a deductible not met bill if I already paid a copay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In many plans the deductible does not apply to a plain office visit, but it does apply to lab work, imaging, procedures and other services billed alongside the visit, and in high deductible plans it applies to the visit itself. The copay you paid should appear as a credit on the statement. If it does not, you are being asked to pay the same money twice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the deductible reset every year?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The deductible starts over at the beginning of each plan year. For many employer plans that is January 1, but a plan year does not have to match the calendar year, so the reset can fall in another month. Your plan documents or your employer can tell you the date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do premiums or copays count toward my deductible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Premiums never count toward the deductible or the out of pocket maximum. Whether copays count toward the deductible depends on the plan, and the summary of benefits and coverage says which way yours works. Copays generally do count toward the out of pocket maximum."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a bill say deductible not met when I already met my deductible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and it is usually a processing problem. Common causes are an earlier claim that has not posted, an in network provider processed as out of network against a separate deductible, a family plan applying the family amount to a member who met the individual one, or a change of plans during the year. Ask the plan to reprocess the claim and file a written appeal if it refuses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the deductible apply to preventive care?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not for recommended preventive services from an in network provider under a non grandfathered plan. Federal rules bar any cost sharing, including the deductible, for those services. A screening that turns into diagnosis or treatment during the same visit can be billed in part as a regular visit, which is the usual reason a preventive visit draws a deductible charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I cannot afford to pay my deductible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Apply for the hospital's financial assistance program, which nonprofit hospitals must offer for emergency and medically necessary care and which often covers insured patients' deductibles below an income line. Then ask the provider for a payment plan or a prompt pay discount, and use a health savings or flexible spending account if you have one. Do not ignore the bill, since an unpaid balance can be sent to collections."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does a Medicare deductible not met bill work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Original Medicare has a yearly Part B deductible you pay once per year and a Part A hospital deductible you pay for each benefit period, which can happen more than once in a year. A Medicare Summary Notice that applies the Part B deductible early in the year, or the Part A deductible on a second admission after a gap in care, is working as designed."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
