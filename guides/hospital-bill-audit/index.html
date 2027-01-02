@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Bill Audit: How to Check Your Bill Line by Line</title>
+    <meta
+      name="description"
+      content="A hospital bill audit compares the itemized bill with your medical records and your explanation of benefits line by line. Here is how to do one yourself, the errors it finds most often, and what to do when you find one."
+    />
+    <meta name="theme-color" content="#153B62" />
+    <link
+      rel="canonical"
+      href="https://www.medadvocate.net/guides/hospital-bill-audit/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Hospital Bill Audit: How to Check Your Bill Line by Line"
+    />
+    <meta
+      property="og:description"
+      content="A hospital bill audit compares the itemized bill with your medical records and your explanation of benefits line by line. Here is how to do one yourself, the errors it finds most often, and what to do when you find one."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://www.medadvocate.net/guides/hospital-bill-audit/"
+    />
+    <meta
+      property="og:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="MedAdvocate" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Hospital Bill Audit: How to Check Your Bill Line by Line"
+    />
+    <meta
+      name="twitter:description"
+      content="A hospital bill audit compares the itemized bill with your medical records and your explanation of benefits line by line. Here is how to do one yourself, the errors it finds most often, and what to do when you find one."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.medadvocate.net/assets/og-image.png"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    />
+
+    <link rel="stylesheet" href="/assets/guide.css" />
+    <style>
+      /* Data tables and the updated stamp. Scoped to this guide because no
+         other guide uses a table yet; move to guide.css when a second one does. */
+      .updated {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--ink-soft);
+        margin: 0 0 18px;
+      }
+      .data-table-wrap {
+        overflow-x: auto;
+        margin: 22px 0 8px;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border: 1px solid var(--rule);
+        font-family: var(--font-sans);
+        font-size: 15px;
+      }
+      .data-table caption {
+        caption-side: top;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--ink-soft);
+        padding: 0 0 10px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule);
+        text-align: left;
+        vertical-align: top;
+      }
+      .data-table thead th {
+        background: var(--bg-deep);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .data-table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .data-table td.num {
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .table-source {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--ink-soft);
+        margin: 0 0 26px;
+      }
+      @media (max-width: 600px) {
+        .data-table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER (reused from index.html; links point back to home)
+    ============================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="MedAdvocate home">
+          <img
+            class="brand-logo"
+            src="/assets/logo-horizontal-darkblue.svg"
+            width="187"
+            height="28"
+            alt="MedAdvocate"
+          />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/#problem">The problem</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <svg
+            class="icon-open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            class="icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="/#problem">The problem</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <main id="main">
+      <div class="guide-hero">
+        <div class="wrap">
+          <p class="eyebrow">MedAdvocate Guide</p>
+        </div>
+      </div>
+
+      <article class="article wrap">
+        <h1>Hospital Bill Audit: How to Check Your Bill Line by Line</h1>
+        <p class="updated">Updated January 2027</p>
+        <p class="lede">To audit a hospital bill, get the fully itemized statement, your insurer's explanation of benefits and your medical records, then check every line for four things: that it happened, that the quantity and code match the record, that it was billed only once, and that the price and your share match what the insurer allowed. The Centers for Medicare and Medicaid Services <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">tells patients to do exactly this</a>: ask for a detailed bill, compare it with the explanation of benefits, compare it with your records, look for double billing and look up the billing codes. You have a federal right to the records, the hospital's price list is posted online by law, and a line you cannot match to your record is one you can dispute. This guide walks through the audit step by step, the errors it finds most often, and what to do with the results.</p>
+
+        <h2 id="what-it-is">What a hospital bill audit is</h2>
+        <p>
+          A hospital bill audit is a line by line comparison of what the hospital
+          charged against what actually happened to you. Hospitals audit their
+          own claims, insurers audit the claims they pay, and federal auditors
+          audit hospitals on behalf of Medicare. A patient audit uses the same
+          method with three documents: the itemized bill, the explanation of
+          benefits from your insurer, and your medical records. The Centers for
+          Medicare and Medicaid Services
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">lays out the same steps for patients</a>:
+          ask for a detailed bill, check it against your explanation of benefits,
+          compare it to your medical records, look for double billing, and look
+          up the billing codes.
+        </p>
+        <p>
+          The professional audits show why the work is worth doing. In one
+          <a class="inline" href="https://oig.hhs.gov/reports/all/2026/saint-anthony-hospital-received-at-least-3-million-in-medicare-overpayments/">audit published in 2026</a>,
+          the Office of Inspector General at the Department of Health and Human
+          Services reviewed 100 inpatient claims from a single hospital and found
+          that 22 of them did not fully comply with Medicare billing rules,
+          resulting in net overpayments of $422,952 on those claims and an
+          estimated overpayment of at least $3 million across the two year
+          audit period. The report
+          notes that Medicare paid hospitals $182 billion in 2021, which was 46
+          percent of all its fee for service payments.
+        </p>
+        <p>
+          A
+          <a class="inline" href="https://oig.hhs.gov/reports-and-publications/all-reports-and-publications/medicare-improperly-paid-hospitals-an-estimated-79-million-for-enrollees-who-had-received-mechanical-ventilation/">second audit</a>
+          looked at inpatient claims that were coded for more than 96 hours of
+          mechanical ventilation. For 17 of the 250 sampled claims, hospitals had
+          used the wrong procedure or diagnosis code, which put the claim in the
+          wrong payment group, and the auditors estimated $79.4 million in
+          improper payments over the audit period. Hospitals attributed the
+          errors to miscounting hours and to clerical mistakes in picking codes.
+          Those are exactly the errors a patient can catch when the record says
+          one thing and the bill says another.
+        </p>
+        <p>
+          Across the whole program, CMS
+          <a class="inline" href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet">estimated</a>
+          that 6.55 percent of Medicare fee for service payments in fiscal year
+          2025, or $28.83 billion, were improper. CMS is careful to say that
+          improper payments are not a measure of fraud: they include
+          overpayments, underpayments, and payments where the paperwork was not
+          enough to tell. That is a fair description of what a patient audit
+          turns up too. Most findings are ordinary mistakes, and the hospital
+          will usually correct them once you point to the line and the record
+          that contradicts it.
+        </p>
+        <p>
+          If the audit turns up something you want corrected, the
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">guide to disputing a medical bill</a>
+          covers the letter, the timeline and the escalation path. This page is
+          about the audit itself: what to gather, what to compare, and what the
+          common errors look like on the page.
+        </p>
+
+        <h2 id="documents">The documents a hospital bill audit needs</h2>
+        <p>
+          The summary statement the hospital mails first is not enough to audit.
+          It usually shows a few department totals and a balance. MedlinePlus,
+          the National Library of Medicine's patient site,
+          <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">recommends asking for a more detailed bill</a>
+          with every charge described separately, and notes that physician fees
+          usually arrive on a separate bill from the hospital's facility charges.
+          You need both before the audit is complete.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              The documents a hospital bill audit compares, where each one comes
+              from, and what it settles.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Document</th>
+                <th scope="col">Where to get it</th>
+                <th scope="col">What it settles</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Itemized bill</td>
+                <td>The hospital's billing office, on request</td>
+                <td>Every charge, its code, its quantity and its price</td>
+              </tr>
+              <tr>
+                <td>Explanation of benefits</td>
+                <td>Your insurer's portal or mail</td>
+                <td>What the plan allowed, what it paid and what it says you owe</td>
+              </tr>
+              <tr>
+                <td>Medical records</td>
+                <td>The hospital's medical records or health information department</td>
+                <td>What was ordered, given, administered and for how long</td>
+              </tr>
+              <tr>
+                <td>Good faith estimate</td>
+                <td>Given to you before scheduled care if you were self pay or uninsured</td>
+                <td>Whether the final bill is far above the quoted price</td>
+              </tr>
+              <tr>
+                <td>Hospital price list</td>
+                <td>The hospital's website, under price transparency or standard charges</td>
+                <td>The cash price and negotiated rates for each service</td>
+              </tr>
+              <tr>
+                <td>Medicare Summary Notice</td>
+                <td>Mailed to people with Original Medicare</td>
+                <td>What Medicare was billed, what it approved and what you may owe</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: CMS on
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">the detailed bill, the explanation of benefits and medical records</a>;
+          CMS on
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill">the good faith estimate</a>
+          and on
+          <a class="inline" href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency/hospitals">hospital standard charges</a>;
+          Medicare.gov on the
+          <a class="inline" href="https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice">Medicare Summary Notice</a>.
+        </p>
+        <p>
+          <strong>The itemized bill.</strong> Ask the billing office for a fully
+          itemized statement with the billing code, the quantity and the price on
+          every line. The
+          <a class="inline" href="/guides/itemized-hospital-bill/">itemized hospital bill guide</a>
+          has the phone script and explains what to do if the hospital stalls.
+          For an inpatient or outpatient facility bill, the claim the hospital
+          sent your insurer is the
+          <a class="inline" href="/guides/ub-04-form/">UB-04 form</a>, and the
+          revenue codes on it group charges by department, which is useful when
+          a line on the itemized bill is not self explanatory.
+        </p>
+        <p>
+          <strong>The explanation of benefits.</strong> Your insurer's EOB is
+          the second column of the audit. CMS
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">tells patients to make sure the "your share" amount on the EOB matches the bill</a>,
+          and to contact the insurer if a claim looks like it was processed
+          wrong, since the insurer might be able to fix a billing error with the
+          provider directly. If you are not sure how to read the statement, the
+          <a class="inline" href="/guides/what-is-an-eob/">EOB guide</a> walks
+          through each column.
+        </p>
+        <p>
+          <strong>Your medical records.</strong> You have a federal right to
+          your records. The HIPAA Privacy Rule at
+          <a class="inline" href="https://www.govinfo.gov/content/pkg/CFR-2024-title45-vol2/pdf/CFR-2024-title45-vol2-sec164-524.pdf">45 CFR 164.524</a>
+          requires the hospital to act on a request for access within 30 days,
+          allows one extension of up to 30 more days if it tells you in writing
+          why and when, and limits any copy fee to a reasonable, cost based
+          charge covering labor, supplies and postage. Ask for the discharge
+          summary, the medication administration record, the nursing notes, the
+          operative report if you had a procedure, and the orders. Those are the
+          pages that say what was actually done.
+        </p>
+        <p>
+          <strong>If you have Original Medicare.</strong> The Medicare Summary
+          Notice
+          <a class="inline" href="https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice">is not a bill</a>;
+          it arrives every 6 months when you have used services and lists what
+          was billed to Medicare, what Medicare approved and what you may owe.
+          Medicare.gov says to compare it with your receipts and bills, to call
+          the provider's office if an item was denied so they can resubmit
+          correct information, and to follow the appeal directions on the last
+          page if you disagree with a decision. Hospitals must also give Medicare
+          patients who are kept for observation a
+          <a class="inline" href="https://www.cms.gov/medicare/medicare-general-information/bni/moon">Medicare Outpatient Observation Notice</a>
+          explaining that they are outpatients and not inpatients, which
+          matters for how the stay is billed.
+        </p>
+
+        <h2 id="how-to">How to audit a hospital bill line by line</h2>
+        <p>
+          Work in this order. Each step eliminates a category of error before
+          you move to the next, and the first three steps catch most of what a
+          patient audit finds.
+        </p>
+        <ol>
+          <li>
+            <strong>Check the header before the lines.</strong> Confirm your
+            name, date of birth, account number, dates of service, insurance
+            company and member ID. Experian
+            <a class="inline" href="https://www.experian.com/blogs/ask-experian/common-medical-bill-errors/">lists data entry mistakes</a>
+            such as a wrong insurance number or the wrong insurer on file as
+            clerical errors that can get a claim denied. A bill that is right in every line can still be wrong in
+            the header.
+          </li>
+          <li>
+            <strong>Check the dates and the room charges.</strong> MedlinePlus
+            <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">says to check that the dates match your stay</a>,
+            that charges start on the right day if you were admitted after
+            midnight, and that you were not charged the full daily room rate for
+            a morning discharge. Count the nights on the bill against the nights
+            you were there.
+          </li>
+          <li>
+            <strong>Tick every line against the record.</strong> Put the
+            itemized bill next to the medication administration record, the
+            nursing notes and the orders. For each line, find the entry that
+            shows it happened. CMS's rule for patients is simple:
+            <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">you should not get a bill for anything that is not documented in your records</a>.
+            Mark every line you cannot match.
+          </li>
+          <li>
+            <strong>Check quantities and decimal places.</strong> A quantity
+            column of 4 on a drug you got once, or a price with an extra zero, is
+            a data entry error rather than a coding question. MedlinePlus
+            <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">gives the example of 1,500 billed instead of 150</a>.
+            Compare doses on the bill with doses in the medication administration
+            record one by one.
+          </li>
+          <li>
+            <strong>Look for the same thing twice.</strong> Repeated lines on
+            the same date, a test charged by the hospital and again by an
+            outside lab, or a reading fee charged twice for one scan. CMS
+            <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">notes that double billing is especially common when more than one provider treated you</a>.
+            The
+            <a class="inline" href="/guides/duplicate-charges-hospital-bill/">duplicate charges guide</a>
+            shows what legitimate repeats look like so you do not flag a drug
+            that really was given three times.
+          </li>
+          <li>
+            <strong>Look up every code.</strong> Physician and outpatient
+            services carry CPT codes, which the American Medical Association
+            <a class="inline" href="https://www.ama-assn.org/practice-management/cpt/cpt-overview-and-code-approval">describes as five digit codes for medical services and procedures</a>.
+            Supplies, drugs, ambulance transport and equipment carry HCPCS Level
+            II codes, which CMS
+            <a class="inline" href="https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system">describes as a letter followed by four digits</a>.
+            Search each code with the words "medical billing code" and read the
+            description. If the description is a longer visit, a more complex
+            procedure or a higher level of care than you received, that is the
+            pattern the
+            <a class="inline" href="/guides/upcoding/">upcoding guide</a>
+            explains how to challenge.
+          </li>
+          <li>
+            <strong>Watch for unbundling.</strong> Some procedures have a single
+            code that already includes the routine steps around them, and
+            billing those steps separately raises the total. CMS maintains the
+            <a class="inline" href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits">National Correct Coding Initiative</a>
+            for exactly this reason: its procedure to procedure edits exist to
+            prevent improper payment when incorrect code combinations are
+            reported, and its medically unlikely edits flag implausible units of
+            service. You do not need to master the edit tables. If a procedure
+            line is surrounded by several small companion charges on the same
+            date, ask the billing office whether they are separately billable.
+          </li>
+          <li>
+            <strong>Question routine supplies and pharmacy lines.</strong>
+            MedlinePlus
+            <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">says to question charges for gloves, gowns or sheets</a>,
+            which should be part of the hospital's general costs, to check that
+            you were not charged for medicines you brought from home, and to make
+            sure a prescribed generic was not billed as the brand name version.
+          </li>
+          <li>
+            <strong>Remove anything cancelled or refused.</strong> Tests that
+            were ordered and then cancelled, procedures that did not happen and
+            medicines you declined can stay on the bill because the order was
+            entered before the cancellation. Both
+            <a class="inline" href="https://www.experian.com/blogs/ask-experian/common-medical-bill-errors/">Experian</a>
+            and MedlinePlus list this as a standard check. The orders and the
+            nursing notes will show the cancellation.
+          </li>
+          <li>
+            <strong>Check the status and the facility fee.</strong> An
+            observation stay and an inpatient admission are billed differently,
+            and a hospital owned clinic can add a
+            <a class="inline" href="/guides/facility-fee/">facility fee</a>
+            on top of the doctor's charge. Confirm which status the record
+            shows, and that any facility fee belongs to a place where one can be
+            charged. The
+            <a class="inline" href="/guides/facility-vs-non-facility/">facility vs non facility guide</a>
+            explains the difference.
+          </li>
+          <li>
+            <strong>Reconcile the bill to the explanation of benefits.</strong>
+            The allowed amount, the plan payment and the patient share on the
+            EOB should tie to the bill. If the hospital is billing you more than
+            the EOB says you owe, the gap is either a claim the hospital never
+            sent, a claim that was denied, or a balance bill. KFF's survey of
+            insured adults
+            <a class="inline" href="https://www.kff.org/health-costs/kff-survey-of-consumer-experiences-with-health-insurance/">found that 27 percent</a>
+            had a time in the past year when their insurer paid less than they
+            expected for a bill, and 18 percent had a time when the insurer paid
+            nothing for care they thought was covered. The
+            <a class="inline" href="/guides/denied-claim-vs-billing-error/">denied claim vs billing error guide</a>
+            shows how to tell which one you are looking at.
+          </li>
+          <li>
+            <strong>Check for a banned balance bill.</strong> If an out of
+            network doctor treated you at an in network hospital, or you were
+            seen in an emergency, the
+            <a class="inline" href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills">No Surprises Act</a>
+            bans most of those balance bills and limits your cost sharing to the
+            in network amount. Any line from an anesthesiologist, radiologist,
+            pathologist or assistant surgeon you did not choose deserves this
+            check. The
+            <a class="inline" href="/guides/out-of-network-bill/">out of network bill guide</a>
+            covers the exceptions.
+          </li>
+          <li>
+            <strong>Check the price.</strong> Once the lines are right, check
+            whether the prices are. Every hospital must post its standard charges
+            online, and CMS
+            <a class="inline" href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency/hospitals">requires</a>
+            both a machine readable file with gross charges, discounted cash
+            prices and payer specific negotiated rates for every item and
+            service, and a consumer friendly display of at least 300 shoppable
+            services. Compare your lines to the cash price and to your own
+            plan's negotiated rate. If you were uninsured or self pay and the
+            bill is at least $400 above your good faith estimate, CMS
+            <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill">runs a dispute process</a>
+            you can start within 120 calendar days of the bill for a $25 fee
+            that comes off what you owe if you win. The
+            <a class="inline" href="/guides/cash-price-vs-insurance-price-hospital/">cash price vs insurance price guide</a>
+            and the
+            <a class="inline" href="/guides/medical-bill-more-than-estimate/">bill higher than the estimate guide</a>
+            go deeper on both checks.
+          </li>
+        </ol>
+        <div class="note">
+          <div class="note-head">
+            <svg
+              class="note-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.2845 1.66669L11.3756 1.6732C11.5843 1.70187 11.7692 1.82792 11.8711 2.0163C11.9875 2.23171 11.9766 2.49372 11.8424 2.69859L9.89972 5.66669H12.666C12.9304 5.66669 13.1696 5.82313 13.276 6.06512C13.3824 6.30709 13.3361 6.58902 13.1575 6.78387L5.8242 14.7839C5.61321 15.0141 5.27058 15.0666 4.99998 14.9108C4.72953 14.755 4.60359 14.4327 4.6966 14.1348L6.09308 9.66669H3.33266C3.10161 9.66669 2.88708 9.54682 2.76561 9.35028C2.64422 9.15376 2.63301 8.90845 2.73631 8.70184L6.06964 2.03518L6.11717 1.95445C6.24046 1.7758 6.44503 1.66669 6.666 1.66669H11.2845Z"
+                fill="#FC761F"
+              />
+            </svg>
+            <span class="note-title">Good to know</span>
+          </div>
+          <p class="note-body">
+            Keep a log as you go. MedlinePlus
+            <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">suggests recording the date and time of every call</a>,
+            the name of the person you spoke to and what you were told. The
+            audit worksheet, the marked up bill and that log are the file you
+            will attach to a written dispute. This page is general information
+            and is not legal advice.
+          </p>
+        </div>
+
+        <h2 id="common-errors">The hospital billing errors an audit finds most often</h2>
+        <p>
+          Experian's list of the
+          <a class="inline" href="https://www.experian.com/blogs/ask-experian/common-medical-bill-errors/">most common medical bill errors</a>
+          runs to six: coding errors, charges for cancelled or refused services,
+          data entry mistakes, date and length of stay errors, code unbundling
+          and duplicate charges. The CMS patient checklist adds mismatches
+          between the bill and the explanation of benefits and charges that are
+          not in the medical record. On the page, they look like this.
+        </p>
+        <ul class="flags">
+          <li>
+            <span class="flag-name">Duplicate charges</span>
+            The same code on the same date more than once, or the same test
+            billed by two departments. The record shows it happened once.
+          </li>
+          <li>
+            <span class="flag-name">Upcoding</span>
+            A visit, procedure or room billed at a higher level than the record
+            supports: a longer consultation, a more complex surgery, a higher
+            acuity bed.
+          </li>
+          <li>
+            <span class="flag-name">Unbundling</span>
+            Several small charges for steps that belong inside one procedure
+            code, each adding to the total.
+          </li>
+          <li>
+            <span class="flag-name">Wrong quantity</span>
+            Four units of a drug given once, or a daily supply charged by the
+            hour. The medication administration record settles it.
+          </li>
+          <li>
+            <span class="flag-name">Services not received</span>
+            A test that was cancelled, a consult that never happened, a
+            medicine you refused. The orders show the cancellation and the notes
+            show the refusal.
+          </li>
+          <li>
+            <span class="flag-name">Length of stay</span>
+            An extra night, a full day's room rate on a morning discharge, or an
+            observation stay billed as an admission.
+          </li>
+          <li>
+            <span class="flag-name">Routine supplies</span>
+            Gloves, gowns, linens and other items that belong in the room rate
+            showing up as separate lines.
+          </li>
+          <li>
+            <span class="flag-name">Header and insurance errors</span>
+            A wrong member ID, the wrong plan, or a claim never sent, so the
+            whole charge came to you instead of your insurer.
+          </li>
+          <li>
+            <span class="flag-name">Balance bills the law forbids</span>
+            Out of network charges from a provider you did not choose at an in
+            network facility or during an emergency.
+          </li>
+          <li>
+            <span class="flag-name">A bill that is not yours</span>
+            Another patient's visit on your account, a family member's care, or
+            medical identity theft. The
+            <a class="inline" href="/guides/billed-for-doctor-never-saw/">billed for a doctor I never saw guide</a>
+            covers that one.
+          </li>
+        </ul>
+
+        <h2 id="clocks">The deadlines that run while you audit a hospital bill</h2>
+        <p>
+          An audit takes time, and several clocks run while you do it. None of
+          them should stop you from auditing, but you should know where each
+          one stands before you start, because a dispute filed after a window
+          closes is harder to win.
+        </p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>
+              Time limits that can matter during a hospital bill audit. Each
+              starts from a different event, so read the third column before
+              counting days.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">What</th>
+                <th scope="col">Time limit</th>
+                <th scope="col">Counted from</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hospital must act on your request for medical records</td>
+                <td class="num">30 days, one extension of up to 30 more</td>
+                <td>The hospital receives your request</td>
+              </tr>
+              <tr>
+                <td>Internal appeal of a private plan's denial</td>
+                <td class="num">180 days</td>
+                <td>You receive the denial notice</td>
+              </tr>
+              <tr>
+                <td>Plan must decide an internal appeal for care already received</td>
+                <td class="num">60 days</td>
+                <td>The plan receives your appeal</td>
+              </tr>
+              <tr>
+                <td>Dispute a self pay bill at least $400 over the good faith estimate</td>
+                <td class="num">120 calendar days</td>
+                <td>The date on the bill</td>
+              </tr>
+              <tr>
+                <td>Nonprofit hospital barred from collections actions such as credit reporting</td>
+                <td class="num">At least 120 days</td>
+                <td>The first billing statement after discharge</td>
+              </tr>
+              <tr>
+                <td>Nonprofit hospital must accept a financial assistance application</td>
+                <td class="num">240 days</td>
+                <td>The first billing statement after discharge</td>
+              </tr>
+              <tr>
+                <td>Medicare Summary Notice arrives</td>
+                <td class="num">Every 6 months</td>
+                <td>Any period in which you used services</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">
+          Sources: the HIPAA Privacy Rule at
+          <a class="inline" href="https://www.govinfo.gov/content/pkg/CFR-2024-title45-vol2/pdf/CFR-2024-title45-vol2-sec164-524.pdf">45 CFR 164.524</a>;
+          HealthCare.gov on
+          <a class="inline" href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/">internal appeals</a>;
+          CMS on the
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill">patient provider dispute resolution process</a>;
+          the IRS on
+          <a class="inline" href="https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6">Section 501(r)(6) notification and application periods</a>;
+          Medicare.gov on the
+          <a class="inline" href="https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice">Medicare Summary Notice</a>.
+        </p>
+        <p>
+          The hospital's own clock is the one most people worry about. The
+          <a class="inline" href="/guides/hospital-bill-dispute-time-limit/">hospital bill dispute time limit guide</a>
+          explains that there is no single federal deadline for questioning a
+          bill, and the
+          <a class="inline" href="/guides/how-long-before-medical-bills-go-to-collections/">collections timeline guide</a>
+          covers what has to happen before an account can be referred. Tell the
+          billing office in writing that the bill is under review and ask it to
+          hold the account while you finish. Most will.
+        </p>
+
+        <h2 id="after">What to do with what the hospital bill audit finds</h2>
+        <p>
+          Sort your marked lines into three piles: lines the hospital got
+          wrong, lines the insurer got wrong, and lines that are correct but
+          expensive. Each pile goes to a different place.
+        </p>
+        <p>
+          <strong>Hospital errors.</strong> Call the billing office first, with
+          the account number, the line, the code and the record entry that
+          contradicts it. Ask for a corrected itemized bill and a corrected
+          claim to your insurer. If the call does not fix it, send the written
+          dispute described in the
+          <a class="inline" href="/guides/how-to-dispute-a-medical-bill/">dispute guide</a>,
+          attach the marked bill and the record pages, and keep copies. CMS
+          <a class="inline" href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/check-your-bill-errors">also points patients to the Consumer Assistance Program or patient advocate in their state</a>
+          for billing problems the hospital will not resolve.
+        </p>
+        <p>
+          <strong>Insurer errors.</strong> If the EOB shows a denied or
+          underpaid claim that should have been covered, ask the hospital to
+          resubmit with corrected information, and if the plan still denies it,
+          appeal. HealthCare.gov
+          <a class="inline" href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/">explains</a>
+          that you have 180 days from the denial notice to file an internal
+          appeal and that the plan must decide within 60 days for care you have
+          already received, with an external review available after that.
+        </p>
+        <p>
+          <strong>Banned balance bills.</strong> If a line is a balance bill the
+          No Surprises Act forbids, tell the provider in writing that the charge
+          is protected and that you will pay only your in network cost sharing.
+          The
+          <a class="inline" href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills">No Surprises Help Desk at 1-800-985-3059</a>
+          takes complaints and questions in English, Spanish and other
+          languages.
+        </p>
+        <p>
+          <strong>Correct but expensive lines.</strong> An accurate bill can
+          still be negotiable. Compare the prices with the hospital's posted
+          cash price, ask about the
+          <a class="inline" href="/guides/self-pay-hospital-bill-discount/">self pay discount</a>
+          if you are uninsured, and apply for financial assistance at a
+          nonprofit hospital. The IRS
+          <a class="inline" href="https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6">requires</a>
+          those hospitals to accept a financial assistance application for 240
+          days after the first billing statement and to wait at least 120 days
+          before taking collection actions such as credit reporting. The
+          <a class="inline" href="/guides/charity-care-application/">charity care application guide</a>
+          and the
+          <a class="inline" href="/guides/negotiate-hospital-bill/">negotiating guide</a>
+          cover the rest.
+        </p>
+        <p>
+          Pay the part of the bill you agree with while the disputed lines are
+          open, and say in writing which lines you are paying. That keeps the
+          undisputed balance from aging while the audit is resolved, and it
+          removes any argument that you simply did not pay.
+        </p>
+
+        <h2 id="professional">When to hand the hospital bill audit to a professional</h2>
+        <p>
+          A do it yourself audit is realistic for an emergency visit, an
+          outpatient procedure or a short stay. A long inpatient admission with
+          hundreds of lines, an intensive care stay, a surgery with several
+          billing providers, or a bill where most of the problem is coding
+          rather than quantity is where professional help pays for itself.
+          MedlinePlus
+          <a class="inline" href="https://medlineplus.gov/ency/patientinstructions/000881.htm">notes that advocates charge an hourly fee or a percentage of what they save you</a>,
+          so ask how the fee works before you sign. The
+          <a class="inline" href="/guides/medical-bill-advocate/">medical bill advocate guide</a>
+          explains what they do and when a human advocate is worth the cost, and
+          the
+          <a class="inline" href="/guides/medical-billing-dispute-lawyer/">dispute lawyer guide</a>
+          covers the rarer cases where a lawyer is the right call.
+        </p>
+        <p>
+          Whatever route you take, do the first three steps of the audit
+          yourself before paying anyone. Checking the header, the dates and the
+          lines against your own record costs nothing but an afternoon, and a
+          professional can start from your marked up copy instead of from zero.
+          MedAdvocate's app reads the itemized bill and the explanation of
+          benefits for you and marks the lines worth questioning, for one flat
+          price per bill, which is a middle path between doing it all yourself
+          and hiring an advocate on a percentage.
+        </p>
+
+        <h2 id="checklist">The hospital bill audit checklist</h2>
+        <p>
+          Print this, or keep it open beside the bill. When every box is
+          checked, the audit is done and what is left is either a dispute or a
+          negotiation.
+        </p>
+        <ul>
+          <li>Itemized bill in hand with a code, a quantity and a price on every line.</li>
+          <li>Separate physician bills collected and matched to the same dates.</li>
+          <li>Explanation of benefits for every claim, or the Medicare Summary Notice.</li>
+          <li>Medical records requested in writing: discharge summary, medication administration record, nursing notes, orders, operative report.</li>
+          <li>Header checked: name, date of birth, account, dates of service, insurer, member ID.</li>
+          <li>Dates and nights on the bill match the record.</li>
+          <li>Every line matched to an entry in the record, or marked.</li>
+          <li>Quantities and prices checked for extra units and extra zeros.</li>
+          <li>Duplicates found and compared with the record.</li>
+          <li>Every code looked up and its description compared with the care received.</li>
+          <li>Companion charges around procedures questioned as possible unbundling.</li>
+          <li>Routine supplies, home medicines and brand name substitutions questioned.</li>
+          <li>Cancelled and refused items removed.</li>
+          <li>Status, observation notice and facility fee confirmed.</li>
+          <li>Bill reconciled to the EOB, with any gap explained.</li>
+          <li>Out of network lines checked against the No Surprises Act.</li>
+          <li>Prices compared with the hospital's posted cash price and your plan's rate.</li>
+          <li>Call log kept, and the billing office told in writing that the bill is under review.</li>
+        </ul>
+        <p>
+          Keep the whole file once you are done. The
+          <a class="inline" href="/guides/how-long-to-keep-medical-bills/">guide to how long to keep medical bills</a>
+          explains which clocks decide when the audit papers can finally go in
+          the recycling, and a
+          <a class="inline" href="/guides/how-to-read-a-hospital-bill/">refresher on reading a hospital bill</a>
+          helps if the next statement looks different from the last.
+        </p>
+      </article>
+
+      <!-- FAQ -->
+      <section class="faq wrap" aria-labelledby="faq-title">
+        <h2
+          id="faq-title"
+          style="
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: clamp(24px, 3.4vw, 32px);
+            letter-spacing: -0.01em;
+          "
+        >
+          Frequently asked questions
+        </h2>
+        <details>
+          <summary>What is a hospital bill audit?</summary>
+          <p>
+            A hospital bill audit is a line by line comparison of the itemized
+            bill against your medical records and your explanation of benefits.
+            Every charge is checked for whether it happened, whether the
+            quantity and code match the record, whether it was billed once, and
+            whether the price and the patient share match what the insurer
+            allowed. Hospitals, insurers and federal auditors do the same thing
+            at scale; a patient does it for one visit.
+          </p>
+        </details>
+        <details>
+          <summary>Can I audit my own hospital bill?</summary>
+          <p>
+            Yes. The Centers for Medicare and Medicaid Services tells patients
+            to ask for a detailed bill, compare it to the explanation of
+            benefits and to their medical records, look for double billing, and
+            look up the billing codes. Those are the steps of an audit. You
+            need no special training for the quantity, date, duplicate and
+            services not received checks, which is where most patient findings
+            come from. Coding questions are harder, and that is where help is
+            worth paying for.
+          </p>
+        </details>
+        <details>
+          <summary>What documents do I need to audit a hospital bill?</summary>
+          <p>
+            An itemized bill with a code, quantity and price on every line, the
+            explanation of benefits for each claim or the Medicare Summary
+            Notice, and your medical records, especially the discharge
+            summary, the medication administration record, the nursing notes
+            and the orders. If you were self pay, add the good faith estimate.
+            The hospital's posted price list rounds it out for the price check.
+          </p>
+        </details>
+        <details>
+          <summary>How do I get my medical records for a bill audit?</summary>
+          <p>
+            Ask the hospital's medical records or health information
+            department in writing. Under the HIPAA Privacy Rule the hospital
+            must act on the request within 30 days, may take one extension of up
+            to 30 more days if it tells you why in writing, and may charge only
+            a reasonable, cost based fee for copies. Ask specifically for the
+            medication administration record and the nursing notes, since those
+            settle most quantity and duplicate questions.
+          </p>
+        </details>
+        <details>
+          <summary>What are the most common errors a hospital bill audit finds?</summary>
+          <p>
+            Duplicate charges, upcoding, unbundling, wrong quantities, charges
+            for cancelled or refused services, date and length of stay errors,
+            routine supplies billed separately, header and insurance mistakes
+            that got a claim denied, and balance bills the No Surprises Act
+            forbids. Most are ordinary clerical errors that the billing office
+            corrects once you point to the line and the record entry that
+            contradicts it.
+          </p>
+        </details>
+        <details>
+          <summary>Can a hospital charge me for gloves, gowns and other supplies?</summary>
+          <p>
+            Routine supplies such as gloves, gowns and sheets should be part of
+            the hospital's general costs, so MedlinePlus advises questioning
+            them when they appear as separate lines. Items used specifically for
+            your care, such as an implant or a specialty dressing, are normally
+            billable. Ask the billing office to explain any supply line you do
+            not recognize.
+          </p>
+        </details>
+        <details>
+          <summary>How do I look up the codes on my hospital bill?</summary>
+          <p>
+            CPT codes are five digit codes for physician and outpatient
+            services. HCPCS Level II codes are a letter followed by four digits
+            and cover supplies, drugs, equipment and ambulance transport. Search
+            each code with the words "medical billing code" and compare the
+            description to the care you received. If the description is a
+            longer, more complex or higher level service than you got, ask the
+            billing office to review the code against the record.
+          </p>
+        </details>
+        <details>
+          <summary>What should I do if the audit finds an error?</summary>
+          <p>
+            Call the billing office with the account number, the line, the code
+            and the record entry that contradicts it, and ask for a corrected
+            itemized bill and a corrected claim to your insurer. If the call
+            does not fix it, send a written dispute with the marked bill and the
+            record pages attached, pay the lines you agree with, and tell the
+            office in writing that the rest is under review. Your state's
+            Consumer Assistance Program can help if the hospital will not act.
+          </p>
+        </details>
+        <details>
+          <summary>How long do I have to dispute a hospital bill after an audit?</summary>
+          <p>
+            There is no single federal deadline for questioning a hospital bill
+            itself, but related clocks do run. You have 180 days from a denial
+            notice to file an internal appeal with a private plan. A self pay
+            patient whose bill is at least $400 over the good faith estimate
+            has 120 calendar days from the bill to start the federal dispute
+            process. A nonprofit hospital must accept a financial assistance
+            application for 240 days after the first statement. Tell the billing
+            office in writing that the bill is under review and ask it to hold
+            the account.
+          </p>
+        </details>
+        <details>
+          <summary>How much does a professional hospital bill audit cost?</summary>
+          <p>
+            Fees vary. MedlinePlus notes that advocates charge an hourly fee or a
+            percentage of the amount they save you, so ask how the fee works
+            before you sign anything. Do the header, date and line matching
+            steps yourself first, since they cost nothing and give a professional
+            a head start. MedAdvocate reviews a bill for one flat price rather
+            than a percentage.
+          </p>
+        </details>
+      </section>
+
+      <!-- ROTATING CTA variant A (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-feature" aria-labelledby="cta1-title">
+          <div class="cta-content">
+            <h2 id="cta1-title">Audit the bill in minutes instead of an afternoon</h2>
+            <p>Scan the itemized bill and the explanation of benefits and MedAdvocate reads every line, marks the duplicates, the quantity errors, the codes that do not match your visit and the charges your insurer already covered, then drafts the dispute letter with the lines cited. One flat price per bill, never a percentage of what comes off.</p>
+            <div class="store-row">
+              <a
+                class="store-badge"
+                href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=hospital-bill-audit"
+                aria-label="Download MedAdvocate on the App Store"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Download on the</span>
+                  <span class="sb-label" style="display: block">App Store</span>
+                </span>
+              </a>
+              <a
+                class="store-badge"
+                href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=hospital-bill-audit"
+                aria-label="Get MedAdvocate on Google Play"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g1-a" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#00DDFF" />
+                      <stop offset="1" stop-color="#00BBFF" />
+                    </linearGradient>
+                    <linearGradient id="g1-b" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFCE00" />
+                      <stop offset="1" stop-color="#FF9500" />
+                    </linearGradient>
+                    <linearGradient id="g1-c" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient id="g1-d" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#00C752" />
+                      <stop offset="1" stop-color="#00A047" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                    fill="url(#g1-a)"
+                  />
+                  <path
+                    d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                    fill="url(#g1-c)"
+                  />
+                  <path
+                    d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                    fill="url(#g1-d)"
+                  />
+                  <path
+                    d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                    fill="url(#g1-b)"
+                  />
+                </svg>
+                <span>
+                  <span class="sb-eyebrow">Get it on</span>
+                  <span class="sb-label" style="display: block">Google Play</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <img
+            class="cta-phone"
+            src="/assets/phone2-cta.png"
+            width="1288"
+            height="2724"
+            alt="MedAdvocate scan screen"
+            loading="lazy"
+          />
+        </section>
+      </div>
+
+      <!-- ROTATING CTA variant B (guide.js reveals one at random) -->
+      <div class="wrap cta-rotate">
+        <section class="cta cta-media" aria-labelledby="cta2-title">
+          <img
+            class="cta-phone-left"
+            src="/assets/ScanDiagonal.png"
+            width="815"
+            height="988"
+            alt="MedAdvocate analysis results screen"
+            loading="lazy"
+          />
+          <h2 id="cta2-title">Know which lines to question before you call the billing office</h2>
+          <p>Upload the itemized statement and get a plain language review of each charge, with the questionable lines flagged and the questions to ask written out. MedAdvocate charges one flat price per bill and takes no cut of any reduction.</p>
+          <div class="store-row">
+            <a
+              class="store-badge"
+              href="https://apps.apple.com/us/app/medadvocate/id6783083802?utm_source=web&utm_medium=seo&utm_campaign=hospital-bill-audit"
+              aria-label="Download MedAdvocate on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.61-2.2.43-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Download on the</span>
+                <span class="sb-label" style="display: block">App Store</span>
+              </span>
+            </a>
+            <a
+              class="store-badge"
+              href="https://play.google.com/store/apps/details?id=com.medadvocate.app&utm_source=web&utm_medium=seo&utm_campaign=hospital-bill-audit"
+              aria-label="Get MedAdvocate on Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g2-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00DDFF" />
+                    <stop offset="1" stop-color="#00BBFF" />
+                  </linearGradient>
+                  <linearGradient id="g2-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFCE00" />
+                    <stop offset="1" stop-color="#FF9500" />
+                  </linearGradient>
+                  <linearGradient id="g2-c" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FF3A44" />
+                    <stop offset="1" stop-color="#C31162" />
+                  </linearGradient>
+                  <linearGradient id="g2-d" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#00C752" />
+                    <stop offset="1" stop-color="#00A047" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M3.6 2.4 14 12 3.6 21.6c-.3-.2-.5-.5-.5-.9V3.3c0-.4.2-.7.5-.9z"
+                  fill="url(#g2-a)"
+                />
+                <path
+                  d="M14 12 3.6 21.6c.4.3 1 .3 1.5.1L17.5 14.6 14 12z"
+                  fill="url(#g2-c)"
+                />
+                <path
+                  d="M14 12 3.6 2.4c.4-.3 1-.3 1.5-.1L17.5 9.4 14 12z"
+                  fill="url(#g2-d)"
+                />
+                <path
+                  d="m17.5 9.4 3.4 1.9c.7.4.7 1.4 0 1.8l-3.4 1.5L14 12l3.5-2.6z"
+                  fill="url(#g2-b)"
+                />
+              </svg>
+              <span>
+                <span class="sb-eyebrow">Get it on</span>
+                <span class="sb-label" style="display: block">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <footer class="footer">
+          <div class="footer-brand">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 60C20 71.0457 11.0457 80 0 80V40C0 28.9543 8.95431 20 20 20V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M50 60C50 71.0457 41.0457 80 30 80V20C30 8.95431 38.9543 0 50 0V60Z"
+                fill="#153B62"
+              />
+              <path
+                d="M80 40C80 51.0457 71.0457 60 60 60V20C60 8.9543 68.9543 0 80 0V40Z"
+                fill="#153B62"
+              />
+            </svg>
+            <span
+              >© 2026 MedAdvocate, LLC. Helping patients understand and reduce
+              their medical bills.</span
+            >
+          </div>
+          <ul class="footer-links">
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+          </ul>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Article structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Hospital Bill Audit: How to Check Your Bill Line by Line",
+        "description": "A hospital bill audit compares the itemized bill with your medical records and your explanation of benefits line by line. Here is how to do one yourself, the errors it finds most often, and what to do when you find one.",
+        "image": "https://www.medadvocate.net/assets/og-image.png",
+        "datePublished": "2027-01-02",
+        "dateModified": "2027-01-02",
+        "author": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "url": "https://www.medadvocate.net/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MedAdvocate",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.medadvocate.net/assets/DarkBlue_Horizontal_Logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.medadvocate.net/guides/hospital-bill-audit/"
+        }
+      }
+    </script>
+
+    <!-- FAQPage structured data. Keep answers in sync with the visible FAQ. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a hospital bill audit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A hospital bill audit is a line by line comparison of the itemized bill against your medical records and your explanation of benefits. Every charge is checked for whether it happened, whether the quantity and code match the record, whether it was billed once, and whether the price and the patient share match what the insurer allowed. Hospitals, insurers and federal auditors do the same thing at scale; a patient does it for one visit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I audit my own hospital bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Centers for Medicare and Medicaid Services tells patients to ask for a detailed bill, compare it to the explanation of benefits and to their medical records, look for double billing, and look up the billing codes. Those are the steps of an audit. You need no special training for the quantity, date, duplicate and services not received checks, which is where most patient findings come from. Coding questions are harder, and that is where help is worth paying for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents do I need to audit a hospital bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An itemized bill with a code, quantity and price on every line, the explanation of benefits for each claim or the Medicare Summary Notice, and your medical records, especially the discharge summary, the medication administration record, the nursing notes and the orders. If you were self pay, add the good faith estimate. The hospital's posted price list rounds it out for the price check."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get my medical records for a bill audit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ask the hospital's medical records or health information department in writing. Under the HIPAA Privacy Rule the hospital must act on the request within 30 days, may take one extension of up to 30 more days if it tells you why in writing, and may charge only a reasonable, cost based fee for copies. Ask specifically for the medication administration record and the nursing notes, since those settle most quantity and duplicate questions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the most common errors a hospital bill audit finds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Duplicate charges, upcoding, unbundling, wrong quantities, charges for cancelled or refused services, date and length of stay errors, routine supplies billed separately, header and insurance mistakes that got a claim denied, and balance bills the No Surprises Act forbids. Most are ordinary clerical errors that the billing office corrects once you point to the line and the record entry that contradicts it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a hospital charge me for gloves, gowns and other supplies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Routine supplies such as gloves, gowns and sheets should be part of the hospital's general costs, so MedlinePlus advises questioning them when they appear as separate lines. Items used specifically for your care, such as an implant or a specialty dressing, are normally billable. Ask the billing office to explain any supply line you do not recognize."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I look up the codes on my hospital bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CPT codes are five digit codes for physician and outpatient services. HCPCS Level II codes are a letter followed by four digits and cover supplies, drugs, equipment and ambulance transport. Search each code with the words \"medical billing code\" and compare the description to the care you received. If the description is a longer, more complex or higher level service than you got, ask the billing office to review the code against the record."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if the audit finds an error?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Call the billing office with the account number, the line, the code and the record entry that contradicts it, and ask for a corrected itemized bill and a corrected claim to your insurer. If the call does not fix it, send a written dispute with the marked bill and the record pages attached, pay the lines you agree with, and tell the office in writing that the rest is under review. Your state's Consumer Assistance Program can help if the hospital will not act."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long do I have to dispute a hospital bill after an audit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no single federal deadline for questioning a hospital bill itself, but related clocks do run. You have 180 days from a denial notice to file an internal appeal with a private plan. A self pay patient whose bill is at least $400 over the good faith estimate has 120 calendar days from the bill to start the federal dispute process. A nonprofit hospital must accept a financial assistance application for 240 days after the first statement. Tell the billing office in writing that the bill is under review and ask it to hold the account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a professional hospital bill audit cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fees vary. MedlinePlus notes that advocates charge an hourly fee or a percentage of the amount they save you, so ask how the fee works before you sign anything. Do the header, date and line matching steps yourself first, since they cost nothing and give a professional a head start. MedAdvocate reviews a bill for one flat price rather than a percentage."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="/assets/guide.js"></script>
+  </body>
+</html>
